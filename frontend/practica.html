@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Practicá una entrevista de trabajo con devolución y recibí un análisis de tu CV. Funciona con inteligencia artificial y también sin ella." />
+    <title>Practicá tu entrevista y tu CV · OficIA</title>
+    <link rel="icon" type="image/svg+xml" href="logos/oficia-mark.svg" />
+    <link rel="icon" type="image/png" sizes="32x32" href="logos/oficia-32.png" />
+    <link rel="apple-touch-icon" href="logos/oficia-180.png" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="OficIA" />
+    <meta property="og:locale" content="es_AR" />
+    <meta property="og:title" content="Practicá tu entrevista y tu CV · OficIA" />
+    <meta property="og:description" content="Practicá una entrevista de trabajo con devolución y recibí un análisis de tu CV. Funciona con inteligencia artificial y también sin ella." />
+    <meta property="og:image" content="logos/oficia-compartir.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="OficIA, orientación y formación en Río Grande" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#0a1521" />
+    <script>
+      (function () {
+        try {
+          // Cada visita nueva empieza en "Laboral"; el público elegido sólo se recuerda mientras dura la pestaña.
+          const juvenil = false;
+          try {
+            // Esta página es del modo laboral: si quedó guardado el modo vocacional, se vuelve a laboral.
+            if (sessionStorage.getItem("oficia-estilo") === "juvenil") {
+              sessionStorage.setItem("oficia-estilo", "normal");
+              const p = localStorage.getItem("oficia-theme-previo");
+              if (p) { localStorage.setItem("oficia-theme", p); localStorage.removeItem("oficia-theme-previo"); }
+            }
+          } catch (e) { /* sin almacenamiento */ }
+          const previo = localStorage.getItem("oficia-theme-previo");
+          const saved = !juvenil && previo ? previo : localStorage.getItem("oficia-theme");
+          document.documentElement.setAttribute("data-theme", saved === "light" ? "light" : "dark");
+          document.documentElement.setAttribute("data-estilo", juvenil ? "juvenil" : "normal");
+        } catch (error) {
+          document.documentElement.setAttribute("data-theme", "dark");
+        }
+      })();
+    </script>
+    <link rel="stylesheet" href="ofi-tema.css?v=18" />
+    <link rel="stylesheet" href="ofi-home.css?v=15" />
+    <link rel="stylesheet" href="ofi-guia.css?v=4" />
+    <link rel="stylesheet" href="ofi-practica.css?v=7" />
+    <link rel="stylesheet" href="ofi-juvenil.css?v=10" />
+  </head>
+  <body class="oh-page ofi-guia ofi-practica" data-solo-laboral>
+    <a class="oh-skip" href="#contenido">Saltar al contenido</a>
+
+    <header class="oh-header" data-header>
+      <div class="oh-container oh-header__row">
+        <a href="index.html" class="oh-brand" aria-label="OficIA Practicá y mejorá, ir al inicio">
+          <img src="logos/oficia-mark.svg" alt="" class="oh-brand__logo" width="42" height="42" />
+          <span class="oh-brand__text">
+            <span class="oh-brand__name">Ofic<span>IA</span></span>
+            <span class="oh-brand__tag">Practicá y mejorá</span>
+          </span>
+        </a>
+        <nav class="oh-nav" aria-label="Principal">
+          <a class="oh-nav__link oh-nav__link--hide-sm oh-solo-normal" href="index.html#conversacion">Hablar con Ofi</a>
+          <a class="oh-nav__link oh-nav__link--hide-sm oh-solo-juvenil" href="index.html#test-juvenil">Hacer el test</a>
+          <span class="oh-nav__account" data-nav-cuenta></span>
+          <button type="button" class="oh-motion" data-motion-toggle aria-pressed="false">
+            <i class="oh-motion__pause" data-icon="pause"></i>
+            <i class="oh-motion__play" data-icon="play"></i>
+          </button>
+          <div class="oh-sel" role="group" aria-label="Elegí tu recorrido">
+            <span class="oh-sel__thumb" aria-hidden="true"></span>
+            <button type="button" class="oh-sel__op" data-estilo-opt="normal" aria-pressed="true"><i data-icon="briefcase"></i><span>Laboral</span></button>
+            <button type="button" class="oh-sel__op" data-estilo-opt="juvenil" aria-pressed="false"><i data-icon="graduation-cap"></i><span>Vocacional</span></button>
+          </div>
+          <button type="button" class="oh-theme" data-theme-toggle aria-pressed="false">
+            <i class="oh-theme__sun" data-icon="sun"></i>
+            <i class="oh-theme__moon" data-icon="moon"></i>
+            <span class="oh-sr" data-theme-label>Modo claro</span>
+          </button>
+        </nav>
+      </div>
+    </header>
+
+    <main class="pr" id="contenido">
+      <div class="oh-container pr__col">
+        <header class="pr__hero v-entra">
+          <div class="pr__hero-cab">
+            <div>
+              <p class="gu__kicker"><i data-icon="briefcase"></i><span>Practicá con Ofi</span></p>
+              <h1>Practicá tu entrevista y mejorá tu CV</h1>
+              <p class="gu__lead">Ofi te hace de entrevistadora y de revisora de CV para que llegues mejor preparado o preparada a una búsqueda laboral en Río Grande. Si su asistente no está disponible, sigue funcionando con sus criterios básicos.</p>
+            </div>
+            <div class="pr__hero-ofi-cab" aria-hidden="true" data-ofi="espera" data-tam="xl"></div>
+          </div>
+          <p class="pr__priv"><i data-icon="shield-check"></i><span><b>No guardamos nada.</b> Lo que escribís o subís se analiza en el momento y se descarta. Antes de consultar a su asistente, Ofi oculta correos, teléfonos y DNI de tu CV. Igual, evitá incluir datos que no quieras compartir.</span></p>
+        </header>
+
+        <div class="pr__tabs" role="tablist" aria-label="Herramienta">
+          <button type="button" role="tab" id="tab-entrevista" aria-controls="panel-entrevista" aria-selected="true" data-tab="entrevista"><i data-icon="message-square"></i><span>Simulador de entrevista</span></button>
+          <button type="button" role="tab" id="tab-cv" aria-controls="panel-cv" aria-selected="false" tabindex="-1" data-tab="cv"><i data-icon="book-open"></i><span>Analizador de CV</span></button>
+        </div>
+
+        <section class="pr__panel" id="panel-entrevista" role="tabpanel" aria-labelledby="tab-entrevista">
+          <div class="pr__espera" data-espera hidden role="status">
+            <span data-ofi="pensando" data-tam="xl"></span>
+            <p data-espera-texto></p>
+            <span class="pr__puntos" aria-hidden="true"><i></i><i></i><i></i></span>
+          </div>
+
+          <div data-paso="inicio">
+            <h2>Simulador de entrevista</h2>
+            <div class="pr__ofi-dice pr__ofi-dice--intro">
+              <span class="pr__avatar" aria-hidden="true" data-ofi="espera" data-tam="lg"></span>
+              <div class="pr__burbuja"><p><b>¡Hola! Soy Ofi.</b> Hoy te entrevisto yo. Elegí el rubro, decime para qué puesto querés practicar y te hago 5 preguntas. Después te cuento cómo te fue.</p></div>
+            </div>
+            <form class="pr__form" data-form="puesto" novalidate>
+              <label for="rubro-entrevista">Rubro</label>
+              <select id="rubro-entrevista" name="rubro">
+                  <option value="">Elegí un rubro (o lo deducimos del puesto)</option>
+                  <option value="comercio">Comercio y atención al cliente</option>
+                  <option value="gastronomia">Gastronomía, hotelería y turismo</option>
+                  <option value="industria">Industria y fábrica</option>
+                  <option value="administracion">Administración y oficina</option>
+                  <option value="construccion">Construcción y oficios</option>
+                  <option value="tecnologia">Tecnología y soporte</option>
+              </select>
+              <label for="puesto-entrevista">Puesto</label>
+              <input id="puesto-entrevista" name="puesto" type="text" maxlength="60" autocomplete="off" list="lista-puestos" aria-describedby="ayuda-puesto" placeholder="Por ejemplo: vendedor, operario de fábrica, mozo" required />
+              <datalist id="lista-puestos">
+                <option value="Vendedor/a"></option>
+<option value="Cajero/a"></option>
+<option value="Repositor/a"></option>
+<option value="Mozo/a"></option>
+<option value="Cocinero/a"></option>
+<option value="Ayudante de cocina"></option>
+<option value="Bachero/a"></option>
+<option value="Recepcionista"></option>
+<option value="Camarero/a"></option>
+<option value="Operario/a de fábrica"></option>
+<option value="Operador/a de producción"></option>
+<option value="Auxiliar de depósito"></option>
+<option value="Operador/a de autoelevador"></option>
+<option value="Soldador/a"></option>
+<option value="Tornero/a"></option>
+<option value="Electricista"></option>
+<option value="Plomero/a"></option>
+<option value="Albañil"></option>
+<option value="Pintor/a"></option>
+<option value="Carpintero/a"></option>
+<option value="Mecánico/a"></option>
+<option value="Chofer"></option>
+<option value="Repartidor/a"></option>
+<option value="Auxiliar administrativo/a"></option>
+<option value="Secretario/a"></option>
+<option value="Asistente contable"></option>
+<option value="Atención al cliente"></option>
+<option value="Telefonista"></option>
+<option value="Técnico/a de soporte"></option>
+<option value="Técnico/a en electrónica"></option>
+<option value="Programador/a"></option>
+<option value="Operador/a de PC"></option>
+<option value="Maestranza"></option>
+<option value="Seguridad / vigilador/a"></option>
+<option value="Enfermero/a"></option>
+<option value="Auxiliar de farmacia"></option>
+<option value="Peluquero/a"></option>
+<option value="Niñera / cuidador/a"></option>
+              </datalist>
+              <p class="pr__nota-chica" id="ayuda-puesto">Escribí el nombre de un puesto real, como aparecería en un aviso de empleo. Podés elegir uno de la lista.</p>
+              <div class="pr__acciones"><button type="submit" class="oh-btn oh-btn--primary oh-btn--lg"><i data-icon="sparkles"></i><span>Empezar la entrevista</span></button></div>
+            </form>
+          </div>
+
+          <div data-paso="preguntas" hidden>
+            <header class="pr__entrevista-cab">
+              <p class="pr__etiqueta"><i data-icon="message-square"></i><span>Entrevista con Ofi</span></p>
+              <h2 class="pr__titulo-entrevista">Tu entrevista para <span class="pr__puesto"><span data-puesto></span></span></h2>
+            </header>
+            <p class="pr__aviso" data-aviso hidden></p>
+            <details class="pr__proceso" data-proceso hidden>
+              <summary><i data-icon="info"></i><span data-proceso-titulo></span><i data-icon="chevron-down"></i></summary>
+              <ul class="pr__lista" data-proceso-lista></ul>
+              <p class="pr__nota-chica">Es una orientación general, armada con guías oficiales y relatos de candidatos: cada empresa tiene su propio proceso.</p>
+            </details>
+            <div class="pr__progreso-cab">
+              <ol class="pr__progreso" data-progreso aria-label="Preguntas de la entrevista"></ol>
+              <p class="pr__progreso-info"><span data-progreso-texto>0 de 5 respondidas</span><span class="pr__progreso-riel" aria-hidden="true"><i data-progreso-barra></i></span></p>
+            </div>
+            <form class="pr__form" data-form="respuestas" novalidate>
+              <ol class="pr__preguntas" data-lista></ol>
+              <div class="pr__acciones pr__nav">
+                <button type="button" class="oh-btn oh-btn--ghost" data-ant hidden><i data-icon="chevron-down" class="pr__flecha-izq"></i><span>Anterior</span></button>
+                <button type="button" class="oh-btn oh-btn--primary" data-sig><span>Saltear</span><i data-icon="chevron-down" class="pr__flecha-der"></i></button>
+                <button type="submit" class="oh-btn oh-btn--primary oh-btn--lg" data-enviar hidden><i data-icon="send"></i><span>Pedirle la devolución a Ofi</span></button>
+                <button type="button" class="oh-btn oh-btn--ghost pr__reiniciar" data-reiniciar><i data-icon="rotate-cw"></i><span>Empezar de nuevo</span></button>
+              </div>
+              <p class="pr__nota-chica">Consejo: respondé con ejemplos de tu experiencia. Con Ctrl + Enter pasás a la siguiente pregunta.</p>
+            </form>
+          </div>
+
+          <div data-paso="devolucion" hidden tabindex="-1">
+            <h2 class="pr__titulo-dev">Tu devolución</h2>
+            <div data-devolucion class="pr__dev"></div>
+            <div class="pr__acciones">
+              <button type="button" class="oh-btn oh-btn--primary" data-pdf="entrevista"><i data-icon="download"></i><span>Descargar informe en PDF</span></button>
+              <button type="button" class="oh-btn oh-btn--ghost" data-copiar="entrevista"><i data-icon="message-square"></i><span>Copiar resumen</span></button>
+              <button type="button" class="oh-btn oh-btn--ghost" data-reiniciar><i data-icon="rotate-cw"></i><span>Practicar otra vez</span></button>
+            </div>
+            <p class="pr__nota-chica">Para guardar el PDF, en el cuadro de impresión elegí &quot;Guardar como PDF&quot; como destino.</p>
+          </div>
+          <p class="pr__error" role="alert" data-error hidden></p>
+        </section>
+
+        <section class="pr__panel" id="panel-cv" role="tabpanel" aria-labelledby="tab-cv" hidden>
+          <div class="pr__espera" data-espera hidden role="status">
+            <span data-ofi="pensando" data-tam="xl"></span>
+            <p data-espera-texto></p>
+            <span class="pr__puntos" aria-hidden="true"><i></i><i></i><i></i></span>
+          </div>
+
+          <div data-paso="cv-form">
+            <h2>Analizador de CV</h2>
+            <div class="pr__ofi-dice pr__ofi-dice--intro">
+              <span class="pr__avatar" aria-hidden="true" data-ofi="espera" data-tam="lg" data-ofi-cv></span>
+              <div class="pr__burbuja"><p data-ofi-dice>Subí tu CV en PDF o Word y yo lo reviso. Te lo muestro tal cual es, con lo que suma, lo que conviene mejorar y lo que podés sacar marcado encima.</p></div>
+            </div>
+            <form class="pr__form" data-form="cv" novalidate>
+              <label for="rubro-cv">Rubro</label>
+              <select id="rubro-cv" name="rubro">
+                  <option value="">Elegí un rubro (o lo deducimos del puesto)</option>
+                  <option value="comercio">Comercio y atención al cliente</option>
+                  <option value="gastronomia">Gastronomía, hotelería y turismo</option>
+                  <option value="industria">Industria y fábrica</option>
+                  <option value="administracion">Administración y oficina</option>
+                  <option value="construccion">Construcción y oficios</option>
+                  <option value="tecnologia">Tecnología y soporte</option>
+              </select>
+              <label for="puesto-cv">Puesto o lugar al que te postulás (opcional)</label>
+              <input id="puesto-cv" name="puesto" type="text" maxlength="60" autocomplete="off" list="lista-puestos" placeholder="Por ejemplo: cajero, auxiliar administrativo, Polo Creativo" aria-describedby="ayuda-puesto-cv" />
+              <p class="pr__nota-chica" id="ayuda-puesto-cv">Si lo completás, Ofi busca en la web qué es y qué se hace ahí para revisar tu CV con ese contexto. Sólo se busca ese nombre: tu CV no sale a ninguna búsqueda.</p>
+              <div class="pr__subida" data-subida>
+                <input class="pr__archivo" type="file" id="archivo-cv" accept=".pdf,.docx,application/pdf,application/vnd.openxmlformats-officedocument.wordprocessingml.document" aria-describedby="ayuda-archivo" />
+                <label class="pr__zona" for="archivo-cv" data-zona>
+                  <span class="pr__zona-icono" aria-hidden="true"><i data-icon="download"></i></span>
+                  <span class="pr__zona-txt"><b>Soltá tu CV acá o tocá para elegirlo</b><small>PDF o Word (.docx), hasta 5 MB</small></span>
+                  <span class="pr__zona-tipos" aria-hidden="true"><em>PDF</em><em>DOCX</em></span>
+                </label>
+                <div class="pr__archivo-card" data-archivo-card hidden>
+                  <span class="pr__archivo-ext" data-archivo-ext aria-hidden="true">PDF</span>
+                  <span class="pr__archivo-info"><b data-archivo-nombre></b><small data-archivo-meta></small></span>
+                  <label class="pr__mini" for="archivo-cv"><i data-icon="rotate-cw"></i><span>Cambiar</span></label>
+                  <button type="button" class="pr__mini" data-quitar-cv><i data-icon="broom"></i><span>Quitar</span></button>
+                </div>
+                <p class="pr__nota-chica" id="ayuda-archivo">El archivo se lee en tu navegador y no se envía ni se guarda: queda sólo en esta pestaña mientras lo mirás y se borra al cerrarla o al tocar &quot;Borrar&quot;. Al servidor sólo viaja el texto para analizarlo.</p>
+                <p class="pr__archivo-estado" role="status" data-archivo-estado hidden></p>
+              </div>
+              <details class="pr__aviso-empleo">
+                <summary><i data-icon="chevron-down"></i><span>Comparar con un aviso de empleo (opcional)</span></summary>
+                <label for="aviso-cv">Aviso de empleo</label>
+                <textarea id="aviso-cv" name="aviso" rows="6" maxlength="3000" placeholder="Pegá el texto del aviso. Vamos a ver qué términos que repite no aparecen en tu CV."></textarea>
+              </details>
+              <div class="pr__acciones">
+                <button type="submit" class="oh-btn oh-btn--primary oh-btn--lg" data-analizar disabled><i data-icon="sparkles"></i><span>Analizar mi CV</span></button>
+                <p class="pr__nota-chica pr__falta" data-falta-archivo>Primero subí tu CV para poder analizarlo.</p>
+              </div>
+            </form>
+          </div>
+          <div data-paso="cv-resultado" hidden tabindex="-1">
+            <h2 class="pr__titulo-dev">Resultado del análisis</h2>
+            <div data-cv-resultado></div>
+            <div class="pr__acciones">
+              <button type="button" class="oh-btn oh-btn--primary" data-pdf="cv"><i data-icon="download"></i><span>Descargar informe en PDF</span></button>
+              <button type="button" class="oh-btn oh-btn--ghost" data-copiar="cv"><i data-icon="message-square"></i><span>Copiar resumen</span></button>
+              <button type="button" class="oh-btn oh-btn--ghost" data-volver-cv><i data-icon="rotate-cw"></i><span>Analizar otra versión</span></button>
+              <button type="button" class="oh-btn oh-btn--ghost" data-borrar-cv><i data-icon="broom"></i><span>Borrar mi CV de esta pantalla</span></button>
+            </div>
+            <p class="pr__nota-chica">Para guardar el PDF, en el cuadro de impresión elegí &quot;Guardar como PDF&quot; como destino.</p>
+          </div>
+          <p class="pr__error" role="alert" data-error hidden></p>
+        </section>
+
+        <p class="oh-sr" role="status" aria-live="polite" data-estado></p>
+      </div>
+    </main>
+
+    <footer class="oh-footer">
+      <div class="oh-container oh-footer__base">
+        <span>© 2026 OficIA · Proyecto educativo · CENT 35, Río Grande</span>
+        <nav class="oh-footer__links" aria-label="Información del sitio">
+          <a href="guia.html">Cómo funciona Ofi</a>
+          <a href="practica.html">Practicá tu entrevista</a>
+          <a href="privacidad.html">Privacidad y condiciones</a>
+          <a href="mailto:miiranda.raul.50@gmail.com">Contacto</a>
+        </nav>
+        <a class="oh-footer__admin" href="administracion.html">Administración</a>
+      </div>
+    </footer>
+
+    <script src="icons.js?v=3"></script>
+    <script src="theme.js?v=9"></script>
+    <script src="ofi-fondo.js?v=8"></script>
+    <script src="oficia-ui.js?v=7"></script>
+    <script src="ofi-mascota.js?v=1"></script>
+    <script src="ofi-practica.js?v=7"></script>
+    <script src="ofi-visor.js?v=1"></script>
+  </body>
+</html>

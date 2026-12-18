@@ -1,0 +1,292 @@
+/* ==========================================================================
+   OficIA · estilo "Juvenil" (Cuaderno)
+   Hoja rayada de estudiante: margen rojo, resaltador, cinta, sellos de afinidad, post-its y pizarrón.
+   Se activa con <html data-estilo="juvenil"> (botón del encabezado, se recuerda en localStorage).
+   Se carga DESPUÉS de todas las demás hojas y sólo toca variables y aspecto: no cambia la lógica.
+   Claro = hoja de papel · Oscuro = pizarrón. El acento es el naranja de OficIA.
+   ========================================================================== */
+
+@font-face{font-family:"Schibsted Grotesk";font-weight:400;font-style:normal;font-display:swap;src:url("fonts/schibsted-grotesk-latin-400-normal.woff2") format("woff2")}
+@font-face{font-family:"Schibsted Grotesk";font-weight:600;font-style:normal;font-display:swap;src:url("fonts/schibsted-grotesk-latin-600-normal.woff2") format("woff2")}
+@font-face{font-family:"Schibsted Grotesk";font-weight:700;font-style:normal;font-display:swap;src:url("fonts/schibsted-grotesk-latin-700-normal.woff2") format("woff2")}
+@font-face{font-family:"Schibsted Grotesk";font-weight:800;font-style:normal;font-display:swap;src:url("fonts/schibsted-grotesk-latin-800-normal.woff2") format("woff2")}
+@font-face{font-family:"Patrick Hand";font-weight:400;font-style:normal;font-display:swap;src:url("fonts/patrick-hand-latin-400-normal.woff2") format("woff2")}
+
+/* ---------- Selector de público: Adultos / Secundaria (se ve en los dos estilos) ---------- */
+.oh-sel{position:relative;flex:none;display:inline-grid;grid-template-columns:1fr 1fr;align-items:center;height:44px;padding:3px;border-radius:999px;border:1px solid var(--v-line2);background:var(--v-panel,transparent);isolation:isolate}
+.oh-sel__thumb{position:absolute;z-index:-1;top:3px;bottom:3px;left:3px;width:calc(50% - 3px);border-radius:999px;background:var(--v-acc);box-shadow:0 2px 8px rgba(0,0,0,.25);
+  transition:transform .5s cubic-bezier(.3,1.35,.4,1),border-radius .5s}
+html[data-estilo="juvenil"] .oh-sel__thumb{transform:translateX(100%)}
+.oh-sel__op{display:inline-flex;align-items:center;justify-content:center;gap:7px;height:36px;padding:0 15px;border:0;border-radius:999px;background:none;color:var(--v-mut);
+  font:700 .88rem/1 var(--v-font);cursor:pointer;white-space:nowrap;transition:color .25s}
+.oh-sel__op svg{width:17px;height:17px;flex:none;transition:transform .4s cubic-bezier(.3,1.5,.4,1)}
+.oh-sel__op:hover{color:var(--v-fg)}
+.oh-sel__op[aria-pressed="true"]{color:var(--v-acc-fg);cursor:default}
+.oh-sel__op[aria-pressed="true"] svg{transform:scale(1.12) rotate(-6deg)}
+.oh-sel__op:focus-visible{outline:3px solid var(--v-focus);outline-offset:2px}
+@media (max-width:1280px){.oh-sel__op{padding:0 11px}.oh-sel__op span{display:none}.oh-sel{height:42px}.oh-sel__op{width:40px;padding:0}}
+@media (max-width:520px){.oh-sel{height:36px}.oh-sel__op{width:32px;height:30px}.oh-sel__op svg{width:15px;height:15px}}
+body.oh-page{transition:opacity .25s ease}
+/* Celulares: con el botón de estilo el encabezado sigue entrando completo */
+@media (max-width:520px){
+  .oh-header__row{gap:6px}
+  .oh-brand{gap:8px}
+  .oh-brand__name{font-size:1.1rem}
+  .oh-nav{gap:4px}
+  .oh-header .oh-container{width:calc(100% - 16px)}
+  .oh-brand__logo{width:30px;height:30px}
+  .oh-nav__link{padding:6px 7px;font-size:.78rem}
+  .oh-theme,.oh-motion{width:32px;height:32px}
+}
+
+/* ==========================================================================
+   Variables del estilo juvenil
+   ========================================================================== */
+html[data-estilo="juvenil"]{
+  --j-hand:"Patrick Hand","Comic Neue",cursive;
+  --v-font:"Schibsted Grotesk",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --v-head:"Schibsted Grotesk",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --radius-sm:6px;--radius:8px;--radius-lg:10px;--radius-xl:12px;
+}
+html[data-estilo="juvenil"][data-theme="light"]{
+  --j-desk:#d9e0e7;--j-paper:#fdfdfb;--j-rule:rgba(54,100,180,.22);--j-margin:#e0453a;--j-hi:#ffe45c;--j-hi-soft:#ffe45c;--j-stamp:#c92f27;--j-stamp-media:#9a6a00;
+  --j-tape:rgba(255,228,92,.72);--j-note:#fff59a;--j-note-media:#ffd2b0;--j-note-base:#e6e6e0;--j-note-fg:#2a2a1a;--j-chip-on-fg:#1c2433;
+  --j-board:#26382f;--j-board-edge:#b78a56;--j-board-fg:#eef1e4;--j-chalk:#ffe45c;
+  --v-bg:#d9e0e7;--v-bg2:#d9e0e7;--v-panel:#ffffff;--v-panel2:#f5f3e8;--v-fg:#1c2433;--v-mut:#53607a;
+  --v-line:rgba(28,36,51,.2);--v-line2:rgba(28,36,51,.36);
+  --v-acc:#bf3f12;--v-acc-fg:#ffffff;--v-acc-soft:#ffe6da;--v-sea:#9a6a00;--v-ok:#12724a;--v-warn:#8a5a00;--v-bad:#b3261e;
+  --v-shadow:0 10px 24px -14px rgba(0,0,0,.4);--v-focus:#bf3f12;--v-header:#fdfdfb;
+  --oh-bg:var(--v-bg);--oh-bg-2:var(--v-panel2);--oh-surface:rgba(255,255,255,.96);--oh-surface-solid:#fff;--oh-surface-2:#f5f3e8;
+  --oh-line:var(--v-line);--oh-line-strong:var(--v-line2);--oh-text:var(--v-fg);--oh-text-soft:#2d384c;--oh-muted:var(--v-mut);
+  --oh-violet:#bf3f12;--oh-violet-strong:#a8340c;--oh-aqua:#9a6a00;--oh-aqua-strong:#7a5300;
+  --oh-grad:linear-gradient(0deg,#bf3f12,#bf3f12);--oh-grad-text:linear-gradient(0deg,#bf3f12,#bf3f12);
+  --oh-glow:0 3px 0 rgba(0,0,0,.28);--oh-shadow:var(--v-shadow);--oh-header-bg:var(--v-header);
+  --oh-chip-bg:#fdfdfb;--oh-chip-on:var(--v-acc-soft);--oh-focus:0 0 0 3px rgba(191,63,18,.35);
+  --oh-warn-bg:#fff59a;--oh-warn-line:#e6d24a;--oh-warn-text:#2a2a1a;
+}
+html[data-estilo="juvenil"][data-theme="dark"]{
+  /* Noche de estudio: violeta profundo con acentos vivos (rosa, amarillo marcador y celeste) en lugar del verde apagado de antes. */
+  --j-desk:#0c0920;--j-paper:#1a1440;--j-rule:rgba(170,150,255,.13);--j-margin:#ff5fa2;--j-hi:#ffe14d;--j-hi-soft:rgba(255,225,77,.38);--j-stamp:#ff8fc4;--j-stamp-media:#ffe14d;
+  --j-tape:rgba(255,225,77,.55);--j-note:#fff3a0;--j-note-media:#ffd2b0;--j-note-base:#e6e6e0;--j-note-fg:#2a2a1a;--j-chip-on-fg:#1a1440;
+  --j-board:#221a5a;--j-board-edge:#7c5cff;--j-board-fg:#f6f3ff;--j-chalk:#ffe14d;
+  --v-bg:#0c0920;--v-bg2:#0c0920;--v-panel:#2a2160;--v-panel2:#221a52;--v-fg:#f6f3ff;--v-mut:#cbc3f2;
+  --v-line:rgba(190,175,255,.3);--v-line2:rgba(200,185,255,.5);
+  --v-acc:#ff6fae;--v-acc-fg:#2a0a1a;--v-acc-soft:rgba(255,111,174,.24);--v-sea:#5fe3ff;--v-ok:#6ff0b5;--v-warn:#ffe14d;--v-bad:#ff9db8;
+  --v-shadow:0 12px 28px -14px rgba(0,0,0,.8);--v-focus:#5fe3ff;--v-header:#1a1440;
+  --oh-bg:var(--v-bg);--oh-bg-2:var(--v-panel2);--oh-surface:rgba(42,33,96,.95);--oh-surface-solid:#2a2160;--oh-surface-2:rgba(255,255,255,.05);
+  --oh-line:var(--v-line);--oh-line-strong:var(--v-line2);--oh-text:var(--v-fg);--oh-text-soft:#ddd7fa;--oh-muted:var(--v-mut);
+  --oh-violet:#ff6fae;--oh-violet-strong:#e0488e;--oh-aqua:#5fe3ff;--oh-aqua-strong:#2fc4e6;
+  --oh-grad:linear-gradient(0deg,#e0488e,#e0488e);--oh-grad-text:linear-gradient(0deg,#ff6fae,#ff6fae);
+  --oh-glow:0 3px 0 rgba(0,0,0,.45);--oh-shadow:var(--v-shadow);--oh-header-bg:var(--v-header);
+  --oh-chip-bg:rgba(255,255,255,.06);--oh-chip-on:var(--v-acc-soft);--oh-focus:0 0 0 3px rgba(95,227,255,.55);
+  --oh-warn-bg:#fff3a0;--oh-warn-line:#e6d24a;--oh-warn-text:#2a2a1a;
+}
+
+/* ==========================================================================
+   La hoja: escritorio de fondo, cuaderno al centro, margen rojo a la izquierda
+   ========================================================================== */
+html[data-estilo="juvenil"]{background:var(--j-desk)}
+html[data-estilo="juvenil"] body.oh-page{
+  max-width:1360px;margin:clamp(0px,2vw,26px) auto;padding-left:clamp(48px,7vw,104px);
+  background:linear-gradient(var(--j-rule) 1px,transparent 1px) 0 0/100% 32px scroll var(--j-paper);
+  border-radius:6px;box-shadow:0 2px 0 rgba(0,0,0,.06),0 24px 50px -24px rgba(0,0,0,.45);
+  min-height:calc(100vh - clamp(0px,2vw,26px)*2);
+  font-family:var(--v-font)}
+html[data-estilo="juvenil"] body.oh-page::before{content:"";position:absolute;left:clamp(34px,5vw,78px);top:0;bottom:0;width:2px;background:var(--j-margin);opacity:.6;z-index:6;pointer-events:none}
+/* Fondo quieto: sin viento, rayos ni nieve (y sin el selector de fondos) */
+html[data-estilo="juvenil"] #ofi-fondo,html[data-estilo="juvenil"] #ofi-fondo-rayos,html[data-estilo="juvenil"] #ofi-fondo-nieve,html[data-estilo="juvenil"] .ofi-arbol,html[data-estilo="juvenil"] .oh-fondo,html[data-estilo="juvenil"] .oh-aurora{display:none!important}
+@media (max-width:620px){html[data-estilo="juvenil"] body.oh-page{margin:0;border-radius:0;padding-left:28px}html[data-estilo="juvenil"] body.oh-page::before{left:18px}}
+
+/* El enlace "saltar" queda fuera de pantalla aunque la hoja esté corrida */
+html[data-estilo="juvenil"] .oh-skip{top:-140px}
+html[data-estilo="juvenil"] .oh-skip:focus{top:14px}
+
+/* Títulos */
+html[data-estilo="juvenil"] .oh-page h1,
+html[data-estilo="juvenil"] .oh-page h2,
+html[data-estilo="juvenil"] .oh-page h3,
+html[data-estilo="juvenil"] .oh-page h4{font-family:var(--v-head);font-weight:800;letter-spacing:-.025em;line-height:1.08}
+
+/* Resaltador (se usa en el título de la portada) */
+@keyframes j-swipe{from{background-size:0% 100%}}
+@keyframes j-stamp{from{opacity:0;transform:rotate(-12deg) scale(2)}}
+@keyframes j-draw{from{stroke-dashoffset:24}to{stroke-dashoffset:0}}
+html[data-estilo="juvenil"] .oh-mk{background:linear-gradient(transparent 55%,var(--j-hi-soft) 55%,var(--j-hi-soft) 92%,transparent 92%) no-repeat;background-size:100% 100%;padding:0 .08em;color:inherit;animation:j-swipe .9s .3s both}
+
+/* ---------- Encabezado ---------- */
+html[data-estilo="juvenil"] .oh-header{background:var(--v-header);backdrop-filter:none;-webkit-backdrop-filter:none}
+html[data-estilo="juvenil"] .oh-header.is-scrolled{border-bottom:2px dashed var(--v-line2);box-shadow:none}
+html[data-estilo="juvenil"] .oh-brand__name{position:relative;display:inline-block;font-weight:800;letter-spacing:-.03em}
+html[data-estilo="juvenil"] .oh-brand__name::after{content:"";position:absolute;left:0;bottom:-5px;width:82px;height:8px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 90 8'%3E%3Cpath d='M2 5 C 14 1, 24 8, 38 4 S 66 2, 88 5' fill='none' stroke='%23ffc928' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat center/100% 100%;animation:j-swipe 1s both}
+html[data-estilo="juvenil"] .oh-brand__tag{margin-top:7px;font:400 1.05rem/1 var(--j-hand);letter-spacing:0;text-transform:none;color:var(--v-acc)}
+html[data-estilo="juvenil"] .oh-brand__logo{border-radius:10px}
+html[data-estilo="juvenil"] .oh-nav__link{border-radius:10px;font-weight:600}
+html[data-estilo="juvenil"] .oh-nav__link:hover{background:var(--v-panel);border-color:var(--v-line)}
+html[data-estilo="juvenil"] .oh-nav__link--strong{border-radius:12px;box-shadow:0 3px 0 rgba(0,0,0,.28)}
+html[data-estilo="juvenil"] .oh-nav__link--strong:hover{transform:translateY(-2px) rotate(-.6deg)}
+html[data-estilo="juvenil"] .oh-theme,
+html[data-estilo="juvenil"] .oh-motion{border-radius:12px;background:var(--v-panel);border-color:var(--v-line2)}
+html[data-estilo="juvenil"] .oh-sel{border-radius:14px}
+html[data-estilo="juvenil"] .oh-sel__thumb{border-radius:11px;box-shadow:2px 2px 0 var(--v-fg)}
+html[data-estilo="juvenil"] .oh-sel__op{border-radius:11px}
+html[data-estilo="juvenil"] .oh-user{border-radius:12px;background:var(--v-panel)}
+
+/* ---------- Botones ---------- */
+html[data-estilo="juvenil"] .oh-btn{border-radius:12px;font-weight:700}
+html[data-estilo="juvenil"] .oh-btn--primary{box-shadow:0 3px 0 rgba(0,0,0,.28)}
+html[data-estilo="juvenil"] .oh-btn--primary:hover{transform:translateY(-2px) rotate(-.6deg);box-shadow:0 5px 0 rgba(0,0,0,.28);filter:none}
+html[data-estilo="juvenil"] .oh-btn--primary:active{transform:translateY(2px);box-shadow:none}
+html[data-estilo="juvenil"] .oh-btn--ghost{background:var(--v-panel)!important;border-color:var(--v-line2)!important}
+html[data-estilo="juvenil"] .oh-btn--ghost:hover{border-color:var(--v-fg)!important}
+
+/* ---------- Portada ---------- */
+html[data-estilo="juvenil"] .oh-hero__kicker{font:400 1.45rem/1 var(--j-hand);color:var(--v-acc);transform:rotate(-1.5deg);transform-origin:left;margin-bottom:12px}
+html[data-estilo="juvenil"] .oh-hero__kicker i{display:none}
+html[data-estilo="juvenil"] .oh-hero h1{font-weight:800;letter-spacing:-.03em}
+html[data-estilo="juvenil"] .oh-hero__list li svg{color:var(--v-ok)}
+html[data-estilo="juvenil"] .oh-hero__more a{font-family:var(--j-hand);font-size:1.25rem;font-weight:400;color:var(--v-acc)}
+
+/* ---------- Conversación con Ofi: la ficha pegada con cinta ---------- */
+html[data-estilo="juvenil"] .chat{background:var(--v-panel);border:1px solid var(--v-line);border-radius:6px;box-shadow:0 14px 30px -16px rgba(0,0,0,.45);overflow:visible;transform:rotate(.5deg)}
+html[data-estilo="juvenil"] .chat::before{content:"";position:absolute;top:-14px;left:50%;width:96px;height:28px;margin-left:-48px;background:var(--j-tape);transform:rotate(-3deg);box-shadow:0 1px 2px rgba(0,0,0,.18);z-index:3;pointer-events:none}
+html[data-estilo="juvenil"] .chat__head{border-bottom:0}
+html[data-estilo="juvenil"] .chat__ofi{border:2px solid var(--v-acc);background:var(--v-panel2)}
+html[data-estilo="juvenil"] .chat__quien small{font-family:var(--j-hand);font-size:1.05rem;color:var(--v-acc)}
+html[data-estilo="juvenil"] .chat__progreso{height:4px;background:var(--v-line)}
+html[data-estilo="juvenil"] .chat__progreso i{background:var(--v-acc)}
+html[data-estilo="juvenil"] .msg{border-radius:12px}
+html[data-estilo="juvenil"] .msg-bot{background:var(--v-panel2);border-bottom-left-radius:3px}
+html[data-estilo="juvenil"] .msg-user{border-bottom-right-radius:3px;box-shadow:0 2px 0 rgba(0,0,0,.22)}
+html[data-estilo="juvenil"] .chip{border-radius:10px;border:1.5px solid var(--v-line2);background:var(--v-panel2);color:var(--v-fg)}
+html[data-estilo="juvenil"] .chip:hover{border-color:var(--v-acc)}
+html[data-estilo="juvenil"] .chip[aria-pressed="true"]{background:linear-gradient(transparent 12%,var(--j-hi) 12%,var(--j-hi) 88%,transparent 88%) no-repeat;border-color:var(--v-fg);color:var(--j-chip-on-fg);animation:j-swipe .35s both}
+html[data-estilo="juvenil"] .chip--op{border-radius:10px}
+html[data-estilo="juvenil"] .txt{border-radius:8px;border:0;border-bottom:2px solid var(--v-fg);background:transparent;font-family:var(--j-hand);font-size:1.25rem;padding:10px 6px}
+html[data-estilo="juvenil"] .txt--num{border:1.5px solid var(--v-line2);border-bottom:2px solid var(--v-fg);background:var(--v-panel2)}
+html[data-estilo="juvenil"] .paso-num__b{border-radius:10px}
+
+/* ---------- Resultados ---------- */
+html[data-estilo="juvenil"] .rs-kicker{font:400 1.4rem/1 var(--j-hand);color:var(--v-acc);transform:rotate(-1.5deg);transform-origin:left}
+html[data-estilo="juvenil"] .rs-head h2{font-weight:800}
+html[data-estilo="juvenil"] .rs-areas li{border-radius:8px;background:var(--v-panel);border:1.5px solid var(--v-line2)}
+html[data-estilo="juvenil"] .rs-aviso{background:var(--j-note);color:var(--j-note-fg);border:0;border-radius:4px;box-shadow:0 8px 16px -10px rgba(0,0,0,.5);transform:rotate(-.4deg)}
+html[data-estilo="juvenil"] .rs-aviso *{color:var(--j-note-fg)}
+html[data-estilo="juvenil"] .rs-aviso__ic{background:rgba(42,42,26,.1);border-radius:50%}
+
+/* Tarjetas: hojas sueltas con cinta y sello de afinidad */
+html[data-estilo="juvenil"] .rs-cards>.rc{
+  background:var(--v-panel);border:1px solid var(--v-line);border-radius:8px;padding:30px 20px 18px;overflow:visible;
+  box-shadow:0 10px 24px -14px rgba(0,0,0,.5);--j-st:var(--j-stamp)}
+html[data-estilo="juvenil"] .rs-cards>.rc:nth-child(odd){transform:rotate(-.5deg)}
+html[data-estilo="juvenil"] .rs-cards>.rc:nth-child(even){transform:rotate(.5deg)}
+html[data-estilo="juvenil"] .rs-cards>.rc:hover{transform:rotate(0) translateY(-4px);border-color:var(--v-line)}
+html[data-estilo="juvenil"] .rs-cards>.rc::before,
+html[data-estilo="juvenil"] .rs-cards>.rc:hover::before{content:"";position:absolute;inset:auto;top:-10px;left:50%;right:auto;bottom:auto;width:70px;height:20px;margin-left:-35px;border-radius:0;background:var(--j-tape);background-size:auto;filter:none;opacity:1;transform:rotate(-3deg);box-shadow:0 1px 2px rgba(0,0,0,.18);z-index:3;animation:none;transition:none;pointer-events:none}
+html[data-estilo="juvenil"] .rs-cards>.rc::after{display:none}
+html[data-estilo="juvenil"] .rs-cards>.rc.rc--media{--j-st:var(--j-stamp-media)}
+html[data-estilo="juvenil"] .rs-cards>.rc.rc--base{--j-st:var(--v-mut)}
+html[data-estilo="juvenil"] .rc-top{padding-right:96px;min-height:84px;align-items:flex-start}
+html[data-estilo="juvenil"] .rc-gauge{position:absolute;top:14px;right:14px;width:84px;height:84px;border-radius:50%;border:3px double var(--j-st);color:var(--j-st);display:grid;place-content:center;text-align:center;transform:rotate(-12deg);animation:j-stamp .45s cubic-bezier(.3,1.6,.5,1) both;animation-delay:calc(var(--i,0)*120ms + .3s)}
+html[data-estilo="juvenil"] .rc-gauge svg{display:none}
+html[data-estilo="juvenil"] .rc-gauge::before{content:"afinidad";font:400 11px/1 var(--j-hand);text-transform:uppercase;letter-spacing:.06em}
+html[data-estilo="juvenil"] .rc-gauge b{position:static;inset:auto;display:block;font:400 30px/1 var(--j-hand);color:inherit}
+html[data-estilo="juvenil"] .rc-pill{border-radius:6px;background:var(--v-acc-soft);color:var(--v-acc)}
+html[data-estilo="juvenil"] .rc-tipo{font:400 1.2rem/1.1 var(--j-hand);letter-spacing:0;text-transform:none;color:var(--v-acc)}
+html[data-estilo="juvenil"] .rc-nivel{font-family:var(--j-hand);font-size:1.1rem;font-weight:400}
+html[data-estilo="juvenil"] .rc-title{padding-right:0;margin-top:10px}
+html[data-estilo="juvenil"] .rc-why__t{font:400 1.2rem/1.1 var(--j-hand);color:var(--v-mut)}
+html[data-estilo="juvenil"] .rc-why li{padding-left:22px}
+html[data-estilo="juvenil"] .rc-why li::before{content:"✓";width:auto;height:auto;top:0;border-radius:0;background:none;color:var(--v-ok);font-weight:800}
+html[data-estilo="juvenil"] .rc-det{border-top:2px dashed var(--v-line)}
+html[data-estilo="juvenil"] .rc-link{border-radius:10px}
+
+/* Cómo se calcula la afinidad: boletín y post-its */
+html[data-estilo="juvenil"] .rs-afin{background:var(--v-panel);border:1px solid var(--v-line);border-radius:8px;box-shadow:0 10px 24px -16px rgba(0,0,0,.5)}
+html[data-estilo="juvenil"] .rs-afin h3{font-size:1.2rem}
+html[data-estilo="juvenil"] .rs-seg{border-radius:6px;background:var(--j-note);color:var(--j-note-fg);opacity:.75;box-shadow:0 2px 0 rgba(0,0,0,.18)}
+html[data-estilo="juvenil"] .rs-seg:hover{opacity:1}
+html[data-estilo="juvenil"] .rs-seg.is-on{opacity:1;background:var(--v-acc);color:var(--v-acc-fg)}
+html[data-estilo="juvenil"] .rs-afin__ic{border-radius:50%;border:2px solid var(--v-acc)}
+html[data-estilo="juvenil"] .rs-afin__niveles summary{font-family:var(--j-hand);font-size:1.2rem;font-weight:400}
+html[data-estilo="juvenil"] .rs-nivel{background:var(--j-note-base);color:var(--j-note-fg);border:0;border-radius:3px;padding:16px 16px 18px;box-shadow:0 8px 16px -10px rgba(0,0,0,.5);transform:rotate(-.4deg)}
+html[data-estilo="juvenil"] .rs-nivel--alta{background:var(--j-note);transform:rotate(-1deg)}
+html[data-estilo="juvenil"] .rs-nivel--media{background:var(--j-note-media);transform:rotate(.8deg)}
+html[data-estilo="juvenil"] .rs-nivel span{font:400 1.15rem/1 var(--j-hand);color:var(--j-note-fg);opacity:.8}
+html[data-estilo="juvenil"] .rs-nivel strong,
+html[data-estilo="juvenil"] .rs-nivel small{color:var(--j-note-fg)}
+
+/* ---------- Plan, datos y avisos ---------- */
+html[data-estilo="juvenil"] .oh-plan-section{background:var(--v-panel);border:1px solid var(--v-line);border-radius:8px;box-shadow:0 10px 24px -16px rgba(0,0,0,.5)}
+html[data-estilo="juvenil"] .oh-plan-section__icon{border-radius:50%;background:transparent;border:2px solid var(--v-acc);color:var(--v-acc)}
+html[data-estilo="juvenil"] .oh-plan-section--pasos{border:1px solid var(--v-line)}
+html[data-estilo="juvenil"] ol.oh-timeline li::before{font-family:var(--j-hand);font-size:1.35rem;font-weight:400;border-radius:50%}
+html[data-estilo="juvenil"] .oh-plan-section--cursos>ul>li{background:var(--v-panel2);border-radius:8px;border:1px solid var(--v-line)}
+
+/* Datos del IPIEC: pizarrón con marco de madera */
+html[data-estilo="juvenil"] .oh-plan-section--datos{background:var(--j-board);color:var(--j-board-fg);border:8px solid var(--j-board-edge);border-radius:8px;box-shadow:inset 0 0 40px rgba(0,0,0,.35),0 14px 26px -14px rgba(0,0,0,.5)}
+html[data-estilo="juvenil"] .oh-plan-section--datos *{color:var(--j-board-fg)!important}
+html[data-estilo="juvenil"] .oh-plan-section--datos .oh-plan-section__icon{border-color:var(--j-chalk);color:var(--j-chalk)!important}
+html[data-estilo="juvenil"] .oh-datos-tiles li{background:transparent;border:2px dashed rgba(238,241,228,.45);border-radius:8px}
+html[data-estilo="juvenil"] .oh-datos-tiles li:hover{border-color:var(--j-chalk)}
+html[data-estilo="juvenil"] .oh-plan-section--datos .dato-big{font:400 2.1rem/1 var(--j-hand);color:var(--j-chalk)!important;white-space:nowrap}
+html[data-estilo="juvenil"] .oh-datos-nota{background:transparent;border:2px dashed rgba(238,241,228,.35);border-radius:8px}
+html[data-estilo="juvenil"] .oh-plan-section--datos .oh-dato-fuente,
+html[data-estilo="juvenil"] .oh-plan-section--datos .oh-dato-pie{opacity:.8}
+
+/* Tené en cuenta: post-it amarillo */
+html[data-estilo="juvenil"] .oh-plan-section--aviso{background:var(--j-note);color:var(--j-note-fg);border:0;border-radius:4px;box-shadow:0 8px 16px -10px rgba(0,0,0,.5)}
+html[data-estilo="juvenil"] .oh-plan-section--aviso::after{display:none}
+html[data-estilo="juvenil"] .oh-plan-section--aviso *{color:var(--j-note-fg)!important}
+html[data-estilo="juvenil"] .oh-plan-section--aviso .oh-plan-section__icon{border-color:var(--j-note-fg);background:transparent}
+
+/* ---------- Pie ---------- */
+html[data-estilo="juvenil"] .oh-footer{border-top:2px solid var(--v-fg);margin-top:28px}
+html[data-estilo="juvenil"] .oh-footer__base,
+html[data-estilo="juvenil"] .oh-footer a{font-family:var(--j-hand);font-size:1.2rem;color:var(--v-fg)}
+
+/* ---------- Avisos flotantes ---------- */
+html[data-estilo="juvenil"] .validation-toast{border-radius:8px;box-shadow:0 14px 30px -14px rgba(0,0,0,.55)}
+
+/* ==========================================================================
+   Cuenta, administración y guía: toman las variables; acá van los detalles de forma
+   ========================================================================== */
+html[data-estilo="juvenil"] .ac-shell{border-radius:8px;box-shadow:0 14px 30px -16px rgba(0,0,0,.5);border:1px solid var(--v-line)}
+html[data-estilo="juvenil"] .ac-pane .ac-input,
+html[data-estilo="juvenil"] .ac-pane .ac-google,
+html[data-estilo="juvenil"] .ac-pane .ac-submit{border-radius:12px}
+html[data-estilo="juvenil"] .ac-pane .ac-submit{box-shadow:0 3px 0 rgba(0,0,0,.28)}
+html[data-estilo="juvenil"] .ac-hero__btn{border-radius:12px}
+html[data-estilo="juvenil"] .ac-pane__head h1{font-weight:800}
+html[data-estilo="juvenil"] .ac-pane__head p,
+html[data-estilo="juvenil"] .ac-switchline{font-family:var(--v-font)}
+html[data-estilo="juvenil"] .ac-link{font-weight:800}
+html[data-estilo="juvenil"] .ac-profile .account-panel,
+html[data-estilo="juvenil"] .account-card,
+html[data-estilo="juvenil"] .ac-card,
+html[data-estilo="juvenil"] .panel{border-radius:8px}
+
+/* Sin movimiento: nada se anima */
+html[data-motion="off"][data-estilo="juvenil"] .oh-mk,
+html[data-motion="off"][data-estilo="juvenil"] .oh-brand__name::after,
+html[data-motion="off"][data-estilo="juvenil"] .rc-gauge,
+html[data-motion="off"][data-estilo="juvenil"] .chip[aria-pressed="true"]{animation:none}
+@media (prefers-reduced-motion:reduce){
+  html[data-estilo="juvenil"] .oh-mk,html[data-estilo="juvenil"] .oh-brand__name::after,html[data-estilo="juvenil"] .rc-gauge,html[data-estilo="juvenil"] .chip[aria-pressed="true"]{animation:none}
+}
+
+/* ==========================================================================
+   Cambio de público, tranquilo: los componentes se van flotando, un velo del fondo nuevo los tapa, y los nuevos entran subiendo
+   ========================================================================== */
+.oh-vela{position:fixed;inset:0;z-index:9999;pointer-events:none;opacity:0}
+.oh-vela--juvenil{background:
+  linear-gradient(90deg,transparent 0 78px,#ef6b6b 78px 80px,transparent 80px),
+  repeating-linear-gradient(180deg,transparent 0 35px,#c9d6ef 35px 36px),#fdfcf7}
+.oh-vela--oscuro{background:
+  radial-gradient(1.5px 1.5px at 12% 22%,#fff,transparent),radial-gradient(1.5px 1.5px at 78% 14%,#dbe9ff,transparent),
+  radial-gradient(2px 2px at 44% 66%,#fff,transparent),radial-gradient(1.5px 1.5px at 88% 72%,#fff,transparent),
+  radial-gradient(1.5px 1.5px at 24% 84%,#bcd6f5,transparent),radial-gradient(2px 2px at 64% 38%,#fff,transparent),
+  linear-gradient(160deg,#0a1521 0%,#12263b 60%,#0e1a2a 100%)}
+.oh-vela--claro{background:linear-gradient(180deg,#e9f0f4 0%,#d6e4ec 100%)}
+@media (prefers-reduced-motion:reduce){.oh-vela{display:none}}
+html[data-motion="off"] .oh-vela{display:none}
+html[data-estilo="juvenil"] .gu__pasos span,html[data-estilo="juvenil"] .gu__card p,html[data-estilo="juvenil"] .oh-faq details p{text-align:left;hyphens:none}

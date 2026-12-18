@@ -1,0 +1,8 @@
+.git
+**/build
+**/.gradle
+**/.idea
+**/node_modules
+.env
+.env.*
+*.zip

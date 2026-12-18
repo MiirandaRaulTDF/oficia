@@ -1,0 +1,11 @@
+ofi-cubos.min.js incluye three.js (https://threejs.org), licencia MIT.
+Copyright © 2010-2026 three.js authors
+
+Se concede permiso, sin cargo, a cualquier persona que obtenga una copia de este software y de los archivos de
+documentación asociados, para utilizarlo sin restricciones, incluyendo los derechos de usar, copiar, modificar,
+fusionar, publicar, distribuir, sublicenciar y/o vender copias, siempre que se incluya este aviso de copyright y de
+permiso en todas las copias o partes sustanciales del software. EL SOFTWARE SE ENTREGA "TAL CUAL", SIN GARANTÍA DE
+NINGÚN TIPO.
+
+El código del fondo está adaptado del componente "Background Cubes Grid" de Aceternity UI (https://ui.aceternity.com),
+convertido de React/Tailwind a JavaScript puro.

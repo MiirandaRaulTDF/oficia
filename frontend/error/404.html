@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex" />
+    <title>Página no encontrada · OficIA</title>
+    <meta name="theme-color" content="#0a1521" />
+    <link rel="icon" type="image/svg+xml" href="/logos/oficia-mark.svg" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/logos/oficia-32.png" />
+    <link rel="apple-touch-icon" href="/logos/oficia-180.png" />
+    <script>
+      (function () {
+        try {
+          // Cada visita nueva empieza en "Laboral"; el público elegido sólo se recuerda mientras dura la pestaña.
+          const juvenil = sessionStorage.getItem("oficia-estilo") === "juvenil";
+          const previo = localStorage.getItem("oficia-theme-previo");
+          const saved = !juvenil && previo ? previo : localStorage.getItem("oficia-theme");
+          document.documentElement.setAttribute("data-theme", saved === "light" ? "light" : "dark");
+          document.documentElement.setAttribute("data-estilo", juvenil ? "juvenil" : "normal");
+        } catch (error) {
+          document.documentElement.setAttribute("data-theme", "dark");
+        }
+      })();
+    </script>
+    <link rel="stylesheet" href="/ofi-tema.css?v=14" />
+    <link rel="stylesheet" href="/ofi-home.css?v=15" />
+    <link rel="stylesheet" href="/ofi-guia.css?v=4" />
+    <link rel="stylesheet" href="/ofi-juvenil.css?v=8" />
+  </head>
+  <body class="oh-page ofi-guia">
+    <a class="oh-skip" href="#contenido">Saltar al contenido</a>
+
+    <header class="oh-header" data-header>
+      <div class="oh-container oh-header__row">
+        <a href="/index.html" class="oh-brand" aria-label="OficIA, ir al inicio">
+          <img src="/logos/oficia-mark.svg" alt="" class="oh-brand__logo" width="42" height="42" />
+          <span class="oh-brand__text">
+            <span class="oh-brand__name">Ofic<span>IA</span></span>
+            <span class="oh-brand__tag">Página no encontrada</span>
+          </span>
+        </a>
+        <nav class="oh-nav" aria-label="Principal">
+          <a class="oh-nav__link oh-nav__link--hide-sm oh-solo-normal" href="/index.html#conversacion">Hablar con Ofi</a>
+          <a class="oh-nav__link oh-nav__link--hide-sm oh-solo-juvenil" href="/index.html#test-juvenil">Hacer el test</a>
+          <span class="oh-nav__account" data-nav-cuenta></span>
+          <button type="button" class="oh-motion" data-motion-toggle aria-pressed="false">
+            <i class="oh-motion__pause" data-icon="pause"></i>
+            <i class="oh-motion__play" data-icon="play"></i>
+          </button>
+          <div class="oh-sel" role="group" aria-label="Elegí tu recorrido">
+            <span class="oh-sel__thumb" aria-hidden="true"></span>
+            <button type="button" class="oh-sel__op" data-estilo-opt="normal" aria-pressed="true"><i data-icon="briefcase"></i><span>Laboral</span></button>
+            <button type="button" class="oh-sel__op" data-estilo-opt="juvenil" aria-pressed="false"><i data-icon="graduation-cap"></i><span>Vocacional</span></button>
+          </div>
+          <button type="button" class="oh-theme" data-theme-toggle aria-pressed="false">
+            <i class="oh-theme__sun" data-icon="sun"></i>
+            <i class="oh-theme__moon" data-icon="moon"></i>
+            <span class="oh-sr" data-theme-label>Modo claro</span>
+          </button>
+        </nav>
+      </div>
+    </header>
+
+        <main class="gu lg" id="contenido">
+      <div class="oh-container gu__col">
+        <header class="gu__hero v-entra">
+          <div class="gu__ofi" data-ofi-hero></div>
+          <div>
+            <p class="gu__kicker"><i data-icon="compass"></i>Error 404</p>
+            <h1>No encontramos esa página</h1>
+            <p class="gu__lead">Puede que la dirección esté mal escrita o que la página ya no exista. Ofi se quedó sin pistas, pero desde el inicio podés retomar el camino.</p>
+          </div>
+        </header>
+        <p class="gu__go lg__acciones">
+          <a href="/index.html" class="oh-btn oh-btn--primary oh-btn--lg">Ir al inicio<i data-icon="arrow-up-right"></i></a>
+          <a href="/index.html#conversacion" class="oh-btn oh-btn--ghost oh-btn--lg oh-solo-normal">Hablar con Ofi</a>
+          <a href="/index.html#test-juvenil" class="oh-btn oh-btn--ghost oh-btn--lg oh-solo-juvenil">Hacer el test</a>
+          <a href="/guia.html" class="oh-btn oh-btn--ghost oh-btn--lg">Cómo funciona Ofi</a>
+        </p>
+      </div>
+    </main>
+
+    <footer class="oh-footer">
+      <div class="oh-container oh-footer__base">
+        <span>© 2026 OficIA · Proyecto educativo · CENT 35, Río Grande</span>
+        <nav class="oh-footer__links" aria-label="Información del sitio">
+          <a href="/guia.html">Cómo funciona Ofi</a>
+          <a href="/privacidad.html">Privacidad y condiciones</a>
+          <a href="mailto:miiranda.raul.50@gmail.com">Contacto</a>
+        </nav>
+      </div>
+    </footer>
+
+    <script src="/icons.js?v=3"></script>
+    <script src="/theme.js?v=8"></script>
+    <script src="/ofi-fondo.js?v=8"></script>
+    <script src="/ofi-mascota.js?v=1"></script>
+    <script>document.querySelector("[data-ofi-hero]").innerHTML = OfiUI.mascota("aviso", "ofi--xl");</script>
+    <script src="/oficia-ui.js?v=7"></script>
+  </body>
+</html>

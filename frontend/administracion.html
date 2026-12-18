@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="referrer" content="no-referrer" />
+  <meta name="robots" content="noindex" />
+  <meta name="description" content="Administración del catálogo de OficIA." />
+  <title>Administración · OficIA</title>
+  <link rel="icon" type="image/svg+xml" href="logos/oficia-mark.svg" />
+  <link rel="icon" type="image/png" sizes="32x32" href="logos/oficia-32.png" />
+  <link rel="apple-touch-icon" href="logos/oficia-180.png" />
+  <script>try{var j=sessionStorage.getItem("oficia-estilo")==="juvenil",pv=localStorage.getItem("oficia-theme-previo"),sv=!j&&pv?pv:localStorage.getItem("oficia-theme");document.documentElement.dataset.theme=sv==="light"?"light":"dark";document.documentElement.dataset.estilo=j?"juvenil":"normal"}catch{document.documentElement.dataset.theme="dark"}</script>
+  <link rel="stylesheet" href="styles.css?v=6" />
+  <link rel="stylesheet" href="oficia-ui.css?v=6" />
+  <link rel="stylesheet" href="cuenta.css?v=3" />
+  <link rel="stylesheet" href="administracion.css?v=3" />
+  <link rel="stylesheet" href="ofi-tema.css?v=14" />
+  <link rel="stylesheet" href="ofi-paginas.css?v=2" />
+  <link rel="stylesheet" href="ofi-juvenil.css?v=8" />
+  </head>
+<body class="oh-page ac-page ad-page">
+  <header class="oh-header" data-header>
+    <div class="oh-container oh-header__row">
+      <a href="index.html" class="oh-brand" aria-label="OficIA Administración, ir al inicio">
+        <img src="logos/oficia-mark.svg" alt="" class="oh-brand__logo" width="40" height="40" />
+        <span class="oh-brand__text">
+          <span class="oh-brand__name">Ofic<span>IA</span></span>
+          <span class="oh-brand__tag">Administración</span>
+        </span>
+      </a>
+      <nav class="oh-nav" aria-label="Principal">
+        <a class="oh-nav__link" href="index.html">Ver sitio</a>
+        <button id="admin-logout" class="oh-nav__link oh-nav__link--strong ad-logout is-hidden" type="button">Cerrar sesión</button>
+        <button type="button" class="oh-motion" data-motion-toggle aria-pressed="false">
+          <i class="oh-motion__pause" data-icon="pause"></i>
+          <i class="oh-motion__play" data-icon="play"></i>
+        </button>
+        <div class="oh-sel" role="group" aria-label="Elegí tu recorrido">
+            <span class="oh-sel__thumb" aria-hidden="true"></span>
+            <button type="button" class="oh-sel__op" data-estilo-opt="normal" aria-pressed="true"><i data-icon="briefcase"></i><span>Laboral</span></button>
+            <button type="button" class="oh-sel__op" data-estilo-opt="juvenil" aria-pressed="false"><i data-icon="graduation-cap"></i><span>Vocacional</span></button>
+          </div>
+          <button type="button" class="oh-theme" data-theme-toggle aria-pressed="false">
+          <i class="oh-theme__sun" data-icon="sun"></i>
+          <i class="oh-theme__moon" data-icon="moon"></i>
+          <span class="oh-sr" data-theme-label>Modo claro</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="ac-main ad-main">
+    <div class="oh-aurora" aria-hidden="true"><span></span><span></span><span></span></div>
+
+    <!-- ===================== INGRESO ===================== -->
+    <section id="admin-login" class="oh-container ad-login" aria-labelledby="admin-login-title">
+      <div class="ad-login__card">
+        <div class="ad-shield" aria-hidden="true">
+          <i data-icon="shield-check"></i>
+        </div>
+        <h1 id="admin-login-title">Panel de administración</h1>
+        <p>Ingresá con una cuenta con rol de administrador. El permiso se vuelve a verificar en el servidor en cada acción.</p>
+        <form id="admin-login-form" class="account-form" novalidate>
+          <label class="ac-field"><span class="ac-field__label">Correo</span>
+            <span class="ac-input"><i data-icon="mail"></i><input name="email" type="email" maxlength="254" autocomplete="username" placeholder="admin@institucion.gob.ar" required /></span>
+          </label>
+          <label class="ac-field"><span class="ac-field__label">Contraseña</span>
+            <span class="ac-input"><i data-icon="lock"></i><input name="password" type="password" maxlength="72" autocomplete="current-password" required /></span>
+          </label>
+          <button class="oh-btn oh-btn--primary ac-submit" type="submit">Ingresar al panel</button>
+          <p id="admin-login-message" class="account-message" role="status"></p>
+        </form>
+        <details class="ad-help">
+          <summary>¿Primera vez? Cómo se crea la cuenta inicial</summary>
+          <p>Al iniciar Spring Boot, si están definidas las variables de entorno <code>OFICIA_ADMIN_EMAIL</code> y <code>OFICIA_ADMIN_PASSWORD</code>, se crea esa cuenta de administración. Las claves nunca se guardan en el código.</p>
+        </details>
+      </div>
+    </section>
+
+    <!-- ===================== PANEL ===================== -->
+    <section id="admin-panel" class="oh-container ad-panel is-hidden" aria-labelledby="admin-title">
+      <div class="ad-hero">
+        <div>
+          <h1 id="admin-title">Hola, <span id="admin-name" class="oh-gradient">equipo</span></h1>
+          <p id="admin-greeting"></p>
+        </div>
+        <div class="ad-hero__actions">
+          <span id="admin-updated" class="ad-updated"></span>
+          <button class="oh-btn oh-btn--ghost ac-btn-sm" data-reload="all" type="button">↻ Actualizar todo</button>
+        </div>
+      </div>
+
+      <div id="admin-message" class="admin-global-message" role="status" aria-live="polite"></div>
+
+      <nav class="admin-tabs" role="tablist" aria-label="Secciones de administración">
+        <button class="is-active" role="tab" aria-selected="true" data-tab="users"><i data-icon="users"></i>Personas</button>
+        <button role="tab" aria-selected="false" data-tab="courses"><i data-icon="book-open"></i>Cursos</button>
+      </nav>
+
+      <!-- Personas -->
+      <section class="ac-panel admin-section" data-panel="users" aria-labelledby="h-users">
+        <div class="admin-section-heading">
+          <div><h2 id="h-users">Cuentas registradas</h2><p>Suspender una cuenta es una baja lógica: no se borra su historial.</p></div>
+          <label class="ad-search"><i data-icon="search"></i><input type="search" data-filter="users" placeholder="Buscar por nombre, correo o rubro" aria-label="Buscar personas" /></label>
+        </div>
+        <div class="table-wrap"><table><thead><tr><th>Persona</th><th>Correo</th><th>Rubro</th><th>Alta</th><th>Estado</th><th><span class="oh-sr">Acción</span></th></tr></thead><tbody id="users-table"></tbody></table></div>
+        <p id="users-empty" class="admin-empty is-hidden">Todavía no hay cuentas registradas.</p>
+      </section>
+
+      <!-- Cursos -->
+      <section class="ac-panel admin-section is-hidden" data-panel="courses" aria-labelledby="h-courses">
+        <div class="admin-section-heading">
+          <div><h2 id="h-courses">Catálogo de cursos</h2><p>Alta, modificación y baja lógica del catálogo que usa el orientador.</p></div>
+          <button class="oh-btn oh-btn--primary ac-btn-sm" type="button" data-new="course-form">＋ Nuevo curso</button>
+        </div>
+        <form id="course-form" class="admin-form ad-editor is-hidden" novalidate>
+          <div class="ad-editor__head"><h3 data-editor-title>Nuevo curso</h3><button type="button" class="ad-close" data-close="course-form" aria-label="Cerrar formulario">✕</button></div>
+          <input name="id" type="hidden" />
+          <div class="admin-form-grid">
+            <label class="ac-field ad-span2"><span class="ac-field__label">Nombre del curso *</span><span class="ac-input ac-input--plain"><input name="nombre" maxlength="350" required /></span></label>
+            <label class="ac-field"><span class="ac-field__label">Institución</span><span class="ac-input ac-input--plain"><input name="institucion" maxlength="200" list="lista-instituciones" /></span></label>
+            <label class="ac-field"><span class="ac-field__label">Teléfono de la institución</span><span class="ac-input ac-input--plain"><input name="institucionTelefono" maxlength="80" placeholder="Ej.: 436200 interno 2074" /></span></label>
+            <label class="ac-field"><span class="ac-field__label">Tipo</span><select class="oh-select" name="tipo" data-catalogo="tiposCurso" data-guia="Sin tipo"></select></label>
+            <label class="ac-field"><span class="ac-field__label">Duración</span><span class="ac-input ac-input--plain"><input name="duracion" maxlength="120" placeholder="Ej.: 3 meses" /></span></label>
+            <label class="ac-field"><span class="ac-field__label">Modalidad</span><select class="oh-select" name="modalidad" data-catalogo="modalidades" data-sin-guia></select></label>
+            <label class="ac-field"><span class="ac-field__label">Rubro</span><select class="oh-select" name="rubro" data-catalogo="rubros" data-guia="Sin rubro"></select></label>
+            <label class="ac-field"><span class="ac-field__label">Materias</span><span class="ac-input ac-input--plain"><input name="cantidadMaterias" type="number" min="0" max="500" /></span></label>
+            <label class="ac-field ad-span2"><span class="ac-field__label">Lugar</span><span class="ac-input ac-input--plain"><input name="lugar" maxlength="500" /></span></label>
+            <label class="ac-field ad-span2"><span class="ac-field__label">URL de inscripción o fuente</span><span class="ac-input ac-input--plain"><input name="urlFuente" type="url" maxlength="1500" placeholder="https://…" /></span></label>
+            <label class="ac-field admin-span"><span class="ac-field__label">Requisitos</span><span class="ac-input ac-input--plain"><input name="requisitos" maxlength="1500" /></span></label>
+            <label class="ac-field admin-span"><span class="ac-field__label">Descripción</span><span class="ac-input ac-input--plain ac-input--area"><textarea name="descripcion" maxlength="6000" rows="3"></textarea></span></label>
+          </div>
+          <div class="admin-actions"><button class="oh-btn oh-btn--primary" type="submit" data-submit-label="Guardar curso">Guardar curso</button><button id="course-reset" class="oh-btn oh-btn--ghost" type="button">Limpiar</button><span id="course-form-message" class="account-message"></span></div>
+        </form>
+        <div class="ad-toolbar">
+          <label class="ad-search"><i data-icon="search"></i><input type="search" data-filter="courses" placeholder="Buscar curso, institución o rubro" aria-label="Buscar cursos" /></label>
+          <div class="ad-seg" role="group" aria-label="Filtrar cursos por estado"><button type="button" class="is-on" data-state="courses" data-value="todos">Todos</button><button type="button" data-state="courses" data-value="activos">Activos</button><button type="button" data-state="courses" data-value="inactivos">De baja</button></div>
+        </div>
+        <div class="ad-views" role="group" aria-label="Forma de ver los cursos">
+          <button type="button" class="is-on" data-view="grupos"><i data-icon="layers"></i>Por institución</button>
+          <button type="button" data-view="lista"><i data-icon="list"></i>Lista paginada</button>
+          <span id="courses-count" class="ad-count" aria-live="polite"></span>
+        </div>
+        <div id="courses-groups" class="ad-groups"></div>
+        <div id="courses-list-view" class="is-hidden">
+          <div class="table-wrap"><table><thead><tr><th>Curso</th><th>Institución</th><th>Rubro</th><th>Estado</th><th><span class="oh-sr">Acciones</span></th></tr></thead><tbody id="courses-table"></tbody></table></div>
+          <nav id="courses-pager" class="ad-pager" aria-label="Páginas de cursos"></nav>
+        </div>
+        <datalist id="lista-instituciones"></datalist>
+      </section>
+    </section>
+  </main>
+
+  <footer class="oh-footer ac-footer">
+    <div class="oh-container oh-footer__base">
+      <span>© 2026 OficIA · Proyecto educativo · CENT 35, Río Grande</span>
+      <a href="privacidad.html">Privacidad y condiciones</a>
+      <span>Acceso restringido a administradores. Cada cambio es una baja o edición lógica.</span>
+    </div>
+  </footer>
+
+  <div id="ac-toast" class="ac-toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="icons.js?v=3"></script>
+  <script src="ofi-fondo.js?v=8"></script>
+  <script src="theme.js?v=8"></script>
+  <script src="oficia-ui.js?v=7"></script>
+  <script src="catalogos.js?v=2"></script>
+  <script src="administracion.js?v=4" defer></script>
+</body>
+</html>

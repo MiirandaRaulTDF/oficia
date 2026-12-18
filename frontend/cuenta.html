@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="referrer" content="no-referrer" />
+  <meta name="description" content="Ingresá o creá tu cuenta de OficIA para guardar tus rutas de formación y tu perfil." />
+  <title>Tu cuenta · OficIA</title>
+  <link rel="icon" type="image/svg+xml" href="logos/oficia-mark.svg" />
+  <link rel="icon" type="image/png" sizes="32x32" href="logos/oficia-32.png" />
+  <link rel="apple-touch-icon" href="logos/oficia-180.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="OficIA" />
+  <meta property="og:locale" content="es_AR" />
+  <meta property="og:title" content="Tu cuenta · OficIA" />
+  <meta property="og:description" content="Ingresá o creá tu cuenta de OficIA para guardar tus rutas de formación y tu perfil." />
+  <meta property="og:image" content="logos/oficia-compartir.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="OficIA, orientación y formación en Río Grande" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="theme-color" content="#0a1521" />
+  <script>try{var j=false;if(sessionStorage.getItem("oficia-estilo")==="juvenil"){sessionStorage.setItem("oficia-estilo","normal");var p0=localStorage.getItem("oficia-theme-previo");if(p0){localStorage.setItem("oficia-theme",p0);localStorage.removeItem("oficia-theme-previo")}}var sv=localStorage.getItem("oficia-theme");document.documentElement.dataset.theme=sv==="light"?"light":"dark";document.documentElement.dataset.estilo="normal"}catch{document.documentElement.dataset.theme="dark"}</script>
+  <link rel="stylesheet" href="styles.css?v=6" />
+  <link rel="stylesheet" href="oficia-ui.css?v=6" />
+  <link rel="stylesheet" href="cuenta.css?v=5" />
+  <link rel="stylesheet" href="ofi-tema.css?v=18" />
+  <link rel="stylesheet" href="ofi-paginas.css?v=2" />
+  <link rel="stylesheet" href="ofi-acceso.css?v=11" />
+  <link rel="stylesheet" href="ofi-juvenil.css?v=8" />
+  </head>
+<body class="oh-page ac-page" data-solo-laboral>
+  <a class="oh-skip" href="#contenido">Saltar al contenido</a>
+
+  <header class="oh-header" data-header>
+    <div class="oh-container oh-header__row">
+      <a href="index.html" class="oh-brand" aria-label="OficIA Acceso y perfil, ir al inicio">
+        <img src="logos/oficia-mark.svg" alt="" class="oh-brand__logo" width="40" height="40" />
+        <span class="oh-brand__text">
+          <span class="oh-brand__name">Ofic<span>IA</span></span>
+          <span class="oh-brand__tag">Acceso y perfil</span>
+        </span>
+      </a>
+      <nav class="oh-nav" aria-label="Principal">
+        <a class="oh-nav__link oh-nav__link--hide-sm" href="guia.html">Guía de uso</a>
+        <a class="oh-nav__link oh-nav__link--strong" href="index.html#formulario">Armar mi ruta</a>
+        <button type="button" class="oh-motion" data-motion-toggle aria-pressed="false">
+          <i class="oh-motion__pause" data-icon="pause"></i>
+          <i class="oh-motion__play" data-icon="play"></i>
+        </button>
+        <div class="oh-sel" role="group" aria-label="Elegí tu recorrido">
+            <span class="oh-sel__thumb" aria-hidden="true"></span>
+            <button type="button" class="oh-sel__op" data-estilo-opt="normal" aria-pressed="true"><i data-icon="briefcase"></i><span>Laboral</span></button>
+            <button type="button" class="oh-sel__op" data-estilo-opt="juvenil" aria-pressed="false"><i data-icon="graduation-cap"></i><span>Vocacional</span></button>
+          </div>
+          <button type="button" class="oh-theme" data-theme-toggle aria-pressed="false">
+          <i class="oh-theme__sun" data-icon="sun"></i>
+          <i class="oh-theme__moon" data-icon="moon"></i>
+          <span class="oh-sr" data-theme-label>Modo claro</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido" class="ac-main">
+    <div class="oh-aurora" aria-hidden="true"><span></span><span></span><span></span></div>
+
+    <!-- ===================== ACCESO ===================== -->
+    <section id="auth-view" class="oh-container ac-auth ac-auth--split" aria-labelledby="account-title">
+      <div class="ac-shell" data-modo="login" data-vista="login">
+
+        <!-- Mitad con los formularios: se desliza de un lado al otro al cambiar entre ingresar y registrarse -->
+        <div class="ac-pane ac-pane--forms">
+          <header class="ac-pane__head">
+            <h1 id="account-title">Bienvenido de vuelta</h1>
+            <p id="account-sub">Ingresá tus datos para iniciar sesión.</p>
+          </header>
+
+          <div class="ac-views">
+            <!-- Iniciar sesión -->
+            <div class="ac-view is-active" data-vista="login">
+              <form id="login-form" class="account-form" novalidate>
+                <label class="ac-field"><span class="ac-field__label">Correo electrónico</span>
+                  <span class="ac-input"><i data-icon="mail"></i><input name="email" type="email" autocomplete="email" maxlength="254" placeholder="tunombre@correo.com" data-regla="email" required /></span>
+                </label>
+                <div class="ac-field"><span class="ac-field__label"><label for="login-password">Contraseña</label></span>
+                  <span class="ac-input"><i data-icon="lock"></i><input id="login-password" name="password" type="password" autocomplete="current-password" minlength="10" maxlength="72" placeholder="Tu contraseña" required /></span>
+                </div>
+                <div class="ac-row"><button id="show-recovery" class="ac-link" type="button">¿Olvidaste tu contraseña?</button></div>
+                <button class="oh-btn oh-btn--primary ac-submit" type="submit">Iniciar sesión <span aria-hidden="true">→</span></button>
+                <p id="login-message" class="account-message" role="status"></p>
+              </form>
+            </div>
+
+            <!-- Crear cuenta -->
+            <div class="ac-view" data-vista="register" inert aria-hidden="true">
+              <form id="register-form" class="account-form" novalidate>
+                <div class="account-two-cols">
+                  <label class="ac-field"><span class="ac-field__label">Nombre</span>
+                    <span class="ac-input"><i data-icon="user"></i><input name="nombre" maxlength="50" autocomplete="given-name" placeholder="Ana" data-regla="nombre" required /></span>
+                  </label>
+                  <label class="ac-field"><span class="ac-field__label">Apellido</span>
+                    <span class="ac-input ac-input--plain"><input name="apellido" maxlength="50" autocomplete="family-name" placeholder="Pérez" data-regla="apellido" required /></span>
+                  </label>
+                </div>
+                <label class="ac-field"><span class="ac-field__label">Correo electrónico</span>
+                  <span class="ac-input"><i data-icon="mail"></i><input name="email" type="email" maxlength="254" autocomplete="email" placeholder="tunombre@correo.com" data-regla="email" required /></span>
+                </label>
+                <div class="account-two-cols ac-pass-cols">
+                <label class="ac-field"><span class="ac-field__label">Contraseña</span>
+                  <span class="ac-input"><i data-icon="lock"></i><input name="password" type="password" minlength="10" maxlength="72" autocomplete="new-password" placeholder="Creá una contraseña" data-strength data-regla="clave" required /></span>
+                </label>
+                <label class="ac-field"><span class="ac-field__label">Repetila</span>
+                  <span class="ac-input"><i data-icon="check"></i><input name="confirmacion" type="password" minlength="10" maxlength="72" autocomplete="new-password" placeholder="Escribila de nuevo" data-match="password" required /></span>
+                </label>
+                </div>
+                <p class="ac-pass-hint">La contraseña lleva de 10 a 72 caracteres, con letras y números.</p>
+                <p class="ac-consent">Al crear tu cuenta aceptás las <a href="privacidad.html#condiciones" target="_blank" rel="noopener noreferrer">condiciones de uso</a> y la <a href="privacidad.html#privacidad" target="_blank" rel="noopener noreferrer">política de privacidad</a>.</p>
+                <button class="oh-btn oh-btn--primary ac-submit" type="submit">Crear cuenta <span aria-hidden="true">→</span></button>
+                <p id="register-message" class="account-message" role="status"></p>
+              </form>
+            </div>
+
+            <!-- Recuperar contraseña -->
+            <div class="ac-view" data-vista="recovery" inert aria-hidden="true">
+              <section id="recovery-view" class="recovery-panel" aria-label="Recuperar el acceso">
+                <p id="recovery-help">Te enviamos un enlace válido por 20 minutos. Si entrás con Google, recuperá tu cuenta desde Google.</p>
+                <form id="recovery-form" class="account-form" novalidate>
+                  <label class="ac-field"><span class="ac-field__label">Correo de tu cuenta</span>
+                    <span class="ac-input"><i data-icon="mail"></i><input name="email" type="email" autocomplete="email" maxlength="254" placeholder="tunombre@correo.com" data-regla="email" required /></span>
+                  </label>
+                  <button class="oh-btn oh-btn--primary ac-submit" type="submit">Enviar enlace <span aria-hidden="true">→</span></button>
+                </form>
+                <form id="reset-form" class="account-form is-hidden" novalidate>
+                  <label class="ac-field"><span class="ac-field__label">Nueva contraseña <small>10 a 72 caracteres, con letras y números</small></span>
+                    <span class="ac-input"><i data-icon="lock"></i><input name="nueva" type="password" autocomplete="new-password" minlength="10" maxlength="72" data-strength data-regla="clave" required /></span>
+                  </label>
+                  <label class="ac-field"><span class="ac-field__label">Repetí la nueva contraseña</span>
+                    <span class="ac-input"><i data-icon="check"></i><input name="confirmacion" type="password" autocomplete="new-password" minlength="10" maxlength="72" data-match="nueva" required /></span>
+                  </label>
+                  <button class="oh-btn oh-btn--primary ac-submit" type="submit">Guardar nueva contraseña <span aria-hidden="true">→</span></button>
+                </form>
+                <p id="recovery-message" class="account-message" role="status" aria-live="polite"></p>
+                <button id="back-login" class="ac-link ac-back" type="button">← Volver a iniciar sesión</button>
+              </section>
+            </div>
+
+            <!-- Código de verificación del correo -->
+            <div class="ac-view" data-vista="verify" inert aria-hidden="true">
+              <section id="verify-view" class="recovery-panel verify-panel" aria-label="Código de verificación">
+                <p>Te enviamos un código de 6 dígitos a <strong id="verify-email"></strong>. Vence en 15 minutos y sirve una sola vez.</p>
+                <form id="verify-form" class="account-form" novalidate>
+                  <label class="ac-field verify-code"><span class="ac-field__label">Escribí el código</span>
+                    <span class="ac-input"><i data-icon="shield"></i><input name="codigo" inputmode="numeric" pattern="[0-9]*" maxlength="6" autocomplete="one-time-code" placeholder="······" required /></span>
+                  </label>
+                  <button class="oh-btn oh-btn--primary ac-submit" type="submit">Verificar y crear mi cuenta <span aria-hidden="true">→</span></button>
+                  <p id="verify-message" class="account-message" role="status" aria-live="polite"></p>
+                </form>
+                <div class="verify-help">
+                  <p><strong>¿No te llegó?</strong> Puede tardar un minuto. Revisá también la carpeta de correo no deseado.</p>
+                  <button id="verify-resend" type="button" class="ac-link">Reenviar código</button>
+                </div>
+                <button id="verify-back" class="ac-link ac-back" type="button">← Cambiar correo o datos</button>
+              </section>
+            </div>
+          </div>
+
+          <!-- Ingresar con Google (se muestra sólo en iniciar sesión y crear cuenta) -->
+          <div id="google-section" class="ac-social">
+            <div class="auth-divider"><span>o</span></div>
+            <button id="google-login" class="ac-google" type="button" disabled aria-describedby="google-status">
+              <span class="ac-google__icon"><img src="logos/google-g.png" width="20" height="20" alt="" aria-hidden="true" /></span>
+              <span id="google-label">Continuar con Google</span>
+            </button>
+            <p id="google-status" class="account-message ac-google__status" role="status">Comprobando disponibilidad de Google…</p>
+            <p class="ac-consent ac-consent--google">Si creás tu cuenta con Google, aceptás las <a href="privacidad.html#condiciones" target="_blank" rel="noopener noreferrer">condiciones de uso</a> y la <a href="privacidad.html#privacidad" target="_blank" rel="noopener noreferrer">política de privacidad</a>.</p>
+            <p class="ac-switchline" data-para="login">¿No tenés cuenta? <button type="button" class="ac-link" data-go="register">Registrate</button></p>
+            <p class="ac-switchline" data-para="register">¿Ya tenés cuenta? <button type="button" class="ac-link" data-go="login">Iniciá sesión</button></p>
+          </div>
+
+          <p class="account-privacy"><i data-icon="shield"></i>Tu perfil es privado. OficIA nunca ve tu contraseña de Google.</p>
+        </div>
+
+        <!-- Mitad con la imagen: cambia de lado con una transición suave -->
+        <aside class="ac-hero" aria-label="Bienvenida a OficIA">
+          <div class="ac-hero__slide ac-hero__slide--login">
+            <div class="ac-hero__text">
+              <h2>¡Qué bueno verte de nuevo!</h2>
+              <p>Ingresá para ver tus rutas guardadas y seguir armando tu camino de formación en Río Grande.</p>
+              <button type="button" class="ac-hero__btn" data-go="register">Registrarse</button>
+            </div>
+          </div>
+          <div class="ac-hero__slide ac-hero__slide--register">
+            <div class="ac-hero__text">
+              <h2>¡Sumate a OficIA!</h2>
+              <p>Creá tu cuenta gratis, guardá tus rutas de formación y completá tu perfil cuando quieras.</p>
+              <button type="button" class="ac-hero__btn" data-go="login">Ya tengo cuenta: iniciar sesión</button>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ===================== PERFIL ===================== -->
+    <section id="profile-view" class="oh-container ac-profile is-hidden" aria-labelledby="profile-title">
+
+      <!-- Columna fija: quién sos, qué tan completo está tu perfil y las secciones de la cuenta -->
+      <aside class="ac-side" aria-label="Tu cuenta">
+        <div class="ac-me">
+          <div id="profile-avatar" class="profile-avatar" aria-hidden="true">O</div>
+          <h1 id="profile-title">Tu perfil OficIA</h1>
+          <p id="profile-email" class="ac-me__mail"></p>
+          <span id="profile-access" class="ac-pill"></span>
+        </div>
+
+        <div class="ac-complete" aria-live="polite">
+          <svg class="ac-ring" viewBox="0 0 44 44" aria-hidden="true"><circle class="ac-ring__bg" cx="22" cy="22" r="18"/><circle id="complete-ring" class="ac-ring__fg" cx="22" cy="22" r="18" pathLength="100"/></svg>
+          <div class="ac-complete__txt">
+            <b><span id="complete-pct">0</span>% completo</b>
+            <small id="complete-hint">Cuanto más completo, más respuestas te adelanta Ofi.</small>
+          </div>
+        </div>
+
+        <nav class="ac-nav" role="tablist" aria-orientation="vertical" aria-label="Secciones de tu cuenta">
+          <button type="button" class="ac-nav__item" role="tab" id="tab-rutas" aria-controls="panel-rutas" data-section="rutas"><i data-icon="compass"></i><span>Mis rutas</span><em id="nav-count" class="ac-badge" hidden>0</em></button>
+          <button type="button" class="ac-nav__item" role="tab" id="tab-datos" aria-controls="panel-datos" data-section="datos"><i data-icon="user"></i><span>Datos personales</span></button>
+          <button type="button" class="ac-nav__item" role="tab" id="tab-laboral" aria-controls="panel-laboral" data-section="laboral"><i data-icon="briefcase"></i><span>Perfil laboral</span><em id="nav-pending" class="ac-badge ac-badge--warn" hidden>!</em></button>
+          <button type="button" class="ac-nav__item" role="tab" id="tab-seguridad" aria-controls="panel-seguridad" data-section="seguridad"><i data-icon="shield"></i><span>Seguridad</span></button>
+        </nav>
+
+        <button id="logout-button" type="button" class="oh-btn oh-btn--ghost ac-logout"><i data-icon="log-out"></i>Cerrar sesión</button>
+      </aside>
+
+      <div class="ac-content">
+
+        <!-- ---- Mis rutas ---- -->
+        <section id="panel-rutas" class="ac-panel" role="tabpanel" aria-labelledby="tab-rutas" data-panel="rutas">
+          <header class="ac-head">
+            <div><h2 id="history-title">Mis rutas</h2><p id="history-message" class="account-message" role="status"></p></div>
+            <button id="reload-history" class="oh-btn oh-btn--ghost ac-btn-sm" type="button">↻ Actualizar</button>
+          </header>
+          <div id="hist-summary" class="ac-summary is-hidden">
+            <div class="ac-stats" id="hist-stats"></div>
+            <div class="ac-areas"><h3>Áreas que más te sugirió Ofi</h3><div id="hist-areas" class="ac-areas__list"></div></div>
+          </div>
+          <div id="history-list" class="history-list"></div>
+        </section>
+
+        <!-- ---- Datos y perfil: un solo formulario, con un solo botón de guardar ---- -->
+        <form id="profile-form" class="account-form" novalidate>
+          <section id="panel-datos" class="ac-panel is-hidden" role="tabpanel" aria-labelledby="tab-datos" data-panel="datos">
+            <header class="ac-head"><div><h2>Datos personales</h2><p class="ac-lead">Así te ve OficIA. El correo es el de tu cuenta y no se cambia desde acá.</p></div></header>
+            <div class="account-two-cols">
+              <label class="ac-field"><span class="ac-field__label">Nombre</span><span class="ac-input ac-input--plain"><input name="nombre" maxlength="100" autocomplete="given-name" required /></span></label>
+              <label class="ac-field"><span class="ac-field__label">Apellido</span><span class="ac-input ac-input--plain"><input name="apellido" maxlength="100" autocomplete="family-name" required /></span></label>
+              <label class="ac-field"><span class="ac-field__label">Localidad</span><span class="ac-input ac-input--plain"><input name="localidad" maxlength="120" autocomplete="address-level2" /></span></label>
+              <div class="ac-field"><span class="ac-field__label">Correo de la cuenta</span><span class="ac-input ac-input--plain ac-input--locked"><i data-icon="lock"></i><input id="profile-email-field" type="email" readonly tabindex="-1" aria-readonly="true" /></span></div>
+            </div>
+          </section>
+
+          <section id="panel-laboral" class="ac-panel is-hidden" role="tabpanel" aria-labelledby="tab-laboral" data-panel="laboral">
+            <header class="ac-head"><div><h2>Perfil laboral</h2><p class="ac-lead">Ofi usa estos datos para adelantarte respuestas en la charla. Todo se elige de una lista, igual que en el chat.</p></div></header>
+            <div class="ac-grid3">
+              <label class="ac-field"><span class="ac-field__label">Rubro actual o anterior</span><select class="oh-select" name="sectorPrevio" data-catalogo="rubros"></select></label>
+              <label class="ac-field"><span class="ac-field__label">Años de experiencia</span><span class="ac-input ac-input--plain"><input name="aniosExperiencia" type="number" min="0" max="80" inputmode="numeric" placeholder="0" /></span></label>
+              <label class="ac-field"><span class="ac-field__label">Nivel educativo</span><select class="oh-select" name="nivelEducativo" data-catalogo="niveles"></select></label>
+              <label class="ac-field"><span class="ac-field__label">Situación actual</span><select class="oh-select" name="situacionActual" data-catalogo="situaciones"></select></label>
+              <label class="ac-field"><span class="ac-field__label">Tiempo disponible</span><select class="oh-select" name="disponibilidadHoraria" data-catalogo="tiempos"></select></label>
+              <label class="ac-field"><span class="ac-field__label">Interés principal</span><select class="oh-select" name="intereses" data-catalogo="intereses"></select></label>
+            </div>
+
+            <fieldset class="ac-skills">
+              <legend>Habilidades <small id="skills-count">Ninguna elegida</small></legend>
+              <div id="skills-grid" class="ac-chips"></div>
+              <p id="skills-legacy" class="ac-note is-hidden"></p>
+            </fieldset>
+
+            <label class="ac-field"><span class="ac-field__label">Algo más que quieras que tengamos en cuenta <small id="comment-count">0 / 1200</small></span><span class="ac-input ac-input--plain ac-input--area"><textarea name="comentarioLibre" maxlength="1200" rows="3"></textarea></span></label>
+
+            <label class="ac-switchbox ac-alerts"><input name="recibirNotificaciones" type="checkbox" /><span class="ac-toggle" aria-hidden="true"></span><span><b>Avisos de cursos nuevos</b><small>Te escribimos cuando se suma un curso relacionado con tu perfil.</small></span></label>
+          </section>
+
+          <!-- Barra de guardado: aparece sola cuando hay cambios sin guardar -->
+          <div id="savebar" class="ac-savebar" hidden>
+            <span class="ac-savebar__txt"><i data-icon="info"></i><span id="profile-message" class="account-message" role="status">Tenés cambios sin guardar.</span></span>
+            <span class="ac-savebar__btns"><button type="button" id="discard-changes" class="oh-btn oh-btn--ghost ac-btn-sm">Descartar</button><button type="submit" class="oh-btn oh-btn--primary ac-btn-sm">Guardar cambios</button></span>
+          </div>
+        </form>
+
+        <!-- ---- Seguridad: dos tarjetas del mismo alto ---- -->
+        <section id="panel-seguridad" class="ac-panel is-hidden" role="tabpanel" aria-labelledby="tab-seguridad" data-panel="seguridad">
+          <header class="ac-head"><div><h2>Seguridad</h2><p class="ac-lead">Tu contraseña y tu cuenta, en un solo lugar.</p></div></header>
+          <div class="ac-sec-grid">
+            <article class="ac-card-sec">
+              <span class="ac-card-sec__icon" aria-hidden="true"><i data-icon="key"></i></span>
+              <h3>Contraseña</h3>
+              <p id="google-password-note" class="ac-card-sec__txt is-hidden"><img src="logos/google-g.png" width="18" height="18" alt="" />Entrás con Google: tu contraseña se administra desde tu cuenta de Google.</p>
+              <form id="password-form" class="account-form ac-card-sec__form">
+                <label class="ac-field"><span class="ac-field__label">Contraseña actual</span><span class="ac-input"><i data-icon="lock"></i><input name="claveActual" type="password" autocomplete="current-password" required /></span></label>
+                <label class="ac-field"><span class="ac-field__label">Nueva contraseña <small>10 a 72 caracteres</small></span><span class="ac-input"><i data-icon="shield"></i><input name="claveNueva" type="password" minlength="10" maxlength="72" autocomplete="new-password" data-strength required /></span></label>
+                <p id="password-message" class="account-message" role="status"></p>
+                <button class="oh-btn oh-btn--ghost ac-card-sec__btn" type="submit">Cambiar contraseña</button>
+              </form>
+            </article>
+            <article class="ac-card-sec ac-card-sec--danger">
+              <span class="ac-card-sec__icon" aria-hidden="true"><i data-icon="alert-triangle"></i></span>
+              <h3>Dar de baja la cuenta</h3>
+              <p class="ac-card-sec__txt">Se desactiva el acceso y dejás de recibir avisos. Los registros necesarios para auditoría se conservan.</p>
+              <button id="delete-account" type="button" class="ac-btn-danger ac-card-sec__btn">Dar de baja mi cuenta</button>
+            </article>
+          </div>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <footer class="oh-footer ac-footer">
+    <div class="oh-container oh-footer__base">
+      <span>© 2026 OficIA · Proyecto educativo · CENT 35, Río Grande</span>
+      <nav class="oh-footer__links" aria-label="Información del sitio">
+        <a href="guia.html">Cómo funciona Ofi</a>
+        <a href="privacidad.html">Privacidad y condiciones</a>
+        <a href="mailto:miiranda.raul.50@gmail.com">Contacto</a>
+      </nav>
+      <a class="oh-footer__admin" href="administracion.html">Administración</a>
+    </div>
+  </footer>
+
+  <div id="ac-toast" class="ac-toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="icons.js?v=3"></script>
+  <script src="ofi-fondo.js?v=8"></script>
+  <script src="theme.js?v=9"></script>
+  <script src="oficia-ui.js?v=7"></script>
+  <script src="catalogos.js?v=2"></script>
+  <script src="cuenta.js?v=12" defer></script>
+</body>
+</html>

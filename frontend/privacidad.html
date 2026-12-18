@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Privacidad y condiciones de OficIA: qué datos usa, para qué, con quién se comparten, cuánto tiempo se guardan y cómo pedir que los corrijan o los borren." />
+    <title>Privacidad y condiciones · OficIA</title>
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="OficIA" />
+    <meta property="og:locale" content="es_AR" />
+    <meta property="og:title" content="Privacidad y condiciones · OficIA" />
+    <meta property="og:description" content="Qué datos usa OficIA, para qué, con quién se comparten y cómo podés pedir que los corrijan o los borren." />
+    <meta property="og:image" content="logos/oficia-compartir.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="OficIA, orientación y formación en Río Grande" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#0a1521" />
+    <link rel="icon" type="image/svg+xml" href="logos/oficia-mark.svg" />
+    <link rel="icon" type="image/png" sizes="32x32" href="logos/oficia-32.png" />
+    <link rel="apple-touch-icon" href="logos/oficia-180.png" />
+    <script>
+      (function () {
+        try {
+          // Cada visita nueva empieza en "Laboral"; el público elegido sólo se recuerda mientras dura la pestaña.
+          const juvenil = sessionStorage.getItem("oficia-estilo") === "juvenil";
+          const previo = localStorage.getItem("oficia-theme-previo");
+          const saved = !juvenil && previo ? previo : localStorage.getItem("oficia-theme");
+          document.documentElement.setAttribute("data-theme", saved === "light" ? "light" : "dark");
+          document.documentElement.setAttribute("data-estilo", juvenil ? "juvenil" : "normal");
+        } catch (error) {
+          document.documentElement.setAttribute("data-theme", "dark");
+        }
+      })();
+    </script>
+    <link rel="stylesheet" href="ofi-tema.css?v=18" />
+    <link rel="stylesheet" href="ofi-home.css?v=15" />
+    <link rel="stylesheet" href="ofi-guia.css?v=4" />
+    <link rel="stylesheet" href="ofi-juvenil.css?v=10" />
+  </head>
+  <body class="oh-page ofi-guia">
+    <a class="oh-skip" href="#contenido">Saltar al contenido</a>
+
+    <header class="oh-header" data-header>
+      <div class="oh-container oh-header__row">
+        <a href="index.html" class="oh-brand" aria-label="OficIA, ir al inicio">
+          <img src="logos/oficia-mark.svg" alt="" class="oh-brand__logo" width="42" height="42" />
+          <span class="oh-brand__text">
+            <span class="oh-brand__name">Ofic<span>IA</span></span>
+            <span class="oh-brand__tag">Privacidad y condiciones</span>
+          </span>
+        </a>
+        <nav class="oh-nav" aria-label="Principal">
+          <a class="oh-nav__link oh-nav__link--hide-sm oh-solo-normal" href="index.html#conversacion">Hablar con Ofi</a>
+          <a class="oh-nav__link oh-nav__link--hide-sm oh-solo-juvenil" href="index.html#test-juvenil">Hacer el test</a>
+          <span class="oh-nav__account" data-nav-cuenta></span>
+          <button type="button" class="oh-motion" data-motion-toggle aria-pressed="false">
+            <i class="oh-motion__pause" data-icon="pause"></i>
+            <i class="oh-motion__play" data-icon="play"></i>
+          </button>
+          <div class="oh-sel" role="group" aria-label="Elegí tu recorrido">
+            <span class="oh-sel__thumb" aria-hidden="true"></span>
+            <button type="button" class="oh-sel__op" data-estilo-opt="normal" aria-pressed="true"><i data-icon="briefcase"></i><span>Laboral</span></button>
+            <button type="button" class="oh-sel__op" data-estilo-opt="juvenil" aria-pressed="false"><i data-icon="graduation-cap"></i><span>Vocacional</span></button>
+          </div>
+          <button type="button" class="oh-theme" data-theme-toggle aria-pressed="false">
+            <i class="oh-theme__sun" data-icon="sun"></i>
+            <i class="oh-theme__moon" data-icon="moon"></i>
+            <span class="oh-sr" data-theme-label>Modo claro</span>
+          </button>
+        </nav>
+      </div>
+    </header>
+
+    <main class="gu lg" id="contenido">
+      <div class="oh-container gu__col">
+        <header class="gu__hero v-entra">
+          <div class="gu__ofi" data-ofi-hero></div>
+          <div>
+            <p class="gu__kicker"><i data-icon="shield-check"></i>Tus datos, claros</p>
+            <h1>Privacidad y condiciones</h1>
+            <p class="gu__lead oh-solo-normal">Acá te contamos, sin letra chica, qué datos usa OficIA, para qué, con quién se comparten y cómo podés pedir que los corrijamos o los borremos. OficIA es un proyecto educativo del CENT 35 de Río Grande.</p>
+            <p class="gu__lead oh-solo-juvenil">Acá te explicamos, con palabras simples, qué pasa con lo que respondés en OficIA y cómo podés pedir que lo corrijamos o lo borremos.</p>
+            <p class="lg__fecha">Última actualización: 17 de noviembre de 2026</p>
+          </div>
+        </header>
+
+        <section class="lg__resumen oh-solo-juvenil" aria-labelledby="lg-resumen">
+          <h2 id="lg-resumen">Lo importante, en pocas líneas</h2>
+          <ul>
+            <li>Para hacer el test <b>no necesitás cuenta ni decir tu nombre.</b></li>
+            <li>Tus respuestas <b>no se guardan en OficIA.</b></li>
+            <li>Se envían, sin tu nombre, a una inteligencia artificial que escribe tu resultado. Por eso <b>no pongas datos personales</b> en el comentario final.</li>
+            <li>Si imprimís tu resultado, queda sólo en esa pestaña de tu navegador hasta que la cerrás.</li>
+            <li>Si tenés menos de 18 y querés crear una cuenta, hablalo antes con una persona adulta de confianza.</li>
+            <li>Podés escribirnos para preguntar o pedir que borremos algo: <a href="mailto:miiranda.raul.50@gmail.com">miiranda.raul.50@gmail.com</a>.</li>
+          </ul>
+          <p>Abajo está el texto completo, por si querés leerlo con más detalle.</p>
+        </section>
+
+        <nav class="lg__indice" aria-label="En esta página">
+          <h2 class="lg__indice-t">En esta página</h2>
+          <ol>
+            <li><a href="#datos">Qué datos usamos</a></li>
+            <li><a href="#para-que">Para qué los usamos</a></li>
+            <li><a href="#terceros">Con quién se comparten</a></li>
+            <li><a href="#tiempo">Cuánto tiempo se guardan</a></li>
+            <li><a href="#derechos">Tus derechos</a></li>
+            <li><a href="#menores">Si estás en el secundario</a></li>
+            <li><a href="#cookies">Cookies y almacenamiento en tu navegador</a></li>
+            <li><a href="#seguridad">Seguridad</a></li>
+            <li><a href="#condiciones">Condiciones de uso</a></li>
+            <li><a href="#contacto">Cambios y contacto</a></li>
+          </ol>
+        </nav>
+
+        <section class="gu__sec" id="privacidad" data-reveal>
+          <p class="lg__bloque">Política de privacidad</p>
+        </section>
+
+        <section class="gu__sec lg__sec" id="datos" data-reveal>
+          <h2>1. Qué datos usamos</h2>
+          <p>Depende de lo que hagas en el sitio. No te pedimos DNI, teléfono, ubicación ni datos de salud.</p>
+          <div class="lg__tabla" role="region" aria-label="Datos según lo que hagas" tabindex="0">
+            <table>
+              <thead>
+                <tr><th scope="col">Si hacés esto</th><th scope="col">Usamos estos datos</th><th scope="col">¿Se guardan?</th></tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">Test de Secundaria</th>
+                  <td>Tus respuestas a las 23 preguntas (año y modalidad que cursás, gustos, materias, fortalezas, valores, planes) y el comentario opcional.</td>
+                  <td><b>No.</b> No se guardan en nuestra base. Se usan para armar tu resultado y se muestran en tu pantalla. Si lo imprimís, queda un rato sólo en esa pestaña de tu navegador.</td>
+                </tr>
+                <tr>
+                  <th scope="row">Charla con Ofi (orientación laboral), sin cuenta</th>
+                  <td>Rubro y años de experiencia, habilidades, interés, disponibilidad horaria, rango de edad, nivel de estudios, situación actual, personas a cargo y comentario opcional.</td>
+                  <td><b>Se guarda el resultado</b> (plan, áreas y cursos sugeridos), sin tu nombre ni tu correo.</td>
+                </tr>
+                <tr>
+                  <th scope="row">Crear una cuenta</th>
+                  <td>Nombre, apellido, correo, contraseña, localidad y preferencia de avisos si las completás. Con Google: nombre, correo, foto de perfil e identificador de Google.</td>
+                  <td><b>Sí.</b> La contraseña se guarda cifrada, nunca como texto.</td>
+                </tr>
+                <tr>
+                  <th scope="row">Completar tu perfil con cuenta</th>
+                  <td>Experiencia, rubro previo, nivel de estudios, disponibilidad, situación, intereses, habilidades y comentario.</td>
+                  <td><b>Sí,</b> para mostrarte tu historial y mejorar tus próximas orientaciones.</td>
+                </tr>
+                <tr>
+                  <th scope="row">Usar el sitio</th>
+                  <td>Tu dirección IP y una cookie de sesión.</td>
+                  <td>La IP se usa en la memoria del servidor para limitar intentos y evitar abusos. La cookie se explica en el punto 7.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p><b>Ojo con los comentarios libres:</b> son opcionales y los lee la inteligencia artificial. No escribas ahí datos personales tuyos ni de otras personas (nombres completos, direcciones, teléfonos, números de documento).</p>
+        </section>
+
+        <section class="gu__sec lg__sec" id="para-que" data-reveal>
+          <h2>2. Para qué los usamos</h2>
+          <ul>
+            <li>Armar tu orientación: áreas, cursos, talleres y carreras de Río Grande con el motivo de cada uno.</li>
+            <li>Guardar tu historial y tu perfil si tenés una cuenta.</li>
+            <li>Enviarte lo que pedís por correo: tu ruta, el código de verificación al registrarte, el enlace para recuperar la contraseña y, si los activaste, avisos de cursos.</li>
+            <li>Cuidar el servicio: limitar intentos repetidos y detectar abusos.</li>
+            <li>Sacar estadísticas generales del uso, sin identificarte.</li>
+          </ul>
+          <p>No usamos tus datos para publicidad ni los vendemos. Tampoco los enviamos a las instituciones que dan los cursos: OficIA orienta, pero no inscribe.</p>
+        </section>
+
+        <section class="gu__sec lg__sec" id="terceros" data-reveal>
+          <h2>3. Con quién se comparten</h2>
+          <p>Para funcionar, OficIA se apoya en servicios de terceros:</p>
+          <ul>
+            <li><b>Inteligencia artificial (Google Gemini y Groq).</b> Reciben tus respuestas del test o de la charla, <b>sin tu nombre ni tu correo,</b> para redactar el texto de tu resultado. Estos proveedores pueden procesar la información en servidores de otros países y la tratan según sus propias condiciones. Si no podemos usarlos, Ofi arma una devolución de respaldo con reglas propias.</li>
+            <li><b>Correo electrónico.</b> Usamos un servicio de correo (SMTP de Google) para enviarte los mensajes que pedís.</li>
+            <li><b>Google, si entrás con tu cuenta de Google.</b> Es opcional. Ese acceso se rige también por las condiciones de Google.</li>
+            <li><b>Alojamiento.</b> Mientras se prueba, el sistema funciona en computadoras del equipo. Al publicarse, usará servicios de nube (se prevén Railway y Neon) cuyos servidores pueden estar fuera de Argentina.</li>
+          </ul>
+          <p>Si una autoridad competente nos lo exige por ley, podríamos tener que entregar información.</p>
+        </section>
+
+        <section class="gu__sec lg__sec" id="tiempo" data-reveal>
+          <h2>4. Cuánto tiempo se guardan</h2>
+          <ul>
+            <li><b>Test de Secundaria:</b> no se guarda nada.</li>
+            <li><b>Orientaciones y cuentas:</b> quedan en la base de datos del proyecto mientras el servicio esté en funcionamiento. No se borran solas con el paso del tiempo. Si la base cambia de lugar (por ejemplo, al publicar el sitio), los datos pueden pasarse a la nueva.</li>
+            <li><b>Si quitás una orientación de tu historial,</b> deja de mostrarse, pero queda registrada. Si querés que se elimine definitivamente, pedilo por correo.</li>
+            <li><b>Si das de baja tu cuenta,</b> se desactiva: no se puede volver a entrar y se cierran las sesiones. Conservamos el historial para tener trazabilidad. Si querés que borremos todo definitivamente, pedilo por correo.</li>
+            <li><b>Datos temporales:</b> la sesión dura hasta 8 horas; el código de verificación vence a los 15 minutos y se guarda solo en la memoria del servidor; el enlace para recuperar la contraseña vence a los 20 minutos y de él solo se guarda una huella cifrada.</li>
+          </ul>
+        </section>
+
+        <section class="gu__sec lg__sec" id="derechos" data-reveal>
+          <h2>5. Tus derechos</h2>
+          <p>La Ley 25.326 de Protección de los Datos Personales te da derecho a <b>saber</b> qué datos tuyos tenemos, a <b>corregirlos o actualizarlos</b> y a pedir que los <b>eliminemos</b>. Para ejercerlos, escribinos a <a href="mailto:miiranda.raul.50@gmail.com">miiranda.raul.50@gmail.com</a> desde el correo de tu cuenta, así podemos verificar que sos vos, y respondemos dentro de los plazos que fija la ley.</p>
+          <p>También podés reclamar ante la <a href="https://www.argentina.gob.ar/aaip" target="_blank" rel="noopener noreferrer">Agencia de Acceso a la Información Pública (AAIP)</a>, que es la autoridad de control de esa ley.</p>
+        </section>
+
+        <section class="gu__sec lg__sec" id="menores" data-reveal>
+          <h2>6. Si estás en el secundario</h2>
+          <ul>
+            <li>El test de Secundaria <b>no necesita cuenta y no guarda tus respuestas.</b></li>
+            <li>No escribas datos personales en el comentario final: lo lee una inteligencia artificial.</li>
+            <li>Si sos menor de 18 y querés crear una cuenta, hablalo antes con una persona adulta de confianza.</li>
+            <li>El resultado es una guía para pensar, no un diagnóstico. Si seguís con dudas, un proceso de orientación vocacional con un/a psicopedagogo/a o psicólogo/a te acompaña mucho mejor que cualquier test online.</li>
+          </ul>
+        </section>
+
+        <section class="gu__sec lg__sec" id="cookies" data-reveal>
+          <h2>7. Cookies y almacenamiento en tu navegador</h2>
+          <ul>
+            <li><b>Cookie de sesión (necesaria).</b> Sirve para mantener tu sesión y para que, sin cuenta, puedas volver a ver las orientaciones que generaste en ese navegador. No permite leerla desde scripts del sitio y se descarta al cerrar la sesión o a las 8 horas.</li>
+            <li><b>Preferencias de aspecto.</b> Guardamos en tu navegador si elegiste modo claro u oscuro, el fondo animado y si pausaste el movimiento. No salen de tu dispositivo.</li>
+            <li><b>Hoja para imprimir (Secundaria).</b> Al tocar «Imprimir o guardar en PDF», tu resultado se guarda en el almacenamiento temporal de esa pestaña para armar la hoja. Queda sólo en tu dispositivo y se borra al cerrar la pestaña.</li>
+            <li><b>No usamos</b> cookies de publicidad, de seguimiento ni herramientas de analítica de terceros. Por eso no mostramos un cartel de cookies.</li>
+          </ul>
+        </section>
+
+        <section class="gu__sec lg__sec" id="seguridad" data-reveal>
+          <h2>8. Seguridad</h2>
+          <p>Las contraseñas se guardan cifradas, los intentos repetidos de ingreso se limitan, los enlaces de recuperación vencen y el panel de administración es solo para administradores. Ningún sistema es infalible, así que usá una contraseña propia y distinta a la de otros sitios. Si notás algo raro, avisanos.</p>
+        </section>
+
+        <p class="lg__bloque" id="condiciones">Condiciones de uso</p>
+
+        <section class="gu__sec lg__sec" id="condiciones-lista" data-reveal>
+          <h2>9. Condiciones de uso</h2>
+          <ol class="lg__num">
+            <li><b>Qué es OficIA.</b> Es un proyecto educativo del CENT 35 de Río Grande, de uso gratuito, que ayuda a conocer cursos, talleres y carreras de la ciudad.</li>
+            <li><b>Orienta, no inscribe ni promete.</b> OficIA no inscribe en cursos, no garantiza cupos ni trabajo, y la información de cada propuesta viene de lo que publican las instituciones. Fechas, requisitos y vacantes pueden cambiar: confirmalos siempre con la institución.</li>
+            <li><b>No es un diagnóstico.</b> Los resultados, y en especial el test de Secundaria, son una guía para pensar. No reemplazan a un/a profesional de la psicopedagogía, la psicología o la orientación vocacional.</li>
+            <li><b>La inteligencia artificial puede equivocarse.</b> Los textos los redacta una IA a partir de tus respuestas y del catálogo cargado. Leelos con ojo crítico y chequeá los datos importantes.</li>
+            <li><b>Uso adecuado.</b> No cargues datos de otras personas ni contenido ofensivo o ilegal, no intentes vulnerar el sistema y no lo uses de forma automática o abusiva. Si lo hacés, podemos limitar o suspender el acceso.</li>
+            <li><b>Tu cuenta.</b> Cuidá tu contraseña: lo que se haga con tu cuenta queda a tu cargo.</li>
+            <li><b>Sin garantías de disponibilidad.</b> El servicio se ofrece tal como está y puede interrumpirse, por mantenimiento o porque las inteligencias artificiales que usamos tienen límites de uso.</li>
+            <li><b>Contenidos.</b> El nombre OficIA, la mascota Ofi y los textos del sitio son del proyecto. Los datos de cursos pertenecen a las instituciones que los publican.</li>
+            <li><b>Ley aplicable.</b> Estas condiciones se rigen por las leyes de la República Argentina.</li>
+          </ol>
+        </section>
+
+        <section class="gu__sec lg__sec" id="contacto" data-reveal>
+          <h2>10. Cambios y contacto</h2>
+          <p>Si cambiamos algo importante, actualizamos esta página y la fecha de arriba. Usar OficIA después de un cambio significa que lo conocés.</p>
+          <p>Para consultas, pedidos sobre tus datos o avisos de problemas, escribinos a <a href="mailto:miiranda.raul.50@gmail.com">miiranda.raul.50@gmail.com</a>.</p>
+        </section>
+
+        <p class="gu__go"><a href="index.html" class="oh-btn oh-btn--primary oh-btn--lg">Volver al inicio<i data-icon="arrow-up-right"></i></a></p>
+      </div>
+    </main>
+
+    <footer class="oh-footer">
+      <div class="oh-container oh-footer__base">
+        <span>© 2026 OficIA · Proyecto educativo · CENT 35, Río Grande</span>
+        <nav class="oh-footer__links" aria-label="Información del sitio">
+          <a href="guia.html">Cómo funciona Ofi</a>
+          <a href="privacidad.html" aria-current="page">Privacidad y condiciones</a>
+          <a href="mailto:miiranda.raul.50@gmail.com">Contacto</a>
+        </nav>
+        <a class="oh-footer__admin" href="administracion.html">Administración</a>
+      </div>
+    </footer>
+
+    <script src="icons.js?v=3"></script>
+    <script src="theme.js?v=9"></script>
+    <script src="ofi-fondo.js?v=8"></script>
+    <script src="ofi-mascota.js?v=1"></script>
+    <script>document.querySelector("[data-ofi-hero]").innerHTML = OfiUI.mascota("espera", "ofi--xl");</script>
+    <script src="oficia-ui.js?v=7"></script>
+  </body>
+</html>

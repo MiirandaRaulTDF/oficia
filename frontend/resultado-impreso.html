@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex" />
+    <meta name="referrer" content="no-referrer" />
+    <title>Mi resultado del test vocacional · OficIA</title>
+    <link rel="icon" type="image/svg+xml" href="logos/oficia-mark.svg" />
+    <link rel="icon" type="image/png" sizes="32x32" href="logos/oficia-32.png" />
+    <style>
+      @font-face{font-family:"Schibsted Grotesk";font-weight:400;src:url("fonts/schibsted-grotesk-latin-400-normal.woff2") format("woff2");font-display:block}
+      @font-face{font-family:"Schibsted Grotesk";font-weight:600;src:url("fonts/schibsted-grotesk-latin-600-normal.woff2") format("woff2");font-display:block}
+      @font-face{font-family:"Schibsted Grotesk";font-weight:700;src:url("fonts/schibsted-grotesk-latin-700-normal.woff2") format("woff2");font-display:block}
+      @font-face{font-family:"Schibsted Grotesk";font-weight:800;src:url("fonts/schibsted-grotesk-latin-800-normal.woff2") format("woff2");font-display:block}
+      @font-face{font-family:"Patrick Hand";font-weight:400;src:url("fonts/patrick-hand-latin-400-normal.woff2") format("woff2");font-display:block}
+
+      :root{
+        --papel:#ffffff;--tinta:#1c2433;--suave:#4a566d;--linea:#c9d1de;--regla:#d9e2f2;
+        --acc:#bf3f12;--acc-s:#ffe6da;--res:#ffe45c;--nota:#fff59a;--crema:#f7f4e8;
+        --letra:"Schibsted Grotesk",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;--mano:"Patrick Hand","Comic Neue",cursive;
+      }
+      *{box-sizing:border-box}
+      html{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+      body{margin:0;background:#d9e0e7;color:var(--tinta);font:400 11pt/1.5 var(--letra)}
+      h1,h2,h3,h4,p,ul,ol{margin:0}
+      ul,ol{padding:0;list-style:none}
+      svg{width:1em;height:1em;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+
+      /* ---- Barra de la pantalla (no se imprime) ---- */
+      .barra{position:sticky;top:0;z-index:5;display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center;justify-content:space-between;padding:12px clamp(12px,3vw,28px);background:#fff;border-bottom:1px solid var(--linea)}
+      .barra p{font-size:.95rem;color:var(--suave);max-width:60ch}
+      .barra div{display:flex;gap:10px;flex-wrap:wrap}
+      .btn{display:inline-flex;gap:8px;align-items:center;min-height:44px;padding:0 18px;border:2px solid var(--acc);border-radius:10px;background:var(--acc);color:#fff;font:700 .95rem var(--letra);cursor:pointer;text-decoration:none}
+      .btn--suave{background:#fff;color:var(--acc)}
+      .btn:focus-visible{outline:3px solid #1f6f9a;outline-offset:3px}
+      .btn svg{width:18px;height:18px}
+
+      /* ---- Hoja A4 ---- */
+      .hoja{width:210mm;max-width:100%;margin:22px auto 40px;padding:3mm 15mm 3mm;background:var(--papel);box-shadow:0 12px 30px -14px rgba(0,0,0,.5)}
+      .cab{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-bottom:10px;border-bottom:3px solid var(--acc)}
+      .marca{display:flex;align-items:center;gap:10px;font:800 1.25rem var(--letra)}
+      .marca img{width:34px;height:34px}
+      .marca small{display:block;font:600 .72rem var(--letra);color:var(--suave);letter-spacing:.04em;text-transform:uppercase}
+      .fecha{font-size:.85rem;color:var(--suave);text-align:right}
+      .titulo{margin:16px 0 4px;font:400 1.15rem/1 var(--mano);color:var(--acc)}
+      h1{font:800 2.1rem/1.1 var(--letra);letter-spacing:-.02em}
+      .cod{padding:0 .15em;letter-spacing:.06em;background:linear-gradient(transparent 55%,var(--res) 55%,var(--res) 92%,transparent 92%)}
+      .sub{margin-top:6px;color:var(--suave)}
+      section{margin-top:16px}
+      h2{display:flex;gap:8px;align-items:center;margin-bottom:8px;padding-bottom:4px;border-bottom:2px solid var(--regla);font:800 1.15rem var(--letra);break-after:avoid;page-break-after:avoid}
+      h2 svg{color:var(--acc);width:1.1em;height:1.1em}
+      p{orphans:3;widows:3}
+
+      .filas{display:grid;gap:7px}
+      .fila{display:grid;grid-template-columns:44mm 1fr 12mm;gap:10px;align-items:center;break-inside:avoid}
+      .fila b{display:flex;gap:7px;align-items:center;font-weight:700}
+      .fila b svg{color:var(--acc);width:1.1em;height:1.1em}
+      .barra-p{height:12px;border-radius:99px;background:#e6e9ef;overflow:hidden}
+      .barra-p i{display:block;height:100%;border-radius:inherit;background:linear-gradient(90deg,var(--acc),var(--res))}
+      .fila span{font-weight:800;text-align:right;font-variant-numeric:tabular-nums}
+
+      .tres{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+      .est{padding:11px 12px;border:2px solid #aeb8ca;border-radius:12px;background:var(--crema);break-inside:avoid;page-break-inside:avoid}
+      .est .ic{display:grid;place-items:center;width:34px;height:34px;margin-bottom:6px;border-radius:9px;background:var(--acc);color:#fff}
+      .est .ic svg{width:20px;height:20px}
+      .est h4{font:800 1rem var(--letra);margin-bottom:4px}
+      .est p{font-size:.88rem;line-height:1.38;margin-bottom:6px}
+      .est p:last-child{margin:0;color:var(--suave)}
+
+      .texto p{margin-bottom:7px;max-width:none}
+      .notas{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:8px}
+      .notas li{padding:9px 11px;background:var(--nota);color:#2a2a1a;font:400 1.08rem/1.25 var(--mano);border-bottom:3px solid #e6d24a;break-inside:avoid}
+      .lugar{padding:9px 12px;border-left:5px solid var(--acc);background:var(--acc-s);border-radius:0 9px 9px 0;margin-bottom:9px;break-inside:avoid}
+
+      .info p{margin-bottom:7px}
+      .letras{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:8px 0}
+      .letras li{display:flex;align-items:center;gap:8px;padding:4px 8px;border:1px dashed #8d99b0;border-radius:8px;break-inside:avoid}
+      .letras b{display:grid;place-items:center;width:24px;height:24px;border-radius:7px;background:var(--acc);color:#fff;font-weight:800;font-size:.85rem}
+      .props{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+      .prop{display:flex;flex-direction:column;gap:5px;padding:11px 12px;border:2px solid #aeb8ca;border-radius:12px;background:var(--crema);break-inside:avoid;page-break-inside:avoid}
+      .tipo{align-self:flex-start;padding:1px 10px;border:1px solid var(--acc);border-radius:99px;background:var(--acc-s);color:#a8340c;font:800 .72rem var(--letra)}
+      .prop h4{font:800 1rem/1.2 var(--letra)}
+      .inst{color:var(--suave);font-size:.85rem}
+      .motivo{font-size:.88rem;line-height:1.4}
+      .datos{display:flex;flex-wrap:wrap;gap:5px}
+      .datos span{padding:1px 8px;border:1px dashed #8d99b0;border-radius:7px;font-size:.78rem;color:var(--suave)}
+      .prop a{margin-top:auto;font-size:.8rem;font-weight:700;color:var(--acc);word-break:break-all}
+
+      .lista-n{display:grid;gap:5px;counter-reset:n;padding-left:0}
+      .lista-n li{counter-increment:n;display:flex;gap:9px;break-inside:avoid}
+      .lista-n li::before{content:counter(n);display:grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--acc);color:#fff;font:800 .78rem var(--letra);flex:none;margin-top:1px}
+      .pasos{display:grid;gap:5px}
+      .pasos li{display:flex;gap:8px;align-items:flex-start;break-inside:avoid}
+      .pasos svg{color:#12724a;width:1.15em;height:1.15em;margin-top:3px}
+      .nota{display:flex;gap:9px;align-items:flex-start;margin-top:12px;padding:9px 12px;border:1px solid var(--linea);border-radius:10px;background:#f6f8fb;font-size:.84rem;color:var(--suave);break-inside:avoid}
+      .nota svg{margin-top:3px;color:var(--acc);width:1.15em;height:1.15em}
+      .pie{margin-top:14px;padding-top:8px;border-top:1px solid var(--linea);font-size:.78rem;color:var(--suave);text-align:center;break-inside:avoid}
+      .vacio{max-width:60ch;margin:40px auto;padding:26px;border:2px solid var(--linea);border-radius:14px;background:#fff;text-align:center}
+      .vacio h1{font-size:1.5rem;margin-bottom:8px}
+
+      @page{size:A4;margin:0} /* margen 0: así el navegador no imprime la dirección (localhost...) ni la fecha arriba y abajo */
+      .marco{width:100%;border-collapse:collapse}.marco>thead>tr>td,.marco>tfoot>tr>td,.marco>tbody>tr>td{padding:0}
+      .esp{display:block;height:13mm}
+      @media print{
+        body{background:#fff;font-size:10.5pt}
+        .barra{display:none}
+        .hoja{width:auto;margin:0;padding:0 14mm;box-shadow:none}
+      }
+      @media (max-width:760px){
+        .hoja{padding:18px 14px;margin:12px auto}
+        .tres,.notas,.props{grid-template-columns:1fr}
+        .fila{grid-template-columns:96px 1fr 40px}
+      }
+    </style>
+  </head>
+  <body>
+    <div class="barra">
+      <p>Esta es la hoja que se imprime. Si no se abrió sola la ventana de impresión, tocá el botón y elegí «Guardar como PDF» como destino.</p>
+      <div>
+        <button type="button" class="btn" id="imprimir"><span data-ic="printer"></span>Imprimir o guardar en PDF</button>
+        <a class="btn btn--suave" href="index.html">Volver al test</a>
+      </div>
+    </div>
+    <main class="hoja" id="hoja" aria-live="polite"></main>
+
+    <script src="icons.js?v=3"></script>
+    <script>
+      (function () {
+        "use strict";
+        var hoja = document.getElementById("hoja");
+        var esc = function (v) { return String(v == null ? "" : v).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); };
+        var ic = function (n) { return window.OficIAIcons ? window.OficIAIcons.svg(n) : ""; };
+        var ICONO = { R: "wrench", I: "search", A: "palette", S: "heart", E: "megaphone", C: "table" };
+        document.querySelectorAll("[data-ic]").forEach(function (el) { el.outerHTML = ic(el.getAttribute("data-ic")); });
+        document.getElementById("imprimir").addEventListener("click", function () { window.print(); });
+
+        var m = null;
+        try { m = JSON.parse(sessionStorage.getItem("oficia-impreso") || "null"); } catch (e) { m = null; }
+        if (!m || !m.codigo) {
+          hoja.innerHTML = '<div class="vacio"><h1>No hay un resultado para imprimir</h1><p>Hacé el test de Secundaria y, cuando veas tu resultado, tocá «Imprimir o guardar en PDF». Por tu privacidad el resultado no se guarda en ningún lado: sólo vive en la pestaña donde lo armaste.</p></div>';
+          document.querySelector(".barra").style.display = "none";
+          return;
+        }
+        var url = function (u) { try { var x = new URL(u); return /^https?:$/.test(x.protocol) ? x : null; } catch (e) { return null; } };
+
+        var barras = (m.estilos || []).map(function (e) {
+          return '<li class="fila"><b>' + ic(ICONO[e.tipo] || "sparkles") + esc(e.nombre) + '</b><span class="barra-p" aria-hidden="true"><i style="width:' + Number(e.porcentaje) + '%"></i></span><span>' + Number(e.porcentaje) + "%</span></li>";
+        }).join("");
+        var top = (m.estilos || []).filter(function (e) { return e.porcentaje > 0; }).slice(0, 3).map(function (e) {
+          return '<article class="est"><span class="ic">' + ic(ICONO[e.tipo] || "sparkles") + "</span><h4>" + esc(e.nombre) + "</h4><p>" + esc(e.descripcion) + "</p><p><b>Mundos para mirar:</b> " + esc(e.campos) + "</p></article>";
+        }).join("");
+        var resumen = String(m.resumen || "").split(/\n{2,}/).filter(Boolean).map(function (p) { return "<p>" + esc(p.trim()) + "</p>"; }).join("");
+        var fort = (m.fortalezas || []).map(function (t) { return "<li>" + esc(t) + "</li>"; }).join("");
+        var props = (m.propuestas || []).map(function (c) {
+          var u = url(c.url);
+          return '<article class="prop"><span class="tipo">' + esc(c.tipo) + "</span><h4>" + esc(c.nombre) + '</h4><p class="inst">' + esc(c.institucion) + "</p>" +
+            '<p class="motivo">' + esc(c.motivo) + "</p>" +
+            (c.datos && c.datos.length ? '<p class="datos">' + c.datos.map(function (d) { return "<span>" + esc(d) + "</span>"; }).join("") + "</p>" : "") +
+            (u ? '<a href="' + esc(u.href) + '">Más información: ' + esc(u.hostname.replace(/^www\./, "")) + "</a>" : "") + "</article>";
+        }).join("");
+        var preguntas = (m.preguntas || []).map(function (t) { return "<li><span>" + esc(t) + "</span></li>"; }).join("");
+        var pasos = (m.pasos || []).map(function (t) { return "<li>" + ic("check-circle") + "<span>" + esc(t) + "</span></li>"; }).join("");
+
+        var cuerpo =
+          '<header class="cab"><div class="marca"><img src="logos/oficia-mark.svg" alt="" width="34" height="34" /><div>OficIA<small>Test vocacional · Secundaria</small></div></div><p class="fecha">' + esc(m.fecha || "") + "</p></header>" +
+          '<p class="titulo">Tu hoja de resultados</p><h1>Tu código: <span class="cod">' + esc(String(m.codigo).split("").join(" · ")) + "</span></h1>" +
+          '<p class="sub">Son tus estilos de interés más marcados hoy. Pueden cambiar, y mezclarse es lo más normal.</p>' +
+          (m.codigo_info ? '<section class="info"><h2>' + ic("info") + "¿Qué significan esas letras?</h2><p>" + esc(m.codigo_info.queEs) + " <b>" + esc(m.codigo_info.tuCodigo) + "</b></p><p>" + esc(m.codigo_info.origen) + "</p><p>" + esc(m.codigo_info.paraQue) + '</p><ul class="letras">' +
+            (m.codigo_info.letras || []).map(function (l) { return "<li><b>" + esc(l.letra) + "</b><span>" + esc(l.nombre) + "</span></li>"; }).join("") + '</ul><p class="lugar">' + esc(m.codigo_info.profesional) + "</p></section>" : "") +
+          "<section><h2>" + ic("trending-up") + "Así quedaron tus seis estilos</h2><ul class=\"filas\">" + barras + "</ul></section>" +
+          "<section><h2>" + ic("sparkles") + "Tus tres estilos más fuertes</h2><div class=\"tres\">" + top + "</div></section>" +
+          "<section><h2>" + ic("user") + "Cómo se ve tu perfil</h2><div class=\"texto\">" + resumen + "</div>" + (fort ? '<ul class="notas">' + fort + "</ul>" : "") + "</section>" +
+          "<section><h2>" + ic("compass") + "Propuestas de Río Grande para explorar</h2>" + (m.nota_lugar ? '<p class="lugar">' + esc(m.nota_lugar) + "</p>" : "") +
+            (props ? '<div class="props">' + props + "</div>" : "<p>No encontramos propuestas del catálogo que combinen con tu perfil y tu edad. Probá charlarlo con tu escuela o con la Expo Carreras.</p>") + "</section>" +
+          (preguntas ? "<section><h2>" + ic("message-square") + 'Para pensar con calma</h2><ol class="lista-n">' + preguntas + "</ol></section>" : "") +
+          (pasos ? "<section><h2>" + ic("flag") + 'Tus próximos pasos</h2><ul class="pasos">' + pasos + "</ul></section>" : "") +
+          (m.advertencia ? '<p class="nota">' + ic("info") + "<span>" + esc(m.advertencia) + "</span></p>" : "") +
+          '<p class="nota">' + ic("shield-check") + "<span>" + esc(m.aviso || "") + "</span></p>" +
+          '<p class="pie">OficIA · Proyecto educativo del CENT 35, Río Grande. Es una guía para pensar, no un diagnóstico: consultá fechas, cupos y requisitos con cada institución.</p>';
+        // El espaciador de arriba y abajo se repite en cada hoja: da el margen sin usar márgenes de página.
+        hoja.innerHTML = '<table class="marco"><thead><tr><td><i class="esp"></i></td></tr></thead><tbody><tr><td>' + cuerpo + '</td></tr></tbody><tfoot><tr><td><i class="esp"></i></td></tr></tfoot></table>';
+
+        document.title = "Mi resultado " + m.codigo + " · OficIA";
+        // Cuando las fuentes están listas se abre el cuadro de impresión (una sola vez por pestaña).
+        var listo = document.fonts && document.fonts.ready ? document.fonts.ready : Promise.resolve();
+        listo.then(function () {
+          setTimeout(function () {
+            var ya = false;
+            try { ya = sessionStorage.getItem("oficia-impreso-abierto") === "1"; sessionStorage.setItem("oficia-impreso-abierto", "1"); } catch (e) { /* ignore */ }
+            if (!ya) window.print();
+          }, 450);
+        });
+      })();
+    </script>
+  </body>
+</html>

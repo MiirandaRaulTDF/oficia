@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Ofi, la inteligencia artificial de OficIA, te ayuda a encontrar tu perfil y los cursos, talleres y carreras de Río Grande que mejor te quedan." />
+    <title>OficIA · Orientación y Formación</title>
+    <link rel="icon" type="image/svg+xml" href="logos/oficia-mark.svg" />
+    <link rel="icon" type="image/png" sizes="32x32" href="logos/oficia-32.png" />
+    <link rel="apple-touch-icon" href="logos/oficia-180.png" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="OficIA" />
+    <meta property="og:locale" content="es_AR" />
+    <meta property="og:title" content="OficIA · Orientación y Formación" />
+    <meta property="og:description" content="Ofi, la inteligencia artificial de OficIA, te ayuda a encontrar tu perfil y los cursos, talleres y carreras de Río Grande que mejor te quedan." />
+    <meta property="og:image" content="logos/oficia-compartir.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="OficIA, orientación y formación en Río Grande" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#0a1521" />
+    <script>
+      (function () {
+        try {
+          // Cada visita nueva empieza en "Laboral"; el público elegido sólo se recuerda mientras dura la pestaña.
+          const juvenil = sessionStorage.getItem("oficia-estilo") === "juvenil";
+          const previo = localStorage.getItem("oficia-theme-previo");
+          const saved = !juvenil && previo ? previo : localStorage.getItem("oficia-theme");
+          document.documentElement.setAttribute("data-theme", saved === "light" ? "light" : "dark");
+          document.documentElement.setAttribute("data-estilo", juvenil ? "juvenil" : "normal");
+        } catch (error) {
+          document.documentElement.setAttribute("data-theme", "dark");
+        }
+      })();
+    </script>
+    <link rel="stylesheet" href="ofi-tema.css?v=18" />
+    <link rel="stylesheet" href="ofi-home.css?v=15" />
+    <link rel="stylesheet" href="ofi-juvenil.css?v=10" />
+    <link rel="stylesheet" href="ofi-test.css?v=5" />
+  </head>
+  <body class="oh-page ofi-home">
+    <a class="oh-skip" href="#conversacion">Saltar a la conversación con Ofi</a>
+
+    <header class="oh-header" data-header>
+      <div class="oh-container oh-header__row">
+        <a href="index.html" class="oh-brand" aria-label="OficIA Orientación y Formación, ir al inicio">
+          <img src="logos/oficia-mark.svg" alt="" class="oh-brand__logo" width="42" height="42" />
+          <span class="oh-brand__text">
+            <span class="oh-brand__name">Ofic<span>IA</span></span>
+            <span class="oh-brand__tag oh-brand__tag--larga">Orientación y Formación</span>
+          </span>
+        </a>
+        <nav class="oh-nav" aria-label="Principal">
+          <a class="oh-nav__link oh-nav__link--hide-sm" href="guia.html">Cómo funciona Ofi</a>
+          <a class="oh-nav__link oh-nav__link--hide-sm oh-solo-normal" href="practica.html">Practicá tu entrevista</a>
+          <span class="oh-nav__account" data-nav-cuenta></span>
+          <button type="button" class="oh-motion" data-motion-toggle aria-pressed="false">
+            <i class="oh-motion__pause" data-icon="pause"></i>
+            <i class="oh-motion__play" data-icon="play"></i>
+          </button>
+          <div class="oh-sel" role="group" aria-label="Elegí tu recorrido">
+            <span class="oh-sel__thumb" aria-hidden="true"></span>
+            <button type="button" class="oh-sel__op" data-estilo-opt="normal" aria-pressed="true"><i data-icon="briefcase"></i><span>Laboral</span></button>
+            <button type="button" class="oh-sel__op" data-estilo-opt="juvenil" aria-pressed="false"><i data-icon="graduation-cap"></i><span>Vocacional</span></button>
+          </div>
+          <button type="button" class="oh-theme" data-theme-toggle aria-pressed="false">
+            <i class="oh-theme__sun" data-icon="sun"></i>
+            <i class="oh-theme__moon" data-icon="moon"></i>
+            <span class="oh-sr" data-theme-label>Modo claro</span>
+          </button>
+        </nav>
+      </div>
+    </header>
+
+    <main class="oh-main" id="contenido">
+      <div class="oh-container">
+        <section class="oh-hero" aria-labelledby="titulo-portada">
+          <div class="oh-hero__copy v-entra">
+            <div class="oh-solo-normal">
+            <p class="oh-hero__kicker"><i data-icon="wind"></i>Río Grande, Tierra del Fuego</p>
+            <h1 id="titulo-portada">Contale a Ofi de vos y descubrí <span class="oh-mk">qué se puede estudiar</span> acá.</h1>
+            <p class="oh-hero__lead">Ofi es la inteligencia artificial de OficIA. En una charla corta conoce tu experiencia, tus intereses y el tiempo que tenés, y te muestra cursos, talleres y carreras reales de la ciudad, ordenados para vos.</p>
+            <ul class="oh-hero__list">
+              <li><i data-icon="check"></i><span>Propuestas de las instituciones de Río Grande</span></li>
+              <li><i data-icon="check"></i><span>Cada recomendación te explica el motivo</span></li>
+              <li><i data-icon="check"></i><span>Datos oficiales del IPIEC sobre el empleo local</span></li>
+            </ul>
+            <p class="oh-hero__more"><a href="guia.html">Cómo funciona Ofi<i data-icon="arrow-up-right"></i></a></p>
+              <p class="oh-hero__aviso">¿Estás en el secundario? <button type="button" class="oh-linkbtn" data-estilo-ir="juvenil">Probá el test vocacional para estudiantes del secundario <i data-icon="arrow-up-right"></i></button></p>
+            </div>
+            <div class="oh-solo-juvenil">
+              <p class="oh-hero__kicker"><i data-icon="compass"></i>Test vocacional · Secundaria · Río Grande</p>
+              <h1 id="titulo-portada-juvenil">¿Qué te copa? Descubrilo en <span class="oh-mk">5 minutos</span>.</h1>
+              <p class="oh-hero__lead">Respondé unas preguntas rápidas sobre lo que te gusta hacer, en qué te destacás y cómo ves tu futuro. Al final, Ofi te muestra tu perfil y propuestas reales de Río Grande para explorar.</p>
+              <ul class="oh-hero__list">
+                <li><i data-icon="shield-check"></i><span>Sin cuenta: no se guarda nada de lo que contestás</span></li>
+                <li><i data-icon="compass"></i><span>Inspirado en cómo trabajan los equipos de orientación vocacional</span></li>
+                <li><i data-icon="users"></i><span>Es una guía para pensar, no una decisión: hablalo en tu escuela o con un/a psicopedagogo/a</span></li>
+              </ul>
+              <p class="oh-hero__more"><a href="guia.html">Cómo funciona Ofi<i data-icon="arrow-up-right"></i></a></p>
+            </div>
+          </div>
+
+          <div class="chat" id="conversacion" data-chat aria-label="Conversación con Ofi">
+            <div class="chat__head">
+              <div class="chat__ofi" data-chat-ofi></div>
+              <div class="chat__quien"><b>Ofi</b><small data-progreso-texto>Pregunta 1 de 10</small></div>
+              <button type="button" class="chat__reiniciar" data-reiniciar><i data-icon="rotate-cw"></i>Empezar de nuevo</button>
+            </div>
+            <div class="chat__progreso" aria-hidden="true"><i data-progreso></i></div>
+            <div class="chat__log" data-chat-log role="log" aria-live="polite" aria-relevant="additions"></div>
+          </div>
+          <div class="tj" id="test-juvenil" data-test-juvenil role="region" aria-label="Test vocacional"></div>
+        </section>
+      </div>
+
+      <section id="resultados" class="rs-seccion" aria-live="polite" hidden>
+        <div class="oh-container">
+          <section id="results" class="results-panel"></section>
+          <aside class="oh-siguiente oh-solo-normal" id="siguiente-paso" aria-labelledby="sp-titulo" hidden>
+            <div class="oh-siguiente__ofi" data-sp-ofi aria-hidden="true"></div>
+            <div class="oh-siguiente__cuerpo">
+              <h2 id="sp-titulo">Ya tenés tu ruta. ¿Y ahora, a prepararte?</h2>
+              <p>Con el curso elegido, lo que sigue es llegar bien a la búsqueda de trabajo. Ofi puede practicar con vos y revisar tu CV.</p>
+              <ul class="oh-siguiente__lista">
+                <li class="oh-siguiente__item">
+                  <span class="oh-siguiente__icono" aria-hidden="true" data-icon="message-square"></span>
+                  <div><h3>Practicá tu entrevista</h3><p>Ofi te hace 5 preguntas para el puesto que busques y te cuenta cómo te fue.</p></div>
+                  <a class="oh-btn oh-btn--primary" href="practica.html">Empezar la entrevista</a>
+                </li>
+                <li class="oh-siguiente__item">
+                  <span class="oh-siguiente__icono" aria-hidden="true" data-icon="book-open"></span>
+                  <div><h3>Revisá si tu CV está listo</h3><p>Subí tu CV en PDF o Word y Ofi lo marca: qué suma, qué mejorar y qué sacar.</p></div>
+                  <a class="oh-btn oh-btn--ghost" href="practica.html#cv">Analizar mi CV</a>
+                </li>
+              </ul>
+            </div>
+          </aside>
+        </div>
+      </section>
+    </main>
+
+    <!-- Formulario interno: guarda las respuestas de la charla con Ofi. No se muestra. -->
+    <form id="profile-form" class="ofi-oculto" novalidate hidden aria-hidden="true">
+      <select name="sector_previo" data-catalogo="rubros" required></select>
+      <input type="number" name="anios_experiencia" min="0" max="80" step="1" value="0" required />
+      <select name="nivel_educativo" data-catalogo="niveles" required></select>
+      <select name="situacion_actual" data-catalogo="situaciones" required></select>
+      <label><input type="radio" name="disponibilidad_horaria" value="completa" required /><b>Completa</b></label>
+      <label><input type="radio" name="disponibilidad_horaria" value="media" /><b>Media</b></label>
+      <label><input type="radio" name="disponibilidad_horaria" value="flexible" /><b>Flexible</b></label>
+      <label><input type="radio" name="disponibilidad_horaria" value="pocas_horas" /><b>Pocas horas</b></label>
+      <label><input type="radio" name="interes" value="tecnologia" required /><b>Tecnología</b></label>
+      <label><input type="radio" name="interes" value="oficios" /><b>Oficios</b></label>
+      <label><input type="radio" name="interes" value="servicios" /><b>Servicios</b></label>
+      <label><input type="radio" name="interes" value="indiferente" /><b>No sé todavía</b></label>
+      <label><input type="radio" name="rango_edad" value="18_25_anos" required /><b>18 a 25</b></label>
+      <label><input type="radio" name="rango_edad" value="26_35_anos" /><b>26 a 35</b></label>
+      <label><input type="radio" name="rango_edad" value="36_45_anos" /><b>36 a 45</b></label>
+      <label><input type="radio" name="rango_edad" value="46_o_mas" /><b>46 o más</b></label>
+      <label><input type="radio" name="personas_a_cargo" value="si" required /><b>Sí</b></label>
+      <label><input type="radio" name="personas_a_cargo" value="no" /><b>No</b></label>
+      <label><input type="checkbox" name="habilidades" value="Tecnología básica y celular" />Tecnología básica y celular</label>
+      <label><input type="checkbox" name="habilidades" value="Office, planillas y correo" />Office, planillas y correo</label>
+      <label><input type="checkbox" name="habilidades" value="Atención al público y ventas" />Atención al público y ventas</label>
+      <label><input type="checkbox" name="habilidades" value="Administración y caja" />Administración y caja</label>
+      <label><input type="checkbox" name="habilidades" value="Cocina y gastronomía" />Cocina y gastronomía</label>
+      <label><input type="checkbox" name="habilidades" value="Textil, costura o moldería" />Textil, costura o moldería</label>
+      <label><input type="checkbox" name="habilidades" value="Barbería, estética o belleza" />Barbería, estética o belleza</label>
+      <label><input type="checkbox" name="habilidades" value="Electricidad, gas o plomería" />Electricidad, gas o plomería</label>
+      <label><input type="checkbox" name="habilidades" value="Mantenimiento, reparación o herramientas" />Mantenimiento, reparación o herramientas</label>
+      <label><input type="checkbox" name="habilidades" value="Conducción, logística o reparto" />Conducción, logística o reparto</label>
+      <label><input type="checkbox" name="habilidades" value="Limpieza, orden y cuidado" />Limpieza, orden y cuidado</label>
+      <label><input type="checkbox" name="habilidades" value="Manualidades, arte o artesanía" />Manualidades, arte o artesanía</label>
+      <label><input type="checkbox" name="habilidades" value="Comunicación, redes o diseño" />Comunicación, redes o diseño</label>
+      <label><input type="checkbox" name="habilidades" value="Cuidado de personas o salud" />Cuidado de personas o salud</label>
+      <label><input type="checkbox" name="habilidades" value="Idiomas" />Idiomas</label>
+      <label><input type="checkbox" name="habilidades" value="Otro" />Otro</label>
+      <textarea name="comentario_libre" maxlength="500"></textarea>
+      <button class="submit-button" type="submit" tabindex="-1">Armar</button>
+      <p id="form-message" role="status"></p>
+    </form>
+
+    <footer class="oh-footer">
+      <div class="oh-container oh-footer__base">
+        <span>© 2026 OficIA · Proyecto educativo · CENT 35, Río Grande</span>
+        <nav class="oh-footer__links" aria-label="Información del sitio">
+          <a href="guia.html">Cómo funciona Ofi</a>
+          <a href="practica.html">Practicá tu entrevista</a>
+          <a href="privacidad.html">Privacidad y condiciones</a>
+          <a href="mailto:miiranda.raul.50@gmail.com">Contacto</a>
+        </nav>
+        <a class="oh-footer__admin" href="administracion.html">Administración</a>
+      </div>
+    </footer>
+
+    <div id="validation-toast" class="validation-toast" role="alert" aria-live="assertive" hidden>
+      <button type="button" class="validation-toast__close" data-validation-close aria-label="Cerrar aviso"><i data-icon="x"></i></button>
+      <div class="validation-toast__icon" aria-hidden="true"><i data-icon="alert-circle"></i></div>
+      <div class="validation-toast__content">
+        <strong id="validation-toast-title">Falta completar campos</strong>
+        <div id="validation-toast-body">Revisá los campos marcados antes de continuar.</div>
+      </div>
+    </div>
+
+    <script src="icons.js?v=3"></script>
+    <script src="theme.js?v=9"></script>
+    <script src="catalogos.js?v=2"></script>
+    <script src="ofi-fondo.js?v=10"></script>
+    <script src="ofi-mascota.js?v=1"></script>
+    <script>document.querySelector("[data-chat-ofi]").innerHTML = OfiUI.mascota("espera", "ofi--sm");</script>
+    <script src="lottie_light.min.js?v=1"></script>
+    <script src="script.js?v=24"></script>
+    <script src="ofi-chat.js?v=11"></script>
+    <script src="ofi-test.js?v=5"></script>
+    <script>
+      (function () {
+        var caja = document.getElementById("siguiente-paso");
+        if (!caja) return;
+        var ofi = caja.querySelector("[data-sp-ofi]");
+        if (window.OfiUI && ofi) ofi.innerHTML = OfiUI.mascota("contenta", "ofi--lg");
+        if (window.OficIAIcons) [].forEach.call(caja.querySelectorAll("[data-icon]"), function (n) { n.innerHTML = OficIAIcons.svg(n.getAttribute("data-icon")); });
+        // Aparece cuando Ofi termina de armar la ruta y se oculta si la persona vuelve a pedirla.
+        document.addEventListener("ofi:resultado", function () { caja.hidden = false; });
+        document.addEventListener("ofi:pensando", function () { caja.hidden = true; });
+      })();
+    </script>
+    <script src="oficia-ui.js?v=7"></script>
+  </body>
+</html>

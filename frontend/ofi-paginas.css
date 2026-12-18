@@ -1,0 +1,36 @@
+/* OficIA · ajustes del tema "Viento" para cuenta y administración (se carga al final) */
+.ac-main{background:transparent}
+.ac-card,.ac-panel,.ad-panel,.ad-card,.history-item,.recovery-panel{border-radius:22px}
+.ac-card{background:var(--v-panel)!important;border:1px solid var(--v-line)!important;box-shadow:var(--v-shadow)!important;animation:v-rise .6s .1s both}
+.ac-card__head h1,.ac-profile h1,.ad-head h1{font-family:var(--v-head)}
+.ac-link,[data-theme="dark"] .ac-link,.ad-url,[data-theme="dark"] .ad-url{color:var(--v-acc)}
+[data-theme="dark"] .status-pill{color:var(--v-sea)}
+.ac-input:focus-within,.ad-search:focus-within{border-color:var(--v-acc);box-shadow:0 0 0 4px var(--v-acc-soft)}
+.ad-editor.is-editing{border-color:var(--v-acc);box-shadow:0 0 0 4px var(--v-acc-soft)}
+.ac-strength[data-nivel="4"] i{background:linear-gradient(90deg,var(--v-acc),var(--v-sea))}
+.auth-tabs__pill{background:var(--v-acc)!important;box-shadow:none!important}
+.auth-tabs [aria-selected="true"]{color:var(--v-acc-fg)!important}
+.ac-submit,.oh-btn--primary{color:var(--v-acc-fg)!important}
+.ac-avatar,.oh-user__avatar{background:var(--v-acc)!important;color:var(--v-acc-fg)!important;box-shadow:0 0 0 4px var(--v-panel),0 0 0 6px var(--v-acc-soft)!important}
+.ac-profile__hero,.ad-hero,[class*="__hero"]{background-image:none}
+[class$="__hero"],.ac-profile__head,.ad-top{background:var(--v-panel)!important}
+.history-item{background:var(--v-panel)}
+.history-item:hover,.history-item[open]{border-color:var(--v-acc)}
+.history-plan{border-left-color:var(--v-acc)}
+.history-mode{color:var(--v-sea)}
+.ad-panel,.ad-stat{animation:v-rise .55s both}
+.ad-stat:nth-child(2){animation-delay:.07s}.ad-stat:nth-child(3){animation-delay:.14s}.ad-stat:nth-child(4){animation-delay:.21s}
+.ac-main>.oh-container,.ac-auth,.ac-profile,.ad-main>*{animation:v-rise .6s both}
+.account-message.is-error{color:var(--v-bad)}
+.account-message.is-success{color:var(--v-ok)}
+[class*="login"]::before,.ad-login::before{background:conic-gradient(from var(--oh-angulo,0deg),transparent 0 70%,var(--v-acc) 80%,var(--v-sea) 90%,transparent 100%)!important}
+
+/* Campos con ícono: el anillo de foco lo dibuja el contenedor (no el input), y el ícono tiene aire a la izquierda */
+.oh-page .ac-input input:focus-visible,.oh-page .ac-input textarea:focus-visible,.oh-page .ad-search input:focus-visible{outline:none!important;box-shadow:none!important}
+.oh-page .ac-input>svg,.oh-page .ac-input>svg.oh-i{margin-left:18px!important;margin-right:2px;width:19px;height:19px}
+.oh-page .ac-input input{padding-left:12px}
+.oh-page .ad-search>svg{margin-left:16px}
+.ac-input{overflow:visible}
+.oh-page .ac-input>i,.oh-page .ad-search>i{flex:none;margin:0 2px 0 18px!important;width:20px;height:20px}
+.oh-page .ac-input>i .oh-i,.oh-page .ac-input>i svg{width:19px;height:19px}
+.oh-page .ad-search>i{margin-left:16px!important}

@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Cómo funciona Ofi, la inteligencia artificial de OficIA: qué te pregunta, cómo arma tu ruta de formación y qué significan sus resultados." />
+    <title>Cómo funciona Ofi · OficIA</title>
+    <link rel="icon" type="image/svg+xml" href="logos/oficia-mark.svg" />
+    <link rel="icon" type="image/png" sizes="32x32" href="logos/oficia-32.png" />
+    <link rel="apple-touch-icon" href="logos/oficia-180.png" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="OficIA" />
+    <meta property="og:locale" content="es_AR" />
+    <meta property="og:title" content="Cómo funciona Ofi · OficIA" />
+    <meta property="og:description" content="Cómo funciona Ofi, la inteligencia artificial de OficIA: qué te pregunta, cómo arma tu ruta de formación y qué significan sus resultados." />
+    <meta property="og:image" content="logos/oficia-compartir.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="OficIA, orientación y formación en Río Grande" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#0a1521" />
+    <script>
+      (function () {
+        try {
+          // Cada visita nueva empieza en "Laboral"; el público elegido sólo se recuerda mientras dura la pestaña.
+          const juvenil = sessionStorage.getItem("oficia-estilo") === "juvenil";
+          const previo = localStorage.getItem("oficia-theme-previo");
+          const saved = !juvenil && previo ? previo : localStorage.getItem("oficia-theme");
+          document.documentElement.setAttribute("data-theme", saved === "light" ? "light" : "dark");
+          document.documentElement.setAttribute("data-estilo", juvenil ? "juvenil" : "normal");
+        } catch (error) {
+          document.documentElement.setAttribute("data-theme", "dark");
+        }
+      })();
+    </script>
+    <link rel="stylesheet" href="ofi-tema.css?v=18" />
+    <link rel="stylesheet" href="ofi-home.css?v=15" />
+    <link rel="stylesheet" href="ofi-guia.css?v=4" />
+    <link rel="stylesheet" href="ofi-juvenil.css?v=10" />
+  </head>
+  <body class="oh-page ofi-guia">
+    <a class="oh-skip" href="#contenido">Saltar al contenido</a>
+
+    <header class="oh-header" data-header>
+      <div class="oh-container oh-header__row">
+        <a href="index.html" class="oh-brand" aria-label="OficIA Cómo funciona Ofi, ir al inicio">
+          <img src="logos/oficia-mark.svg" alt="" class="oh-brand__logo" width="42" height="42" />
+          <span class="oh-brand__text">
+            <span class="oh-brand__name">Ofic<span>IA</span></span>
+            <span class="oh-brand__tag">Cómo funciona Ofi</span>
+          </span>
+        </a>
+        <nav class="oh-nav" aria-label="Principal">
+          <a class="oh-nav__link oh-nav__link--hide-sm oh-solo-normal" href="index.html#conversacion">Hablar con Ofi</a>
+          <a class="oh-nav__link oh-nav__link--hide-sm oh-solo-juvenil" href="index.html#test-juvenil">Hacer el test</a>
+          <span class="oh-nav__account" data-nav-cuenta></span>
+          <button type="button" class="oh-motion" data-motion-toggle aria-pressed="false">
+            <i class="oh-motion__pause" data-icon="pause"></i>
+            <i class="oh-motion__play" data-icon="play"></i>
+          </button>
+          <div class="oh-sel" role="group" aria-label="Elegí tu recorrido">
+            <span class="oh-sel__thumb" aria-hidden="true"></span>
+            <button type="button" class="oh-sel__op" data-estilo-opt="normal" aria-pressed="true"><i data-icon="briefcase"></i><span>Laboral</span></button>
+            <button type="button" class="oh-sel__op" data-estilo-opt="juvenil" aria-pressed="false"><i data-icon="graduation-cap"></i><span>Vocacional</span></button>
+          </div>
+          <button type="button" class="oh-theme" data-theme-toggle aria-pressed="false">
+            <i class="oh-theme__sun" data-icon="sun"></i>
+            <i class="oh-theme__moon" data-icon="moon"></i>
+            <span class="oh-sr" data-theme-label>Modo claro</span>
+          </button>
+        </nav>
+      </div>
+    </header>
+
+    <main class="gu" id="contenido">
+      <div class="oh-container gu__col">
+        <header class="gu__hero v-entra">
+          <div class="gu__ofi" data-ofi-hero></div>
+          <div>
+            <p class="gu__kicker"><i data-icon="wind"></i><span class="oh-solo-normal">Conocé a Ofi</span><span class="oh-solo-juvenil">Para estudiantes del secundario</span></p>
+            <h1><span class="oh-solo-normal">Cómo funciona Ofi</span><span class="oh-solo-juvenil">Cómo funciona el test</span></h1>
+            <p class="gu__lead oh-solo-normal">Ofi es la inteligencia artificial de OficIA. Conversa con vos, entiende tu perfil y te muestra los cursos, talleres y carreras de Río Grande que mejor te quedan, explicando el motivo de cada uno.</p>
+            <p class="gu__lead oh-solo-juvenil">Ofi es una inteligencia artificial que te ayuda a pensar qué te gustaría estudiar. Acá te contamos, con palabras simples, qué te pregunta y qué hace con tus respuestas.</p>
+          </div>
+        </header>
+
+        <div class="oh-solo-normal">
+        <section class="gu__sec" data-reveal>
+          <h2>Paso a paso</h2>
+          <ol class="gu__pasos">
+            <li><b>Charlás con Ofi.</b><span>Te hace diez preguntas cortas: tu rubro y experiencia, lo que sabés hacer, el tiempo y el interés que tenés, tu edad y tu nivel de estudios. Podés cambiar cualquier respuesta antes de seguir. No hace falta registrarse.</span></li>
+            <li><b>Ofi piensa.</b><span>Compara lo que le contaste con el catálogo de cursos de las instituciones de la ciudad y con los datos oficiales de empleo.</span></li>
+            <li><b>Leés tu ruta.</b><span>Ves áreas sugeridas, cursos con su afinidad y el motivo de cada uno, y un plan con los próximos pasos.</span></li>
+            <li><b>La guardás.</b><span>Descargala en PDF, recibila por correo o, con una cuenta, volvé a verla en tu historial.</span></li>
+            <li><b>Confirmás con la institución.</b><span>OficIA orienta, pero no inscribe: consultá fechas, cupos y requisitos antes de anotarte.</span></li>
+          </ol>
+        </section>
+
+        <section class="gu__sec gu__dos" data-reveal>
+          <div class="gu__card">
+            <h2>Qué es la afinidad</h2>
+            <p>Es un puntaje de 0 a 100 que muestra cuánto coincide cada curso con lo que le contaste a Ofi. Suma puntos por el rubro, las habilidades, el interés, la flexibilidad, el horario, los estudios y la edad. Cuanto más alto, más arriba aparece el curso. Es una orientación, no una predicción.</p>
+          </div>
+          <div class="gu__card">
+            <h2>Qué son los datos del IPIEC</h2>
+            <p>Son estadísticas oficiales sobre el trabajo en la ciudad, publicadas por el IPIEC (Instituto Provincial de Análisis e Investigación, Estadística y Censos de Tierra del Fuego), en parte a partir de la Encuesta Permanente de Hogares (EPH). Describen a toda la población: sirven para entender el contexto, no indican vacantes concretas.</p>
+          </div>
+        </section>
+
+        <section class="oh-faq gu__sec" data-reveal>
+          <h2>Preguntas frecuentes</h2>
+          <details>
+            <summary>¿Qué pasa si Ofi no puede procesar toda la información?</summary>
+            <p>Si su sistema de análisis no está disponible en ese momento, Ofi te lo avisa y no te deja sin respuesta: arma una orientación de respaldo con el catálogo de cursos y reglas simples. Después podés volver a intentarlo para obtener su análisis completo.</p>
+          </details>
+          <details>
+            <summary>¿Qué datos se guardan?</summary>
+            <p>Las respuestas de la conversación, para armar tu ruta. No pedimos ubicación y, sin cuenta, tampoco tu nombre. Con cuenta, la contraseña se guarda cifrada y podés darla de baja cuando quieras. El detalle completo está en <a href="privacidad.html">Privacidad y condiciones</a>.</p>
+          </details>
+          <details>
+            <summary>¿Me asegura conseguir trabajo o un cupo?</summary>
+            <p>No. Te ayuda a elegir formación relacionada con tu perfil; la inscripción y las vacantes dependen de cada institución.</p>
+          </details>
+          <details>
+            <summary>No me apareció ningún curso de mi rubro</summary>
+            <p>El catálogo depende de lo que publican las instituciones. Si no hay algo específico, Ofi propone formación de base. También podés consultar la Oficina de Empleo de tu municipio.</p>
+          </details>
+          <details>
+            <summary>¿Puedo cambiar una respuesta?</summary>
+            <p>Sí. Mientras no hayas pedido la ruta, tocá «Cambiar» al lado de cualquier respuesta. Si ya la pediste, usá «Empezar de nuevo».</p>
+          </details>
+        </section>
+        </div>
+
+        <div class="oh-solo-juvenil">
+          <section class="gu__sec" data-reveal>
+            <h2>Paso a paso</h2>
+            <ol class="gu__pasos">
+              <li><b>Respondés el test.</b><span>Son 23 preguntas cortas, unos 5 minutos: qué actividades te gustan, qué materias disfrutás, en qué te destacás y cómo te imaginás después del secundario. No hay respuestas buenas ni malas y podés volver atrás.</span></li>
+              <li><b>Ofi junta tus respuestas.</b><span>Las ordena en seis estilos de interés (hacedor/a, investigador/a, creativo/a, ayudador/a, impulsor/a y organizador/a) y se queda con los que más marcaste.</span></li>
+              <li><b>Ves tu código y tus ideas.</b><span>Te muestra un código de tres letras, tus estilos más fuertes y propuestas de Río Grande (cursos, talleres y carreras) que se parecen a lo que te gusta.</span></li>
+              <li><b>Lo guardás si querés.</b><span>Podés imprimirlo o guardarlo en PDF para charlarlo con tu familia, tu escuela o tu orientador/a. No hace falta cuenta.</span></li>
+              <li><b>Confirmás con la institución.</b><span>OficIA orienta, pero no inscribe: antes de anotarte, consultá fechas, cupos y requisitos en el lugar donde se cursa.</span></li>
+            </ol>
+          </section>
+
+          <section class="gu__sec gu__dos" data-reveal>
+            <div class="gu__card">
+              <h2>Qué significa tu código</h2>
+              <p>Son las tres letras de tus estilos más marcados hoy. No dice cómo sos ni qué tenés que estudiar: va cambiando con el tiempo y mezclar estilos es lo más normal.</p>
+            </div>
+            <div class="gu__card">
+              <h2>De dónde salen las propuestas</h2>
+              <p>Del catálogo de cursos, talleres y carreras que publican las instituciones de Río Grande y la provincia. Ofi muestra las que se parecen a tu perfil y son para tu edad; si una no tiene la edad publicada, confirmala con la institución.</p>
+            </div>
+          </section>
+
+          <section class="oh-faq gu__sec" data-reveal>
+            <h2>Preguntas frecuentes</h2>
+            <details>
+              <summary>¿Esto es un examen?</summary>
+              <p>No. No tiene nota ni aprobado o desaprobado. Respondé lo que sentís hoy; si dentro de un tiempo cambiás de idea, podés hacerlo de nuevo.</p>
+            </details>
+            <details>
+              <summary>¿Me dice qué tengo que estudiar?</summary>
+              <p>No. Es una guía para pensar y encontrar ideas. Si te quedan muchas dudas, hablalo con tu orientador/a o preceptor/a, y si podés, con un/a psicopedagogo/a o psicólogo/a: te acompañan mucho mejor que cualquier test online.</p>
+            </details>
+            <details>
+              <summary>¿Se guardan mis respuestas?</summary>
+              <p>No quedan guardadas en OficIA. Se envían, sin tu nombre, a un servicio de inteligencia artificial que redacta tu resultado; por eso no escribas datos personales en el comentario final. Si imprimís, el resultado queda un rato sólo en esa pestaña de tu navegador. Todo el detalle está en <a href="privacidad.html">Privacidad y condiciones</a>.</p>
+            </details>
+            <details>
+              <summary>¿Qué pasa si la inteligencia artificial no puede armar mi resultado?</summary>
+              <p>Ofi te lo avisa y arma una devolución de respaldo con reglas simples: sigue mostrándote tus estilos y propuestas. Después podés intentarlo de nuevo.</p>
+            </details>
+            <details>
+              <summary>No me aparece nada que me guste</summary>
+              <p>Pasa: el catálogo depende de lo que publican las instituciones y en Río Grande no se dan todas las carreras. Probá de nuevo, mirá la Expo Carreras o consultá en tu escuela por otras opciones.</p>
+            </details>
+            <details>
+              <summary>¿Me asegura un lugar en un curso?</summary>
+              <p>No. Te ayuda a elegir qué explorar; la inscripción y los cupos dependen de cada institución.</p>
+            </details>
+          </section>
+        </div>
+
+        <p class="gu__go oh-solo-normal"><a href="index.html#conversacion" class="oh-btn oh-btn--primary oh-btn--lg">Hablar con Ofi<i data-icon="arrow-up-right"></i></a></p>
+        <p class="gu__go oh-solo-juvenil"><a href="index.html#test-juvenil" class="oh-btn oh-btn--primary oh-btn--lg">Hacer el test<i data-icon="arrow-up-right"></i></a></p>
+      </div>
+    </main>
+
+    <footer class="oh-footer">
+      <div class="oh-container oh-footer__base">
+        <span>© 2026 OficIA · Proyecto educativo · CENT 35, Río Grande</span>
+        <nav class="oh-footer__links" aria-label="Información del sitio">
+          <a href="guia.html">Cómo funciona Ofi</a>
+          <a href="privacidad.html">Privacidad y condiciones</a>
+          <a href="mailto:miiranda.raul.50@gmail.com">Contacto</a>
+        </nav>
+        <a class="oh-footer__admin" href="administracion.html">Administración</a>
+      </div>
+    </footer>
+
+    <script src="icons.js?v=3"></script>
+    <script src="theme.js?v=9"></script>
+    <script src="ofi-fondo.js?v=8"></script>
+    <script src="ofi-mascota.js?v=1"></script>
+    <script>document.querySelector("[data-ofi-hero]").innerHTML = OfiUI.mascota("espera", "ofi--xl");</script>
+    <script src="oficia-ui.js?v=7"></script>
+  </body>
+</html>

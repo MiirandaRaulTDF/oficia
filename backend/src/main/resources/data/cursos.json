@@ -1,0 +1,2681 @@
+[
+  {
+    "nombre": "Tecnicatura Superior en Procesos Químicos",
+    "institucion": "CENT 35 Río Grande",
+    "rubro": null,
+    "url_fuente": "https://www.cent35.edu.ar/Zona%20Alumnos/Carreras%20-%20Turnos%20y%20Horarios.pdf",
+    "tipo": "carrera",
+    "horario": "Turnos según carrera: mañana 09:00 a 13:50, tarde 14:00 a 18:10, vespertino 18:50 a 23:00/23:40",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Tecnicatura Superior en Mantenimiento Industrial",
+    "institucion": "CENT 35 Río Grande",
+    "rubro": "Oficios",
+    "url_fuente": "https://www.cent35.edu.ar/Zona%20Alumnos/Carreras%20-%20Turnos%20y%20Horarios.pdf",
+    "tipo": "carrera",
+    "horario": "Turnos según carrera: mañana 09:00 a 13:50, tarde 14:00 a 18:10, vespertino 18:50 a 23:00/23:40",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Tecnicatura Superior en Petróleo",
+    "institucion": "CENT 35 Río Grande",
+    "rubro": "Oficios",
+    "url_fuente": "https://www.cent35.edu.ar/Zona%20Alumnos/Carreras%20-%20Turnos%20y%20Horarios.pdf",
+    "tipo": "carrera",
+    "horario": "Turnos según carrera: mañana 09:00 a 13:50, tarde 14:00 a 18:10, vespertino 18:50 a 23:00/23:40",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Tecnicatura Superior en Enfermería",
+    "institucion": "CENT 35 Río Grande",
+    "rubro": "Educación",
+    "url_fuente": "https://www.cent35.edu.ar/Zona%20Alumnos/Carreras%20-%20Turnos%20y%20Horarios.pdf",
+    "tipo": "carrera",
+    "horario": "Turnos según carrera: mañana 09:00 a 13:50, tarde 14:00 a 18:10, vespertino 18:50 a 23:00/23:40",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Tecnicatura Superior en Administración Pública",
+    "institucion": "CENT 35 Río Grande",
+    "rubro": "Administración",
+    "url_fuente": "https://www.cent35.edu.ar/Zona%20Alumnos/Carreras%20-%20Turnos%20y%20Horarios.pdf",
+    "tipo": "carrera",
+    "horario": "Turnos según carrera: mañana 09:00 a 13:50, tarde 14:00 a 18:10, vespertino 18:50 a 23:00/23:40",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Tecnicatura Superior en Gestión Ambiental",
+    "institucion": "CENT 35 Río Grande",
+    "rubro": "Administración",
+    "url_fuente": "https://www.cent35.edu.ar/Zona%20Alumnos/Carreras%20-%20Turnos%20y%20Horarios.pdf",
+    "tipo": "carrera",
+    "horario": "Turnos según carrera: mañana 09:00 a 13:50, tarde 14:00 a 18:10, vespertino 18:50 a 23:00/23:40",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Tecnicatura Superior en Comunicación Social",
+    "institucion": "CENT 35 Río Grande",
+    "rubro": "Comunicación",
+    "url_fuente": "https://www.cent35.edu.ar/Zona%20Alumnos/Carreras%20-%20Turnos%20y%20Horarios.pdf",
+    "tipo": "carrera",
+    "horario": "Turnos según carrera: mañana 09:00 a 13:50, tarde 14:00 a 18:10, vespertino 18:50 a 23:00/23:40",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Tecnicatura Superior en Administración de Empresas",
+    "institucion": "CENT 35 Río Grande",
+    "rubro": "Administración",
+    "url_fuente": "https://www.cent35.edu.ar/Zona%20Alumnos/Carreras%20-%20Turnos%20y%20Horarios.pdf",
+    "tipo": "carrera",
+    "horario": "Turnos según carrera: mañana 09:00 a 13:50, tarde 14:00 a 18:10, vespertino 18:50 a 23:00/23:40",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Tecnicatura Superior en Desarrollo de Software",
+    "institucion": "CENT 35 Río Grande",
+    "rubro": "Tecnología",
+    "url_fuente": "https://www.cent35.edu.ar/Zona%20Alumnos/Carreras%20-%20Turnos%20y%20Horarios.pdf",
+    "tipo": "carrera",
+    "horario": "Turnos según carrera: mañana 09:00 a 13:50, tarde 14:00 a 18:10, vespertino 18:50 a 23:00/23:40",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Tecnicatura Superior en Automatización y Robótica",
+    "institucion": "CENT 35 Río Grande",
+    "rubro": "Tecnología",
+    "url_fuente": "https://www.cent35.edu.ar/Zona%20Alumnos/Carreras%20-%20Turnos%20y%20Horarios.pdf",
+    "tipo": "carrera",
+    "horario": "Turnos según carrera: mañana 09:00 a 13:50, tarde 14:00 a 18:10, vespertino 18:50 a 23:00/23:40",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Tecnicatura Superior en Acompañante Terapéutico",
+    "institucion": "CENT 35 Río Grande",
+    "rubro": "Educación",
+    "url_fuente": "https://www.cent35.edu.ar/Zona%20Alumnos/Carreras%20-%20Turnos%20y%20Horarios.pdf",
+    "tipo": "carrera",
+    "horario": "Turnos según carrera: mañana 09:00 a 13:50, tarde 14:00 a 18:10, vespertino 18:50 a 23:00/23:40",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Tecnicatura Superior en Diseño Gráfico",
+    "institucion": "CENT 35 Río Grande",
+    "rubro": "Tecnología",
+    "url_fuente": "https://www.cent35.edu.ar/Zona%20Alumnos/Carreras%20-%20Turnos%20y%20Horarios.pdf",
+    "tipo": "carrera",
+    "horario": "Turnos según carrera: mañana 09:00 a 13:50, tarde 14:00 a 18:10, vespertino 18:50 a 23:00/23:40",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Tecnicatura Superior en Eco Turismo",
+    "institucion": "CENT 35 Río Grande",
+    "rubro": "Turismo",
+    "url_fuente": "https://www.cent35.edu.ar/Zona%20Alumnos/Carreras%20-%20Turnos%20y%20Horarios.pdf",
+    "tipo": "carrera",
+    "horario": "Turnos según carrera: mañana 09:00 a 13:50, tarde 14:00 a 18:10, vespertino 18:50 a 23:00/23:40",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Sobre nuestra plataforma",
+    "institucion": "Polo Creativo Río Grande",
+    "rubro": "Tecnología",
+    "url_fuente": "https://polos.aif.gob.ar/polo/2/cursos/",
+    "tipo": "curso",
+    "descripcion": "A través de nuestras sedes, en las ciudades de Ushuaia, Río Grande y Tolhuin ofrecemos cursos de formación y aprendizaje innovador, gratuito y abierto para todos los fueguinos buscando reducir la brecha digital y preparar a jóvenes y adultos para su futuro laboral."
+  },
+  {
+    "nombre": "Estamos Conectados!",
+    "institucion": "Polo Creativo Río Grande",
+    "rubro": "Arte y cultura",
+    "url_fuente": "https://www.aif.gob.ar/",
+    "tipo": "curso",
+    "horario": "Lunes a Viernes de 9:00 a 22:00 hs",
+    "descripcion": "¿Tenés alguna duda sobre nuestros cursos o actividades?"
+  },
+  {
+    "nombre": "Programa Provincial Más Juego, Más Aprendo - 4 a 7 años",
+    "institucion": "Polo Creativo Río Grande",
+    "rubro": "Tecnología",
+    "url_fuente": "https://polos.aif.gob.ar/cdn-cgi/l/email-protection#0f7c607f607d7b6a7f6063606c7d6a6e7b6679604f68626e6663216c6062",
+    "tipo": "curso",
+    "horario": "Lunes y miercoles de 14:30 a 16:00",
+    "edad": "4 a 7 AÑOS",
+    "estado": "Abierta | Inicio:",
+    "modalidad": "Presencial",
+    "descripcion": "Más Juego, Más Aprendo es un programa provincial destinado a niños y niñas de 4 a 7 años que promueve el aprendizaje a través del juego y experiencias educativas gamificadas. La propuesta integra contenidos de Matemáticas, Ciencias de la Computación, Inglés, Ciencias Naturales y Arte, fomentando habilidades clave como la resolución de problemas, el trabajo en equipo, la creatividad, la comunicación y las competencias tecnológicas."
+  },
+  {
+    "nombre": "Programa Provincial Más Juego, Más Aprendo - 8 a 11 años",
+    "institucion": "Polo Creativo Río Grande",
+    "rubro": "Tecnología",
+    "url_fuente": "https://polos.aif.gob.ar/cdn-cgi/l/email-protection#0f7c607f607d7b6a7f6063606c7d6a6e7b6679604f68626e6663216c6062",
+    "tipo": "curso",
+    "horario": "Martes y jueves de 15:00 a 16:30",
+    "edad": "8 a 11 AÑOS",
+    "estado": "Abierta | Inicio:",
+    "modalidad": "Presencial",
+    "descripcion": "Más Juego, Más Aprendo es un programa provincial destinado a niños y niñas de 8 a 11 años que promueve el aprendizaje a través del juego y experiencias educativas gamificadas. La propuesta integra contenidos de Matemáticas, Ciencias de la Computación, Inglés, Ciencias Naturales y Arte, fomentando habilidades clave como la resolución de problemas, el trabajo en equipo, la creatividad, la comunicación y las competencias tecnológicas."
+  },
+  {
+    "nombre": "Ajedrez Inicial",
+    "institucion": "Polo Creativo Río Grande",
+    "rubro": null,
+    "url_fuente": "https://polos.aif.gob.ar/cdn-cgi/l/email-protection#0f7c607f607d7b6a7f6063606c7d6a6e7b6679604f68626e6663216c6062",
+    "tipo": "curso",
+    "horario": "Lunes y miércoles de 18:00 a 19:30 hs",
+    "edad": "+4 AÑOS",
+    "estado": "Cerrada | Inicio:",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Ajedrez Avanzado",
+    "institucion": "Polo Creativo Río Grande",
+    "rubro": "Arte y cultura",
+    "url_fuente": "https://polos.aif.gob.ar/cdn-cgi/l/email-protection#0f7c607f607d7b6a7f6063606c7d6a6e7b6679604f68626e6663216c6062",
+    "tipo": "curso",
+    "horario": "Martes y jueves de 18:00 a 19:30 hs",
+    "edad": "+4 AÑOS",
+    "estado": "Cerrada | Inicio:",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Ajedrez Adultos",
+    "institucion": "Polo Creativo Río Grande",
+    "rubro": null,
+    "url_fuente": "https://polos.aif.gob.ar/cdn-cgi/l/email-protection#0f7c607f607d7b6a7f6063606c7d6a6e7b6679604f68626e6663216c6062",
+    "tipo": "curso",
+    "horario": "Lunes y miércoles de 19:30 a 21:00",
+    "edad": "+18 AÑOS",
+    "estado": "Abierta | Inicio:",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Robótica Nivel PRO - Trayecto Avanzado",
+    "institucion": "Polo Creativo Río Grande",
+    "rubro": "Tecnología",
+    "url_fuente": "https://polos.aif.gob.ar/cdn-cgi/l/email-protection#0f7c607f607d7b6a7f6063606c7d6a6e7b6679604f68626e6663216c6062",
+    "tipo": "curso",
+    "horario": "Sábado de 10:00 a 12:00 hs",
+    "edad": "+16 AÑOS",
+    "estado": "Abierta | Inicio:",
+    "modalidad": "Presencial",
+    "descripcion": "Robótica Nivel PRO - Trayecto Avanzado"
+  },
+  {
+    "nombre": "Makers Kids (Tarde)",
+    "institucion": "Polo Creativo Río Grande",
+    "rubro": "Tecnología",
+    "url_fuente": "https://polos.aif.gob.ar/cdn-cgi/l/email-protection#0f7c607f607d7b6a7f6063606c7d6a6e7b6679604f68626e6663216c6062",
+    "tipo": "curso",
+    "horario": "Lunes y miércoles de 18:00 a 19:30 hs",
+    "edad": "7 a 12 AÑOS",
+    "estado": "Abierta | Inicio:",
+    "modalidad": "Presencial",
+    "descripcion": "Makers Kids es un trayecto pensado para niñas y niños de 7 a 12 años, donde la creatividad y la tecnología se encuentran para aprender jugando. A través de actividades lúdicas y experimentales, las y los participantes se inician en el diseño 3D, explorando formas, volúmenes y nociones básicas de geometría, mientras desarrollan su imaginación y pensamiento creativo."
+  },
+  {
+    "nombre": "Modelado y Animación 3D con Blender",
+    "institucion": "Polo Creativo Río Grande",
+    "rubro": "Tecnología",
+    "url_fuente": "https://polos.aif.gob.ar/cdn-cgi/l/email-protection#0f7c607f607d7b6a7f6063606c7d6a6e7b6679604f68626e6663216c6062",
+    "tipo": "curso",
+    "horario": "Martes y jueves de 18:00 a 19:30 hs",
+    "edad": "+16 AÑOS",
+    "estado": "Abierta | Inicio:",
+    "modalidad": "Presencial",
+    "descripcion": "Trayecto formativo de introducción al modelado y la animación 3D utilizando Blender. La propuesta brinda herramientas básicas para crear objetos y animaciones tridimensionales, orientadas al diseño, los videojuegos y las producciones audiovisuales, a través de una modalidad práctica y progresiva."
+  },
+  {
+    "nombre": "Desarrollo de Videojuegos",
+    "institucion": "Polo Creativo Río Grande",
+    "rubro": "Tecnología",
+    "url_fuente": "https://polos.aif.gob.ar/cdn-cgi/l/email-protection#0f7c607f607d7b6a7f6063606c7d6a6e7b6679604f68626e6663216c6062",
+    "tipo": "curso",
+    "horario": "Lunes y miércoles de 18:30 a 20:00 hs",
+    "edad": "9 a 17 AÑOS",
+    "estado": "Abierta | Inicio:",
+    "modalidad": "Presencial",
+    "descripcion": "Trayecto formativo introductorio al diseño y desarrollo de videojuegos, que aborda de manera integral las distintas etapas del proceso creativo y técnico: ideación, diseño, producción y publicación. La propuesta permite a las y los participantes conocer los principales roles de la industria y adquirir herramientas básicas en programación, diseño, arte, narrativa y sonido, fomentando el trabajo en equipo y la creatividad digital."
+  },
+  {
+    "nombre": "Molderia Digital para Indumentaria",
+    "institucion": "Polo Creativo Río Grande",
+    "rubro": "Tecnología",
+    "url_fuente": "https://polos.aif.gob.ar/cdn-cgi/l/email-protection#0f7c607f607d7b6a7f6063606c7d6a6e7b6679604f68626e6663216c6062",
+    "tipo": "curso",
+    "horario": "Lunes y miércoles de 19:00 a 20:30 hs",
+    "edad": "+16 AÑOS",
+    "estado": "Abierta | Inicio:",
+    "modalidad": "Presencial",
+    "descripcion": "Formación cuatrimestral y multinivel centrada en el pasaje del patronaje tradicional al entorno digital. A través del uso del software libre Valentina, el curso desarrolla competencias para el trazado, transformación y gestión técnica de moldes, optimizando los tiempos de producción y el escalado de talles."
+  },
+  {
+    "nombre": "Taller Ciencia en Acción: “Mentes Curiosas”",
+    "institucion": "Polo Creativo Río Grande",
+    "rubro": null,
+    "url_fuente": "https://polos.aif.gob.ar/cdn-cgi/l/email-protection#0f7c607f607d7b6a7f6063606c7d6a6e7b6679604f68626e6663216c6062",
+    "tipo": "curso",
+    "horario": "Lunes y Miércoles de 16:00 a 17:00 hs",
+    "edad": "6 a 9 AÑOS",
+    "estado": "Abierta | Inicio:",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Taller Ciencia en Acción: “Exploradores Fueguinos”",
+    "institucion": "Polo Creativo Río Grande",
+    "rubro": "Tecnología",
+    "url_fuente": "https://polos.aif.gob.ar/cdn-cgi/l/email-protection#0f7c607f607d7b6a7f6063606c7d6a6e7b6679604f68626e6663216c6062",
+    "tipo": "curso",
+    "horario": "Martes y Jueves de 16:00 a 17:00 hs",
+    "edad": "10 a 12 AÑOS",
+    "estado": "Abierta | Inicio:",
+    "modalidad": "Presencial",
+    "descripcion": "Propuesta de investigación y experimentación sobre el entorno natural y tecnológico, fomentando el pensamiento crítico."
+  },
+  {
+    "nombre": "Taller \"Bordando Ciencia\" - Adultos",
+    "institucion": "Polo Creativo Río Grande",
+    "rubro": "Arte y cultura",
+    "url_fuente": "https://polos.aif.gob.ar/cdn-cgi/l/email-protection#0f7c607f607d7b6a7f6063606c7d6a6e7b6679604f68626e6663216c6062",
+    "tipo": "curso",
+    "horario": "Lunes y miércoles de 10:30 a 12:00 hs",
+    "edad": "+18 AÑOS",
+    "estado": "Abierta | Inicio:",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Espacio Bio FabLab: “Creación de Bio Materiales”",
+    "institucion": "Polo Creativo Río Grande",
+    "rubro": "Tecnología",
+    "url_fuente": "https://polos.aif.gob.ar/cdn-cgi/l/email-protection#0f7c607f607d7b6a7f6063606c7d6a6e7b6679604f68626e6663216c6062",
+    "tipo": "curso",
+    "horario": "Lunes de 18:30 a 20:30 hs",
+    "edad": "+18 AÑOS",
+    "estado": "Abierta | Inicio:",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Alfabetización Digital",
+    "institucion": "Polo Creativo Río Grande",
+    "rubro": "Tecnología",
+    "url_fuente": "https://polos.aif.gob.ar/cdn-cgi/l/email-protection#0f7c607f607d7b6a7f6063606c7d6a6e7b6679604f68626e6663216c6062",
+    "tipo": "curso",
+    "horario": "Miércoles de 9:00 a 10:30 hs",
+    "edad": "+16 AÑOS",
+    "estado": "Abierta | Inicio:",
+    "modalidad": "Presencial",
+    "descripcion": "El curso de Alfabetización y Ciudadanía Digital busca formar personas capaces de participar plenamente en la sociedad actual a través del uso responsable y crítico de la tecnología. Promueve competencias esenciales para acceder, comprender y producir información de forma segura, fortaleciendo la autonomía, la inclusión digital y el ejercicio de una ciudadanía activa, ética y consciente en entornos digitales."
+  },
+  {
+    "nombre": "Comunidad Ciencia en Acción - Infancia",
+    "institucion": "Polo Creativo Río Grande",
+    "rubro": null,
+    "url_fuente": "https://polos.aif.gob.ar/cdn-cgi/l/email-protection#0f7c607f607d7b6a7f6063606c7d6a6e7b6679604f68626e6663216c6062",
+    "tipo": "curso",
+    "horario": "Sábado de 14:00 a 15:30 hs",
+    "edad": "6 a 9 AÑOS",
+    "estado": "Cerrada | Inicio:",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Comunidad Ciencia en Acción - Adolescencia",
+    "institucion": "Polo Creativo Río Grande",
+    "rubro": null,
+    "url_fuente": "https://polos.aif.gob.ar/cdn-cgi/l/email-protection#0f7c607f607d7b6a7f6063606c7d6a6e7b6679604f68626e6663216c6062",
+    "tipo": "curso",
+    "horario": "Sábado de 16:00 a 17:30 hs",
+    "edad": "+10 AÑOS",
+    "estado": "Abierta | Inicio:",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Hub Fab-Lab",
+    "institucion": "Polo Creativo Río Grande",
+    "rubro": "Tecnología",
+    "url_fuente": "https://polos.aif.gob.ar/cdn-cgi/l/email-protection#0f7c607f607d7b6a7f6063606c7d6a6e7b6679604f68626e6663216c6062",
+    "tipo": "curso",
+    "horario": "Sábado de 16:00 a 17:30 hs",
+    "edad": "10 a 16 AÑOS",
+    "estado": "Abierta | Inicio:",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Hub Videojuegos",
+    "institucion": "Polo Creativo Río Grande",
+    "rubro": "Tecnología",
+    "url_fuente": "https://polos.aif.gob.ar/cdn-cgi/l/email-protection#0f7c607f607d7b6a7f6063606c7d6a6e7b6679604f68626e6663216c6062",
+    "tipo": "curso",
+    "horario": "Sábado de 16:00 a 17:30 hs",
+    "edad": "10 a 16 AÑOS",
+    "estado": "Abierta | Inicio:",
+    "modalidad": "Presencial",
+    "descripcion": "Los \"Hubs\" son espacios de encuentro en Los Polos Creativos donde la tecnología se convierte en un motor de comunidad y aprendizaje colaborativo. En este trayecto, niños y jóvenes participan en actividades lúdicas y creativas diseñadas para despertar la imaginación. A través de la experimentación en áreas como la Robótica, el Diseño 3D, la creación de Videojuegos, las Ciencias y el pensamiento estratégico, los participantes resuelven desafíos técnicos y desarrollan proyectos innovadores. Es un espacio inclusivo pensado para intercambiar saberes, fortalecer el trabajo en equipo y adquirir competencias clave para el futuro académico y laboral en un entorno dinámico y participativo."
+  },
+  {
+    "nombre": "Hub Ajedrez",
+    "institucion": "Polo Creativo Río Grande",
+    "rubro": "Tecnología",
+    "url_fuente": "https://polos.aif.gob.ar/cdn-cgi/l/email-protection#0f7c607f607d7b6a7f6063606c7d6a6e7b6679604f68626e6663216c6062",
+    "tipo": "curso",
+    "horario": "Sábado de 14:00 a 15:30 hs",
+    "edad": "10 a 16 AÑOS",
+    "estado": "Abierta | Inicio:",
+    "modalidad": "Presencial",
+    "descripcion": "Los \"Hubs\" son espacios de encuentro en Los Polos Creativos donde la tecnología se convierte en un motor de comunidad y aprendizaje colaborativo. En este trayecto, niños y jóvenes participan en actividades lúdicas y creativas diseñadas para despertar la imaginación. A través de la experimentación en áreas como la Robótica, el Diseño 3D, la creación de Videojuegos, las Ciencias y el pensamiento estratégico, los participantes resuelven desafíos técnicos y desarrollan proyectos innovadores. Es un espacio inclusivo pensado para intercambiar saberes, fortalecer el trabajo en equipo y adquirir competencias clave para el futuro académico y laboral en un entorno dinámico y participativo."
+  },
+  {
+    "nombre": "Hub Robótica",
+    "institucion": "Polo Creativo Río Grande",
+    "rubro": "Tecnología",
+    "url_fuente": "https://polos.aif.gob.ar/cdn-cgi/l/email-protection#0f7c607f607d7b6a7f6063606c7d6a6e7b6679604f68626e6663216c6062",
+    "tipo": "curso",
+    "horario": "Sábado de 14:00 A 15:30 hs",
+    "edad": "10 a 16 AÑOS",
+    "estado": "Abierta | Inicio:",
+    "modalidad": "Presencial",
+    "descripcion": "Los \"Hubs\" son espacios de encuentro en Los Polos Creativos donde la tecnología se convierte en un motor de comunidad y aprendizaje colaborativo. En este trayecto, niños y jóvenes participan en actividades lúdicas y creativas diseñadas para despertar la imaginación. A través de la experimentación en áreas como la Robótica, el Diseño 3D, la creación de Videojuegos, las Ciencias y el pensamiento estratégico, los participantes resuelven desafíos técnicos y desarrollan proyectos innovadores. Es un espacio inclusivo pensado para intercambiar saberes, fortalecer el trabajo en equipo y adquirir competencias clave para el futuro académico y laboral en un entorno dinámico y participativo."
+  },
+  {
+    "nombre": "Exploración del Arte Contemporáneo",
+    "institucion": "Polo Creativo Río Grande",
+    "rubro": "Arte y cultura",
+    "url_fuente": "https://polos.aif.gob.ar/cdn-cgi/l/email-protection#0f7c607f607d7b6a7f6063606c7d6a6e7b6679604f68626e6663216c6062",
+    "tipo": "curso",
+    "horario": "Lunes de 15:30 a 17:30 hs",
+    "edad": "+16 AÑOS",
+    "estado": "Abierta | Inicio:",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Robótica Inicial (Virtual)",
+    "institucion": "Polo Creativo Río Grande",
+    "rubro": "Tecnología",
+    "url_fuente": "https://polos.aif.gob.ar/cdn-cgi/l/email-protection#0f7c607f607d7b6a7f6063606c7d6a6e7b6679604f68626e6663216c6062",
+    "tipo": "curso",
+    "horario": "Cursá a tu ritmo · Sin horarios fijos",
+    "edad": "PARA TODO PÚBLICO",
+    "estado": "Abierta",
+    "modalidad": "Robótica Inicial (Virtual)"
+  },
+  {
+    "nombre": "Programa Provincial Más Juego, Más Aprendo - 4 a 11 años (Integral)",
+    "institucion": "Polo Creativo Río Grande",
+    "rubro": "Tecnología",
+    "url_fuente": "https://polos.aif.gob.ar/cdn-cgi/l/email-protection#0f7c607f607d7b6a7f6063606c7d6a6e7b6679604f68626e6663216c6062",
+    "tipo": "curso",
+    "horario": "Viernes de 18:00 a 20:00",
+    "edad": "4 a 11 AÑOS",
+    "estado": "Abierta | Inicio:",
+    "modalidad": "Presencial",
+    "descripcion": "Más Juego, Más Aprendo es un programa provincial destinado a niños y niñas de 4 a 11 años que promueve el aprendizaje a través del juego y experiencias educativas gamificadas. La propuesta integra contenidos de Matemáticas, Ciencias de la Computación, Inglés, Ciencias Naturales y Arte, fomentando habilidades clave como la resolución de problemas, el trabajo en equipo, la creatividad, la comunicación y las competencias tecnológicas."
+  },
+  {
+    "nombre": "Carrera Técnica Superior en Administración",
+    "institucion": "UTN Facultad Regional Río Grande",
+    "rubro": "Oficios",
+    "url_fuente": "https://www.educaedu.com.ar/tecnicatura-superior-en-administracion-postgrado-9234.html",
+    "tipo": "carrera",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Tecnicatura Superior en Procesos Industriales",
+    "institucion": "UTN Facultad Regional Río Grande",
+    "rubro": "Tecnología",
+    "url_fuente": "https://www.educaedu.com.ar/tecnicatura-superior-en-procesos-industriales-postgrado-9254.html",
+    "tipo": "carrera"
+  },
+  {
+    "nombre": "Tecnicatura Superior en Periodismo",
+    "institucion": "UTN Facultad Regional Río Grande",
+    "rubro": "Tecnología",
+    "url_fuente": "https://www.educaedu.com.ar/tecnicatura-superior-en-periodismo-postgrado-9227.html",
+    "tipo": "carrera"
+  },
+  {
+    "nombre": "Tecnicatura Superior en Programación",
+    "institucion": "UTN Facultad Regional Río Grande",
+    "rubro": "Tecnología",
+    "url_fuente": "https://www.educaedu.com.ar/tecnicatura-superior-en-programacion-postgrado-9263.html",
+    "tipo": "carrera"
+  },
+  {
+    "nombre": "Carrera Técnica Superior en Higiene y Seguridad en el Trabajo",
+    "institucion": "UTN Facultad Regional Río Grande",
+    "rubro": "Tecnología",
+    "url_fuente": "https://www.educaedu.com.ar/tecnicatura-superior-en-higiene-y-seguridad-en-el-trabajo-postgrado-9241.html",
+    "tipo": "carrera"
+  },
+  {
+    "nombre": "Tecnicatura Superior en Ciencia de los Datos",
+    "institucion": "Centro Politécnico Malvinas Argentinas",
+    "rubro": "Tecnología",
+    "url_fuente": "https://politecnico.ar/terciario.html",
+    "tipo": "carrera",
+    "horario": "A definir según turno",
+    "modalidad": "Presencial / Híbrida"
+  },
+  {
+    "nombre": "CODE 3 — Programador Nivel III",
+    "institucion": "Centro Politécnico Malvinas Argentinas",
+    "rubro": "Tecnología",
+    "url_fuente": "https://politecnico.ar/code3v2.html",
+    "tipo": "formacion_profesional",
+    "horario": "364 horas totales — horario flexible",
+    "modalidad": "Híbrida (campus virtual + prácticas presenciales)"
+  },
+  {
+    "nombre": "Habilidades Digitales — Nivel Inicial",
+    "institucion": "Centro Politécnico Malvinas Argentinas",
+    "rubro": "Tecnología",
+    "url_fuente": "https://politecnico.ar/habilidades.html",
+    "tipo": "formacion_profesional",
+    "horario": "19:00 a 22:20 hs",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Habilidades Digitales — Nivel Intermedio",
+    "institucion": "Centro Politécnico Malvinas Argentinas",
+    "rubro": "Tecnología",
+    "url_fuente": "https://politecnico.ar/habilidades.html",
+    "tipo": "formacion_profesional",
+    "horario": "19:00 a 22:20 hs",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Diseño e Impresión 3D",
+    "institucion": "Centro Politécnico Malvinas Argentinas",
+    "rubro": "Tecnología",
+    "url_fuente": "https://politecnico.ar/impresion.html",
+    "tipo": "formacion_profesional",
+    "horario": "Módulo 1 virtual + Módulo 2 presencial",
+    "modalidad": "Híbrida (100% virtual + prácticas en Centro de Formación Laboral)"
+  },
+  {
+    "nombre": "AutoCAD — Sistemas de Representación",
+    "institucion": "Centro Politécnico Malvinas Argentinas",
+    "rubro": "Tecnología",
+    "url_fuente": "https://politecnico.ar/autocad.html",
+    "tipo": "formacion_profesional",
+    "horario": "Flexible — autogestionado",
+    "modalidad": "100% Virtual (Campus)"
+  },
+  {
+    "nombre": "Ingeniería en Agroecología",
+    "institucion": "UNTDF — Sede Río Grande",
+    "rubro": "Tecnología",
+    "url_fuente": "https://untdf.edu.ar/ingresantes/carreras",
+    "tipo": "carrera",
+    "horario": "Cursada universitaria — consultar plan de estudios",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Licenciatura en Sistemas",
+    "institucion": "UNTDF — Sede Ushuaia",
+    "rubro": "Tecnología",
+    "url_fuente": "https://untdf.edu.ar/ingresantes/carreras",
+    "tipo": "carrera",
+    "horario": "Cursada universitaria — consultar plan de estudios",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Analista Universitario en Sistemas",
+    "institucion": "UNTDF — Sede Ushuaia",
+    "rubro": "Tecnología",
+    "url_fuente": "https://untdf.edu.ar/ingresantes/carreras",
+    "tipo": "carrera",
+    "horario": "Cursada universitaria — pregrado",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Licenciatura en Administración Pública",
+    "institucion": "UNTDF — Sede Ushuaia",
+    "rubro": "Administración",
+    "url_fuente": "https://untdf.edu.ar/ingresantes/carreras",
+    "tipo": "carrera",
+    "horario": "Cursada universitaria — consultar plan de estudios",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Licenciatura en Gestión Empresarial",
+    "institucion": "UNTDF — Sede Ushuaia",
+    "rubro": "Administración",
+    "url_fuente": "https://untdf.edu.ar/ingresantes/carreras",
+    "tipo": "carrera",
+    "horario": "Cursada universitaria — consultar plan de estudios",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Licenciatura en Turismo",
+    "institucion": "UNTDF — Sede Ushuaia",
+    "rubro": "Turismo",
+    "url_fuente": "https://untdf.edu.ar/ingresantes/carreras",
+    "tipo": "carrera",
+    "horario": "Cursada universitaria — consultar plan de estudios",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Técnico en Turismo",
+    "institucion": "UNTDF — Sede Ushuaia",
+    "rubro": "Turismo",
+    "url_fuente": "https://untdf.edu.ar/ingresantes/carreras",
+    "tipo": "carrera",
+    "horario": "Cursada universitaria — pregrado",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Técnico Universitario Contable",
+    "institucion": "UNTDF — Sede Ushuaia",
+    "rubro": "Administración",
+    "url_fuente": "https://untdf.edu.ar/ingresantes/carreras",
+    "tipo": "carrera",
+    "horario": "Cursada universitaria — pregrado",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Contador Público",
+    "institucion": "UNTDF — Sede Ushuaia",
+    "rubro": "Administración",
+    "url_fuente": "https://untdf.edu.ar/ingresantes/carreras",
+    "tipo": "carrera",
+    "horario": "Cursada universitaria — consultar plan de estudios",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Ingeniería Industrial",
+    "institucion": "UNTDF — Sede Ushuaia",
+    "rubro": "Tecnología",
+    "url_fuente": "https://untdf.edu.ar/ingresantes/carreras",
+    "tipo": "carrera",
+    "horario": "Cursada universitaria — consultar plan de estudios",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Licenciatura en Educación Primaria (CCC)",
+    "institucion": "UNTDF — Sede Ushuaia",
+    "rubro": "Educación",
+    "url_fuente": "https://untdf.edu.ar/ingresantes/carreras",
+    "tipo": "carrera",
+    "horario": "Ciclo de Complementación Curricular",
+    "modalidad": "Semi-presencial / Virtual"
+  },
+  {
+    "nombre": "Licenciatura en Gestión Educativa (CCC)",
+    "institucion": "UNTDF — Sede Ushuaia",
+    "rubro": "Educación",
+    "url_fuente": "https://untdf.edu.ar/ingresantes/carreras",
+    "tipo": "carrera",
+    "horario": "Ciclo de Complementación Curricular",
+    "modalidad": "Semi-presencial / Virtual"
+  },
+  {
+    "nombre": "Pastelero",
+    "institucion": "CEFL Manuel Belgrano",
+    "rubro": "Gastronomía",
+    "url_fuente": "https://www.ceflmanuelbelgrano-tdf.com.ar/www/inscripciones.html",
+    "tipo": "formacion_profesional",
+    "horario": "Lunes a jueves, 07:45-11:45 hs",
+    "modalidad": "Cuatrimestral, Presencial"
+  },
+  {
+    "nombre": "Asistente de Oficina",
+    "institucion": "CEFL Manuel Belgrano",
+    "rubro": "Administración",
+    "url_fuente": "https://www.ceflmanuelbelgrano-tdf.com.ar/www/inscripciones.html",
+    "tipo": "formacion_profesional",
+    "horario": "Lunes a miércoles, 08:00-10:40 hs",
+    "modalidad": "Cuatrimestral, Presencial"
+  },
+  {
+    "nombre": "Auxiliar de Instalaciones Sanitarias",
+    "institucion": "CEFL Manuel Belgrano",
+    "rubro": "Oficios",
+    "url_fuente": "https://www.ceflmanuelbelgrano-tdf.com.ar/www/inscripciones.html",
+    "tipo": "formacion_profesional",
+    "horario": "Miércoles y viernes, 08:00-10:00 hs",
+    "modalidad": "Cuatrimestral, Presencial"
+  },
+  {
+    "nombre": "Confeccionista a Medida Modista",
+    "institucion": "CEFL Manuel Belgrano",
+    "rubro": "Oficios",
+    "url_fuente": "https://www.ceflmanuelbelgrano-tdf.com.ar/www/inscripciones.html",
+    "tipo": "formacion_profesional",
+    "horario": "Martes y jueves, 08:00-12:00 hs",
+    "modalidad": "Anual, Presencial"
+  },
+  {
+    "nombre": "Operador de Informática (Administración y Programación)",
+    "institucion": "CEFL Manuel Belgrano",
+    "rubro": "Tecnología",
+    "url_fuente": "https://www.ceflmanuelbelgrano-tdf.com.ar/www/inscripciones.html",
+    "tipo": "formacion_profesional",
+    "horario": "Lunes a viernes, 08:00-10:00 hs",
+    "modalidad": "Cuatrimestral, Presencial"
+  },
+  {
+    "nombre": "Soldador Básico",
+    "institucion": "CEFL Manuel Belgrano",
+    "rubro": "Oficios",
+    "url_fuente": "https://www.ceflmanuelbelgrano-tdf.com.ar/www/inscripciones.html",
+    "tipo": "formacion_profesional",
+    "horario": "Lunes a jueves, 08:00-10:00 hs",
+    "modalidad": "Cuatrimestral, Presencial"
+  },
+  {
+    "nombre": "Asistente de Oficina (Secretariado Administrativo)",
+    "institucion": "CEFL Manuel Belgrano",
+    "rubro": "Administración",
+    "url_fuente": "https://www.ceflmanuelbelgrano-tdf.com.ar/www/inscripciones.html",
+    "tipo": "formacion_profesional",
+    "horario": "Lunes a viernes, 10:00-12:00 hs",
+    "modalidad": "Cuatrimestral, Presencial"
+  },
+  {
+    "nombre": "Auxiliar de Familia",
+    "institucion": "CEFL Manuel Belgrano",
+    "rubro": "Salud y cuidados",
+    "url_fuente": "https://www.ceflmanuelbelgrano-tdf.com.ar/www/inscripciones.html",
+    "tipo": "formacion_profesional",
+    "horario": "Lunes, miércoles, viernes, 10:00-12:00 hs",
+    "modalidad": "Cuatrimestral, Presencial"
+  },
+  {
+    "nombre": "Mozo / Camarero de Salón",
+    "institucion": "CEFL Manuel Belgrano",
+    "rubro": "Gastronomía",
+    "url_fuente": "https://www.ceflmanuelbelgrano-tdf.com.ar/www/inscripciones.html",
+    "tipo": "formacion_profesional",
+    "horario": "Martes a viernes, 10:00-12:40 hs",
+    "modalidad": "Cuatrimestral, Presencial"
+  },
+  {
+    "nombre": "Operador de Informática (Administración + Impresión 3D)",
+    "institucion": "CEFL Manuel Belgrano",
+    "rubro": "Tecnología",
+    "url_fuente": "https://www.ceflmanuelbelgrano-tdf.com.ar/www/inscripciones.html",
+    "tipo": "formacion_profesional",
+    "horario": "Lunes a viernes, 10:00-12:00 hs",
+    "modalidad": "Cuatrimestral, Presencial"
+  },
+  {
+    "nombre": "Diseñador y Confeccionista de Tejido Artesanal",
+    "institucion": "CEFL Manuel Belgrano",
+    "rubro": "Oficios",
+    "url_fuente": "https://www.ceflmanuelbelgrano-tdf.com.ar/www/inscripciones.html",
+    "tipo": "formacion_profesional",
+    "horario": "Lunes y miércoles, 14:00-18:00 hs",
+    "modalidad": "Anual, Presencial"
+  },
+  {
+    "nombre": "Operador de Informática (Programación)",
+    "institucion": "CEFL Manuel Belgrano",
+    "rubro": "Tecnología",
+    "url_fuente": "https://www.ceflmanuelbelgrano-tdf.com.ar/www/inscripciones.html",
+    "tipo": "formacion_profesional",
+    "horario": "Lunes a jueves, 14:00-16:00 hs",
+    "modalidad": "Cuatrimestral, Presencial"
+  },
+  {
+    "nombre": "Auxiliar de Cocina",
+    "institucion": "CEFL Manuel Belgrano",
+    "rubro": "Gastronomía",
+    "url_fuente": "https://www.ceflmanuelbelgrano-tdf.com.ar/www/inscripciones.html",
+    "tipo": "formacion_profesional",
+    "horario": "Lunes a jueves, 16:00-19:00 hs",
+    "modalidad": "Cuatrimestral, Presencial"
+  },
+  {
+    "nombre": "Panadero",
+    "institucion": "CEFL Manuel Belgrano",
+    "rubro": "Gastronomía",
+    "url_fuente": "https://www.ceflmanuelbelgrano-tdf.com.ar/www/inscripciones.html",
+    "tipo": "formacion_profesional",
+    "horario": "Lunes a jueves, 16:00-20:00 hs",
+    "modalidad": "Cuatrimestral, Presencial"
+  },
+  {
+    "nombre": "Operador de PC (CAD 2D - Diseño Gráfico)",
+    "institucion": "CEFL Manuel Belgrano",
+    "rubro": "Tecnología",
+    "url_fuente": "https://www.ceflmanuelbelgrano-tdf.com.ar/www/inscripciones.html",
+    "tipo": "formacion_profesional",
+    "horario": "Lunes, miércoles, viernes, 16:00-18:00 hs",
+    "modalidad": "Cuatrimestral, Presencial"
+  },
+  {
+    "nombre": "Operador de PC (CAD 3D - Piezas Mecánicas)",
+    "institucion": "CEFL Manuel Belgrano",
+    "rubro": "Tecnología",
+    "url_fuente": "https://www.ceflmanuelbelgrano-tdf.com.ar/www/inscripciones.html",
+    "tipo": "formacion_profesional",
+    "horario": "Martes y jueves, 16:00-18:00 hs",
+    "modalidad": "Cuatrimestral, Presencial"
+  },
+  {
+    "nombre": "Operador de Informática (Impresión 3D)",
+    "institucion": "CEFL Manuel Belgrano",
+    "rubro": "Tecnología",
+    "url_fuente": "https://www.ceflmanuelbelgrano-tdf.com.ar/www/inscripciones.html",
+    "tipo": "formacion_profesional",
+    "horario": "Lunes a jueves, 16:00-18:00 hs",
+    "modalidad": "Cuatrimestral, Presencial"
+  },
+  {
+    "nombre": "Montador Electricista Domiciliario",
+    "institucion": "CEFL Manuel Belgrano",
+    "rubro": "Oficios",
+    "url_fuente": "https://www.ceflmanuelbelgrano-tdf.com.ar/www/inscripciones.html",
+    "tipo": "formacion_profesional",
+    "horario": "Martes a viernes, 17:20-19:20 hs",
+    "modalidad": "Anual, Presencial"
+  },
+  {
+    "nombre": "Operador de PC (CAD 2D - Planos Eléctricos)",
+    "institucion": "CEFL Manuel Belgrano",
+    "rubro": "Tecnología",
+    "url_fuente": "https://www.ceflmanuelbelgrano-tdf.com.ar/www/inscripciones.html",
+    "tipo": "formacion_profesional",
+    "horario": "Lunes, miércoles, viernes, 18:00-19:20 hs",
+    "modalidad": "Cuatrimestral, Presencial"
+  },
+  {
+    "nombre": "Diseño de Objetos Artesanales y Muebles",
+    "institucion": "CEFL Manuel Belgrano",
+    "rubro": "Oficios",
+    "url_fuente": "https://www.ceflmanuelbelgrano-tdf.com.ar/www/inscripciones.html",
+    "tipo": "formacion_profesional",
+    "horario": "Lunes, miércoles, viernes, 18:00-20:30 hs",
+    "modalidad": "Cuatrimestral, Presencial"
+  },
+  {
+    "nombre": "Cocinero",
+    "institucion": "CEFL Manuel Belgrano",
+    "rubro": "Gastronomía",
+    "url_fuente": "https://www.ceflmanuelbelgrano-tdf.com.ar/www/inscripciones.html",
+    "tipo": "formacion_profesional",
+    "horario": "Lunes a jueves, 19:00-22:00 hs",
+    "modalidad": "Cuatrimestral, Presencial"
+  },
+  {
+    "nombre": "Electricista en Inmuebles",
+    "institucion": "CEFL Manuel Belgrano",
+    "rubro": "Oficios",
+    "url_fuente": "https://www.ceflmanuelbelgrano-tdf.com.ar/www/inscripciones.html",
+    "tipo": "formacion_profesional",
+    "horario": "Lunes, miércoles, viernes, 19:20-22:00 hs",
+    "modalidad": "Cuatrimestral, Presencial"
+  },
+  {
+    "nombre": "Instalador de Sistemas Eléctricos de Energías Renovables",
+    "institucion": "CEFL Manuel Belgrano",
+    "rubro": "Tecnología",
+    "url_fuente": "https://www.ceflmanuelbelgrano-tdf.com.ar/www/inscripciones.html",
+    "tipo": "formacion_profesional",
+    "horario": "Lunes, miércoles, jueves, 19:20-21:30 hs",
+    "modalidad": "Anual, Presencial"
+  },
+  {
+    "nombre": "Asistente de Oficina (turno noche)",
+    "institucion": "CEFL Manuel Belgrano",
+    "rubro": "Administración",
+    "url_fuente": "https://www.ceflmanuelbelgrano-tdf.com.ar/www/inscripciones.html",
+    "tipo": "formacion_profesional",
+    "horario": "Martes a viernes, 19:30-21:30 hs",
+    "modalidad": "Cuatrimestral, Presencial"
+  },
+  {
+    "nombre": "Operador de Informática (Administración - noche)",
+    "institucion": "CEFL Manuel Belgrano",
+    "rubro": "Administración",
+    "url_fuente": "https://www.ceflmanuelbelgrano-tdf.com.ar/www/inscripciones.html",
+    "tipo": "formacion_profesional",
+    "horario": "Martes a viernes, 20:00-22:00 hs",
+    "modalidad": "Cuatrimestral, Presencial"
+  },
+  {
+    "nombre": "Profesorado de Educación Inicial",
+    "institucion": "IPES Paulo Freire",
+    "rubro": "Educación",
+    "url_fuente": "https://ipespaulofreire.edu.ar/web/nuestras-carreras/",
+    "tipo": "carrera",
+    "horario": "Cursada terciaria — consultar plan de estudios",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Profesorado de Educación Primaria",
+    "institucion": "IPES Paulo Freire",
+    "rubro": "Educación",
+    "url_fuente": "https://ipespaulofreire.edu.ar/web/nuestras-carreras/",
+    "tipo": "carrera",
+    "horario": "Cursada terciaria — consultar plan de estudios",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Profesorado de Educación Especial con Orientación en Discapacidad Intelectual",
+    "institucion": "IPES Paulo Freire",
+    "rubro": "Educación",
+    "url_fuente": "https://ipespaulofreire.edu.ar/web/nuestras-carreras/",
+    "tipo": "carrera",
+    "horario": "Cursada terciaria — consultar plan de estudios",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Profesorado de Educación Secundaria en Biología",
+    "institucion": "IPES Paulo Freire",
+    "rubro": "Educación",
+    "url_fuente": "https://ipespaulofreire.edu.ar/web/nuestras-carreras/",
+    "tipo": "carrera",
+    "horario": "Cursada terciaria — consultar plan de estudios",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Profesorado de Educación Secundaria en Geografía",
+    "institucion": "IPES Paulo Freire",
+    "rubro": "Educación",
+    "url_fuente": "https://ipespaulofreire.edu.ar/web/nuestras-carreras/",
+    "tipo": "carrera",
+    "horario": "Cursada terciaria — consultar plan de estudios",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Profesorado de Educación Secundaria en Historia",
+    "institucion": "IPES Paulo Freire",
+    "rubro": "Educación",
+    "url_fuente": "https://ipespaulofreire.edu.ar/web/nuestras-carreras/",
+    "tipo": "carrera",
+    "horario": "Cursada terciaria — consultar plan de estudios",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Profesorado de Educación Secundaria en Lengua y Literatura",
+    "institucion": "IPES Paulo Freire",
+    "rubro": "Educación",
+    "url_fuente": "https://ipespaulofreire.edu.ar/web/nuestras-carreras/",
+    "tipo": "carrera",
+    "horario": "Cursada terciaria — consultar plan de estudios",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Profesorado de Educación Secundaria en Matemática",
+    "institucion": "IPES Paulo Freire",
+    "rubro": "Educación",
+    "url_fuente": "https://ipespaulofreire.edu.ar/web/nuestras-carreras/",
+    "tipo": "carrera",
+    "horario": "Cursada terciaria — consultar plan de estudios",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Certificación Docente para la Educación Secundaria",
+    "institucion": "IPES Paulo Freire",
+    "rubro": "Educación",
+    "url_fuente": "https://ipespaulofreire.edu.ar/web/nuestras-carreras/",
+    "tipo": "carrera",
+    "horario": "Cursada terciaria — consultar plan de estudios",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Amigurumis",
+    "institucion": "Centro Cultural Alem",
+    "rubro": "Cultura y Arte",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar inscripciones (Tel: 431254)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Arte en Papel",
+    "institucion": "Centro Cultural Alem",
+    "rubro": "Cultura y Arte",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar inscripciones (Tel: 431254)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Artes Plásticas",
+    "institucion": "Centro Cultural Alem",
+    "rubro": "Cultura y Arte",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar inscripciones (Tel: 431254)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Bachata",
+    "institucion": "Centro Cultural Alem",
+    "rubro": "Cultura y Arte",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar inscripciones (Tel: 431254)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Batería",
+    "institucion": "Centro Cultural Alem",
+    "rubro": "Cultura y Arte",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar inscripciones (Tel: 431254)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Canto",
+    "institucion": "Centro Cultural Alem",
+    "rubro": "Cultura y Arte",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar inscripciones (Tel: 431254)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Cerámica",
+    "institucion": "Centro Cultural Alem",
+    "rubro": "Cultura y Arte",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar inscripciones (Tel: 431254)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Corte y Confección",
+    "institucion": "Centro Cultural Alem",
+    "rubro": "Cultura y Arte",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar inscripciones (Tel: 431254)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Crochet",
+    "institucion": "Centro Cultural Alem",
+    "rubro": "Cultura y Arte",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar inscripciones (Tel: 431254)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Danza Contemporánea",
+    "institucion": "Centro Cultural Alem",
+    "rubro": "Cultura y Arte",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar inscripciones (Tel: 431254)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Danzas Árabes",
+    "institucion": "Centro Cultural Alem",
+    "rubro": "Cultura y Arte",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar inscripciones (Tel: 431254)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Femme Style",
+    "institucion": "Centro Cultural Alem",
+    "rubro": "Cultura y Arte",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar inscripciones (Tel: 431254)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Guitarra Criolla",
+    "institucion": "Centro Cultural Alem",
+    "rubro": "Cultura y Arte",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar inscripciones (Tel: 431254)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Guitarra Eléctrica",
+    "institucion": "Centro Cultural Alem",
+    "rubro": "Cultura y Arte",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar inscripciones (Tel: 431254)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Guitarra",
+    "institucion": "Centro Cultural Alem",
+    "rubro": "Cultura y Arte",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar inscripciones (Tel: 431254)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Iniciación a la Danza",
+    "institucion": "Centro Cultural Alem",
+    "rubro": "Cultura y Arte",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar inscripciones (Tel: 431254)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Muralismo",
+    "institucion": "Centro Cultural Alem",
+    "rubro": "Cultura y Arte",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar inscripciones (Tel: 431254)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Papelería Creativa",
+    "institucion": "Centro Cultural Alem",
+    "rubro": "Cultura y Arte",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar inscripciones (Tel: 431254)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Patchwork",
+    "institucion": "Centro Cultural Alem",
+    "rubro": "Cultura y Arte",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar inscripciones (Tel: 431254)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Piano",
+    "institucion": "Centro Cultural Alem",
+    "rubro": "Cultura y Arte",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar inscripciones (Tel: 431254)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Reparar — Dar Nueva Vida a la Ropa",
+    "institucion": "Centro Cultural Alem",
+    "rubro": "Cultura y Arte",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar inscripciones (Tel: 431254)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Salsa",
+    "institucion": "Centro Cultural Alem",
+    "rubro": "Cultura y Arte",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar inscripciones (Tel: 431254)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Folklore",
+    "institucion": "Centro Cultural Alem",
+    "rubro": "Cultura y Arte",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar inscripciones (Tel: 431254)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Panadería y Panificación",
+    "institucion": "Casa de Jóvenes",
+    "rubro": "Gastronomía",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar (Tel: 443074)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Introducción a la Fotografía",
+    "institucion": "Casa de Jóvenes",
+    "rubro": "Cultura y Arte",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar (Tel: 443074)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Intensivo de Maquillaje",
+    "institucion": "Casa de Jóvenes",
+    "rubro": "Estética",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar (Tel: 443074)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Intensivo de Peinados",
+    "institucion": "Casa de Jóvenes",
+    "rubro": "Estética",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar (Tel: 443074)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Masterclass de Estilismo y Diseño Masculino",
+    "institucion": "Casa de Jóvenes",
+    "rubro": "Estética",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar (Tel: 443074)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "SPA de Manos",
+    "institucion": "Casa de Jóvenes",
+    "rubro": "Estética",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar (Tel: 443074)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Perfilado de Cejas",
+    "institucion": "Casa de Jóvenes",
+    "rubro": "Estética",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar (Tel: 443074)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Seminario de Pastas",
+    "institucion": "Casa de Jóvenes",
+    "rubro": "Gastronomía",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar (Tel: 443074)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Letter Cake",
+    "institucion": "Casa de Jóvenes",
+    "rubro": "Gastronomía",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar (Tel: 443074)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Costura",
+    "institucion": "Casa de Jóvenes",
+    "rubro": "Oficios",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar (Tel: 443074)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Huerta",
+    "institucion": "Casa de Jóvenes",
+    "rubro": "Oficios",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar (Tel: 443074)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Electricidad",
+    "institucion": "Casa de Jóvenes",
+    "rubro": "Oficios",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar (Tel: 443074)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Seminario de Cocina Saludable",
+    "institucion": "Casa de Jóvenes",
+    "rubro": "Gastronomía",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar (Tel: 443074)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Curso Laboral Barbería +18",
+    "institucion": "Espacio Joven",
+    "rubro": "Estética",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "formacion_profesional",
+    "horario": "Ciclo 2026 — consultar (Tel: 427988)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Curso Laboral Bartender +18",
+    "institucion": "Espacio Joven",
+    "rubro": "Gastronomía",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "formacion_profesional",
+    "horario": "Ciclo 2026 — consultar (Tel: 427988)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Curso Laboral Depilación +18",
+    "institucion": "Espacio Joven",
+    "rubro": "Estética",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "formacion_profesional",
+    "horario": "Ciclo 2026 — consultar (Tel: 427988)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Curso Laboral Manicuría Completa +18",
+    "institucion": "Espacio Joven",
+    "rubro": "Estética",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "formacion_profesional",
+    "horario": "Ciclo 2026 — consultar (Tel: 427988)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Curso Laboral Peluquería +18",
+    "institucion": "Espacio Joven",
+    "rubro": "Estética",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "formacion_profesional",
+    "horario": "Ciclo 2026 — consultar (Tel: 427988)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Curso Laboral Pestañas y Cejas +18",
+    "institucion": "Espacio Joven",
+    "rubro": "Estética",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "formacion_profesional",
+    "horario": "Ciclo 2026 — consultar (Tel: 427988)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Taller Recreativo Guitarra +12",
+    "institucion": "Espacio Joven",
+    "rubro": "Cultura y Arte",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar (Tel: 427988)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Taller Recreativo Amigurumi +12",
+    "institucion": "Espacio Joven",
+    "rubro": "Cultura y Arte",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar (Tel: 427988)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Taller Recreativo Batería +12",
+    "institucion": "Espacio Joven",
+    "rubro": "Cultura y Arte",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar (Tel: 427988)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Taller Recreativo Boxeo +12",
+    "institucion": "Espacio Joven",
+    "rubro": "Deportes",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar (Tel: 427988)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Taller Recreativo Dibujo y Pintura +12",
+    "institucion": "Espacio Joven",
+    "rubro": "Cultura y Arte",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar (Tel: 427988)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Taller Recreativo Folklore +12",
+    "institucion": "Espacio Joven",
+    "rubro": "Cultura y Arte",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar (Tel: 427988)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Taller Recreativo Funcional Training +12",
+    "institucion": "Espacio Joven",
+    "rubro": "Deportes",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar (Tel: 427988)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Taller Recreativo Producción Musical +12",
+    "institucion": "Espacio Joven",
+    "rubro": "Cultura y Arte",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar (Tel: 427988)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Taller Recreativo Taekwon-Do ITF +12",
+    "institucion": "Espacio Joven",
+    "rubro": "Deportes",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar (Tel: 427988)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Taller Recreativo Porcelana Fría +12",
+    "institucion": "Espacio Joven",
+    "rubro": "Cultura y Arte",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar (Tel: 427988)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Taller Recreativo Violín +12",
+    "institucion": "Espacio Joven",
+    "rubro": "Cultura y Arte",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar (Tel: 427988)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Colonias 2026",
+    "institucion": "Espacio Joven",
+    "rubro": "Recreación",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar (Tel: 427988)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Seminarios 2026",
+    "institucion": "Espacio Joven",
+    "rubro": "Capacitación",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar (Tel: 427988)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Animación y Dibujo Digital — Nivel 1",
+    "institucion": "Espacio Tecnológico",
+    "rubro": "Tecnología",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar (Tel: 436225)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Animación y Dibujo Digital — Nivel 2",
+    "institucion": "Espacio Tecnológico",
+    "rubro": "Tecnología",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar (Tel: 436225)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Arte Digital (+16 años)",
+    "institucion": "Espacio Tecnológico",
+    "rubro": "Tecnología",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar (Tel: 436225)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Club de Dibujo Digital (5 a 7 años)",
+    "institucion": "Espacio Tecnológico",
+    "rubro": "Tecnología",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar (Tel: 436225)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Club de Dibujo Digital (6 a 10 años)",
+    "institucion": "Espacio Tecnológico",
+    "rubro": "Tecnología",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar (Tel: 436225)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Collage Digital (+16 años)",
+    "institucion": "Espacio Tecnológico",
+    "rubro": "Tecnología",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar (Tel: 436225)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Computación Infantil",
+    "institucion": "Espacio Tecnológico",
+    "rubro": "Tecnología",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar (Tel: 436225)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Computación para Adultos (+40 años)",
+    "institucion": "Espacio Tecnológico",
+    "rubro": "Tecnología",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar (Tel: 436225)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Computación para Adultos (+40 años) Nivel 2",
+    "institucion": "Espacio Tecnológico",
+    "rubro": "Tecnología",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar (Tel: 436225)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Computación para Estudiar y Trabajar (+18 años)",
+    "institucion": "Espacio Tecnológico",
+    "rubro": "Tecnología",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar (Tel: 436225)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Creación de Videojuegos",
+    "institucion": "Espacio Tecnológico",
+    "rubro": "Tecnología",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar (Tel: 436225)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Creación de Videojuegos Nivel 2",
+    "institucion": "Espacio Tecnológico",
+    "rubro": "Tecnología",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar (Tel: 436225)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Diseño Gráfico (+18 años)",
+    "institucion": "Espacio Tecnológico",
+    "rubro": "Tecnología",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar (Tel: 436225)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Diseño Gráfico Infantil (8 a 12 años)",
+    "institucion": "Espacio Tecnológico",
+    "rubro": "Tecnología",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar (Tel: 436225)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Diseño con Canva (+18 años)",
+    "institucion": "Espacio Tecnológico",
+    "rubro": "Tecnología",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar (Tel: 436225)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Divermente (5 y 6 años)",
+    "institucion": "Espacio Tecnológico",
+    "rubro": "Tecnología",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar (Tel: 436225)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Divermente (7 y 8 años)",
+    "institucion": "Espacio Tecnológico",
+    "rubro": "Tecnología",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar (Tel: 436225)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Escuela eSport (+18 años)",
+    "institucion": "Espacio Tecnológico",
+    "rubro": "Tecnología",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar (Tel: 436225)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Escuela eSport Adolescencias",
+    "institucion": "Espacio Tecnológico",
+    "rubro": "Tecnología",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar (Tel: 436225)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Escuela eSport Infancias",
+    "institucion": "Espacio Tecnológico",
+    "rubro": "Tecnología",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar (Tel: 436225)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Ilustración Digital (13 a 17 años)",
+    "institucion": "Espacio Tecnológico",
+    "rubro": "Tecnología",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar (Tel: 436225)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Impresión 3D con uso de IA (+18 años)",
+    "institucion": "Espacio Tecnológico",
+    "rubro": "Tecnología",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar (Tel: 436225)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Impresión 3D para principiantes (12 a 17 años)",
+    "institucion": "Espacio Tecnológico",
+    "rubro": "Tecnología",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar (Tel: 436225)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Inteligencia Artificial (+18 años)",
+    "institucion": "Espacio Tecnológico",
+    "rubro": "Tecnología",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar (Tel: 436225)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Electricidad Inicial",
+    "institucion": "Oficina de Empleo Río Grande",
+    "rubro": "Oficios",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "formacion_profesional",
+    "horario": "Sujeto a fechas de inscripción y cupos (Tel: 436275, lu-vi 09-16 hs)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Electricidad Avanzada",
+    "institucion": "Oficina de Empleo Río Grande",
+    "rubro": "Oficios",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "formacion_profesional",
+    "horario": "Sujeto a fechas de inscripción y cupos (Tel: 436275, lu-vi 09-16 hs)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Elaboración de CV y Entrevistas Laborales",
+    "institucion": "Oficina de Empleo Río Grande",
+    "rubro": "Empleabilidad",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "formacion_profesional",
+    "horario": "Sujeto a fechas de inscripción y cupos (Tel: 436275, lu-vi 09-16 hs)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Cocina Vegana Inicial",
+    "institucion": "Oficina de Empleo Río Grande",
+    "rubro": "Gastronomía",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "formacion_profesional",
+    "horario": "Sujeto a fechas de inscripción y cupos (Tel: 436275, lu-vi 09-16 hs)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Cocina Vegana Avanzada",
+    "institucion": "Oficina de Empleo Río Grande",
+    "rubro": "Gastronomía",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "formacion_profesional",
+    "horario": "Sujeto a fechas de inscripción y cupos (Tel: 436275, lu-vi 09-16 hs)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Auxiliar de Administración Contable Nivel I",
+    "institucion": "Oficina de Empleo Río Grande",
+    "rubro": "Administración",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "formacion_profesional",
+    "horario": "Sujeto a fechas de inscripción y cupos (Tel: 436275, lu-vi 09-16 hs)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Estética Facial Integral",
+    "institucion": "Oficina de Empleo Río Grande",
+    "rubro": "Estética",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "formacion_profesional",
+    "horario": "Sujeto a fechas de inscripción y cupos (Tel: 436275, lu-vi 09-16 hs)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Sanitario y Gas",
+    "institucion": "Oficina de Empleo Río Grande",
+    "rubro": "Oficios",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "formacion_profesional",
+    "horario": "Sujeto a fechas de inscripción y cupos (Tel: 436275, lu-vi 09-16 hs)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Reparación de PC y Consolas",
+    "institucion": "Oficina de Empleo Río Grande",
+    "rubro": "Tecnología",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "formacion_profesional",
+    "horario": "Sujeto a fechas de inscripción y cupos (Tel: 436275, lu-vi 09-16 hs)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Extensión de Pestañas y Visagismo",
+    "institucion": "Oficina de Empleo Río Grande",
+    "rubro": "Estética",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "formacion_profesional",
+    "horario": "Sujeto a fechas de inscripción y cupos (Tel: 436275, lu-vi 09-16 hs)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "AutoCAD",
+    "institucion": "Oficina de Empleo Río Grande",
+    "rubro": "Tecnología",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "formacion_profesional",
+    "horario": "Sujeto a fechas de inscripción y cupos (Tel: 436275, lu-vi 09-16 hs)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "AutoCAD para Planos Eléctricos",
+    "institucion": "Oficina de Empleo Río Grande",
+    "rubro": "Tecnología",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "formacion_profesional",
+    "horario": "Sujeto a fechas de inscripción y cupos (Tel: 436275, lu-vi 09-16 hs)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Reciclado para Emprender",
+    "institucion": "Oficina de Empleo Río Grande",
+    "rubro": "Oficios",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "formacion_profesional",
+    "horario": "Sujeto a fechas de inscripción y cupos (Tel: 436275, lu-vi 09-16 hs)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Uñas Esculpidas Acrílicas",
+    "institucion": "Oficina de Empleo Río Grande",
+    "rubro": "Estética",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "formacion_profesional",
+    "horario": "Sujeto a fechas de inscripción y cupos (Tel: 436275, lu-vi 09-16 hs)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Velas Artesanales",
+    "institucion": "Oficina de Empleo Río Grande",
+    "rubro": "Oficios",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "formacion_profesional",
+    "horario": "Sujeto a fechas de inscripción y cupos (Tel: 436275, lu-vi 09-16 hs)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Manicura Integral",
+    "institucion": "Oficina de Empleo Río Grande",
+    "rubro": "Estética",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "formacion_profesional",
+    "horario": "Sujeto a fechas de inscripción y cupos (Tel: 436275, lu-vi 09-16 hs)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Office Inicial",
+    "institucion": "Oficina de Empleo Río Grande",
+    "rubro": "Administración",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "formacion_profesional",
+    "horario": "Sujeto a fechas de inscripción y cupos (Tel: 436275, lu-vi 09-16 hs)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Jabones y Sahumerios",
+    "institucion": "Oficina de Empleo Río Grande",
+    "rubro": "Oficios",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "formacion_profesional",
+    "horario": "Sujeto a fechas de inscripción y cupos (Tel: 436275, lu-vi 09-16 hs)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Maquillaje Artístico",
+    "institucion": "Oficina de Empleo Río Grande",
+    "rubro": "Estética",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "formacion_profesional",
+    "horario": "Sujeto a fechas de inscripción y cupos (Tel: 436275, lu-vi 09-16 hs)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Herramientas de Informática",
+    "institucion": "Oficina de Empleo Río Grande",
+    "rubro": "Tecnología",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "formacion_profesional",
+    "horario": "Sujeto a fechas de inscripción y cupos (Tel: 436275, lu-vi 09-16 hs)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Moldería Textil Inicial",
+    "institucion": "Oficina de Empleo Río Grande",
+    "rubro": "Oficios",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "formacion_profesional",
+    "horario": "Sujeto a fechas de inscripción y cupos (Tel: 436275, lu-vi 09-16 hs)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Moldería Textil Avanzado",
+    "institucion": "Oficina de Empleo Río Grande",
+    "rubro": "Oficios",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "formacion_profesional",
+    "horario": "Sujeto a fechas de inscripción y cupos (Tel: 436275, lu-vi 09-16 hs)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Corte Unisex",
+    "institucion": "Oficina de Empleo Río Grande",
+    "rubro": "Estética",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "formacion_profesional",
+    "horario": "Sujeto a fechas de inscripción y cupos (Tel: 436275, lu-vi 09-16 hs)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Corte Femenino Inicial",
+    "institucion": "Oficina de Empleo Río Grande",
+    "rubro": "Estética",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "formacion_profesional",
+    "horario": "Sujeto a fechas de inscripción y cupos (Tel: 436275, lu-vi 09-16 hs)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Habilidades Digitales para el Teletrabajo",
+    "institucion": "Oficina de Empleo Río Grande",
+    "rubro": "Tecnología",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "formacion_profesional",
+    "horario": "Sujeto a fechas de inscripción y cupos (Tel: 436275, lu-vi 09-16 hs)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Sé un Digitalers",
+    "institucion": "Oficina de Empleo Río Grande",
+    "rubro": "Tecnología",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "formacion_profesional",
+    "horario": "Sujeto a fechas de inscripción y cupos (Tel: 436275, lu-vi 09-16 hs)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Pastelería y Panificación Artesanal",
+    "institucion": "Oficina de Empleo Río Grande",
+    "rubro": "Gastronomía",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "formacion_profesional",
+    "horario": "Sujeto a fechas de inscripción y cupos (Tel: 436275, lu-vi 09-16 hs)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Corte Masculino y Barbería Avanzado",
+    "institucion": "Oficina de Empleo Río Grande",
+    "rubro": "Estética",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "formacion_profesional",
+    "horario": "Sujeto a fechas de inscripción y cupos (Tel: 436275, lu-vi 09-16 hs)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Reparación de Electrodomésticos",
+    "institucion": "Oficina de Empleo Río Grande",
+    "rubro": "Oficios",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "formacion_profesional",
+    "horario": "Sujeto a fechas de inscripción y cupos (Tel: 436275, lu-vi 09-16 hs)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Colorimetría",
+    "institucion": "Oficina de Empleo Río Grande",
+    "rubro": "Estética",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "formacion_profesional",
+    "horario": "Sujeto a fechas de inscripción y cupos (Tel: 436275, lu-vi 09-16 hs)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Hecho en Río Grande — Emprendedores",
+    "institucion": "Oficina de Empleo Río Grande",
+    "rubro": "Empleabilidad",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "formacion_profesional",
+    "horario": "Sujeto a fechas de inscripción y cupos (Tel: 436275, lu-vi 09-16 hs)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Apoyo escolar",
+    "institucion": "CCM Aeropuerto",
+    "rubro": "Educación",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar (Tel: 436200 interno 2074)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Manualidades",
+    "institucion": "CCM Aeropuerto",
+    "rubro": "Cultura y Arte",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar (Tel: 436200 interno 2074)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Yoga",
+    "institucion": "CCM Aeropuerto",
+    "rubro": "Bienestar",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar (Tel: 436200 interno 2074)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Telar",
+    "institucion": "CCM Aeropuerto",
+    "rubro": "Cultura y Arte",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar (Tel: 436200 interno 2074)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Cotillón",
+    "institucion": "CCM Aeropuerto",
+    "rubro": "Cultura y Arte",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar (Tel: 436200 interno 2074)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Capitoné",
+    "institucion": "CCM Aeropuerto",
+    "rubro": "Cultura y Arte",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar (Tel: 436200 interno 2074)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Violín",
+    "institucion": "CCM Aeropuerto",
+    "rubro": "Cultura y Arte",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar (Tel: 436200 interno 2074)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Ajedrez",
+    "institucion": "CCM Aeropuerto",
+    "rubro": "Educación",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar (Tel: 436200 interno 2074)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Taekwondo",
+    "institucion": "CCM Aeropuerto",
+    "rubro": "Deportes",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar (Tel: 436200 interno 2074)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Costura básica",
+    "institucion": "CCM Aeropuerto",
+    "rubro": "Oficios",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar (Tel: 436200 interno 2074)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Dibujo",
+    "institucion": "CCM Aeropuerto",
+    "rubro": "Cultura y Arte",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar (Tel: 436200 interno 2074)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Danzas clásicas",
+    "institucion": "CCM Aeropuerto",
+    "rubro": "Cultura y Arte",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar (Tel: 436200 interno 2074)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Zumba",
+    "institucion": "CCM Aeropuerto",
+    "rubro": "Bienestar",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar (Tel: 436200 interno 2074)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Bachata femenina",
+    "institucion": "CCM Aeropuerto",
+    "rubro": "Bienestar",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar (Tel: 436200 interno 2074)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Pestañas",
+    "institucion": "CCM Aeropuerto",
+    "rubro": "Estética",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar (Tel: 436200 interno 2074)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Biología y físico-química",
+    "institucion": "CCM Chacra IV",
+    "rubro": "Educación",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar (Tel: 436200 interno 2074)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Matemática",
+    "institucion": "CCM Chacra IV",
+    "rubro": "Educación",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar (Tel: 436200 interno 2074)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Inglés",
+    "institucion": "CCM Chacra IV",
+    "rubro": "Idiomas",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar (Tel: 436200 interno 2074)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Prácticas del lenguaje",
+    "institucion": "CCM Chacra IV",
+    "rubro": "Educación",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar (Tel: 436200 interno 2074)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Alfabetización para adultos mayores",
+    "institucion": "CCM Chacra IV",
+    "rubro": "Educación",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar (Tel: 436200 interno 2074)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Apoyo escolar",
+    "institucion": "CCM Chacra IV",
+    "rubro": "Educación",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar (Tel: 436200 interno 2074)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Yoga",
+    "institucion": "CCM Chacra IV",
+    "rubro": "Bienestar",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar (Tel: 436200 interno 2074)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Telar",
+    "institucion": "CCM Chacra IV",
+    "rubro": "Cultura y Arte",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar (Tel: 436200 interno 2074)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Manualidades",
+    "institucion": "CCM Chacra IV",
+    "rubro": "Cultura y Arte",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar (Tel: 436200 interno 2074)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Danzas clásicas",
+    "institucion": "CCM Chacra IV",
+    "rubro": "Cultura y Arte",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar (Tel: 436200 interno 2074)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Patchwork a mano",
+    "institucion": "CCM Chacra IV",
+    "rubro": "Cultura y Arte",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar (Tel: 436200 interno 2074)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Ritmos latinos",
+    "institucion": "CCM Chacra IV",
+    "rubro": "Bienestar",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar (Tel: 436200 interno 2074)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Depilación",
+    "institucion": "CCM Chacra IV",
+    "rubro": "Estética",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar (Tel: 436200 interno 2074)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Belleza y estética corporal",
+    "institucion": "CCM Chacra IV",
+    "rubro": "Estética",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar (Tel: 436200 interno 2074)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Física contable",
+    "institucion": "CCM Chacra IV",
+    "rubro": "Administración",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar (Tel: 436200 interno 2074)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Apoyo escolar",
+    "institucion": "CCM Chacra XI",
+    "rubro": "Educación",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar (Tel: 436200 interno 2074)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Yoga",
+    "institucion": "CCM Chacra XI",
+    "rubro": "Bienestar",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar (Tel: 436200 interno 2074)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Manicura",
+    "institucion": "CCM Chacra XI",
+    "rubro": "Estética",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar (Tel: 436200 interno 2074)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Prácticas del lenguaje",
+    "institucion": "CCM Chacra XI",
+    "rubro": "Educación",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar (Tel: 436200 interno 2074)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Costura",
+    "institucion": "CCM Chacra XI",
+    "rubro": "Oficios",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar (Tel: 436200 interno 2074)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Cotillón",
+    "institucion": "CCM Chacra XI",
+    "rubro": "Cultura y Arte",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar (Tel: 436200 interno 2074)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Examen de conducir",
+    "institucion": "CCM Chacra XI",
+    "rubro": "Empleabilidad",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar (Tel: 436200 interno 2074)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Ajedrez",
+    "institucion": "CCM Chacra XI",
+    "rubro": "Educación",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar (Tel: 436200 interno 2074)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Taekwondo",
+    "institucion": "CCM Chacra XI",
+    "rubro": "Deportes",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar (Tel: 436200 interno 2074)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Folklore",
+    "institucion": "CCM Chacra XI",
+    "rubro": "Cultura y Arte",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar (Tel: 436200 interno 2074)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Dibujo",
+    "institucion": "CCM Chacra XI",
+    "rubro": "Cultura y Arte",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar (Tel: 436200 interno 2074)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Manualidades",
+    "institucion": "CCM Chacra XI",
+    "rubro": "Cultura y Arte",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar (Tel: 436200 interno 2074)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Danzas clásicas",
+    "institucion": "CCM Chacra XI",
+    "rubro": "Cultura y Arte",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar (Tel: 436200 interno 2074)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Fotografía",
+    "institucion": "CCM Chacra XI",
+    "rubro": "Cultura y Arte",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar (Tel: 436200 interno 2074)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Zumba",
+    "institucion": "CCM Chacra XI",
+    "rubro": "Bienestar",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar (Tel: 436200 interno 2074)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Lucha",
+    "institucion": "CCM Chacra XI",
+    "rubro": "Deportes",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar (Tel: 436200 interno 2074)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Apoyo escolar",
+    "institucion": "CCM Austral",
+    "rubro": "Educación",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar (Tel: 436200 interno 2074)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Maquillaje",
+    "institucion": "CCM Austral",
+    "rubro": "Estética",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar (Tel: 436200 interno 2074)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Guitarra",
+    "institucion": "CCM Austral",
+    "rubro": "Cultura y Arte",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar (Tel: 436200 interno 2074)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Manicura",
+    "institucion": "CCM Austral",
+    "rubro": "Estética",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar (Tel: 436200 interno 2074)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Costura",
+    "institucion": "CCM Austral",
+    "rubro": "Oficios",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar (Tel: 436200 interno 2074)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Yoga",
+    "institucion": "CCM Austral",
+    "rubro": "Bienestar",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar (Tel: 436200 interno 2074)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Pestañas",
+    "institucion": "CCM Austral",
+    "rubro": "Estética",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar (Tel: 436200 interno 2074)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Danzas clásicas",
+    "institucion": "CCM Austral",
+    "rubro": "Cultura y Arte",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar (Tel: 436200 interno 2074)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Amigurumis",
+    "institucion": "CCM Austral",
+    "rubro": "Cultura y Arte",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar (Tel: 436200 interno 2074)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Folklore",
+    "institucion": "CCM Austral",
+    "rubro": "Cultura y Arte",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar (Tel: 436200 interno 2074)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Peluquería",
+    "institucion": "CCM Austral",
+    "rubro": "Estética",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar (Tel: 436200 interno 2074)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Salsa fitness",
+    "institucion": "CCM Austral",
+    "rubro": "Bienestar",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar (Tel: 436200 interno 2074)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Batería",
+    "institucion": "CCM Austral",
+    "rubro": "Cultura y Arte",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar (Tel: 436200 interno 2074)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Dibujo",
+    "institucion": "CCM Austral",
+    "rubro": "Cultura y Arte",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar (Tel: 436200 interno 2074)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Belleza y estética corporal",
+    "institucion": "CCM Austral",
+    "rubro": "Estética",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar (Tel: 436200 interno 2074)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Taekwondo",
+    "institucion": "CCM Austral",
+    "rubro": "Deportes",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar (Tel: 436200 interno 2074)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Flores de goma eva",
+    "institucion": "CCM Austral",
+    "rubro": "Cultura y Arte",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar (Tel: 436200 interno 2074)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Telar",
+    "institucion": "CCM Austral",
+    "rubro": "Cultura y Arte",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar (Tel: 436200 interno 2074)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Fotografía",
+    "institucion": "CCM Austral",
+    "rubro": "Cultura y Arte",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar (Tel: 436200 interno 2074)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Violín",
+    "institucion": "CCM Austral",
+    "rubro": "Cultura y Arte",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar (Tel: 436200 interno 2074)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Zumba",
+    "institucion": "CCM Austral",
+    "rubro": "Bienestar",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar (Tel: 436200 interno 2074)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Biología y físico-química",
+    "institucion": "CCM CGT",
+    "rubro": "Educación",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar (Tel: 436200 interno 2074)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Prácticas del lenguaje",
+    "institucion": "CCM CGT",
+    "rubro": "Educación",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar (Tel: 436200 interno 2074)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Charla gimnasia salud",
+    "institucion": "CCM CGT",
+    "rubro": "Bienestar",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar (Tel: 436200 interno 2074)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Apoyo escolar",
+    "institucion": "CCM CGT",
+    "rubro": "Educación",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar (Tel: 436200 interno 2074)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Yoga",
+    "institucion": "CCM CGT",
+    "rubro": "Bienestar",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar (Tel: 436200 interno 2074)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Telar",
+    "institucion": "CCM CGT",
+    "rubro": "Cultura y Arte",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar (Tel: 436200 interno 2074)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Patchwork a mano",
+    "institucion": "CCM CGT",
+    "rubro": "Cultura y Arte",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar (Tel: 436200 interno 2074)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Zumba",
+    "institucion": "CCM CGT",
+    "rubro": "Bienestar",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar (Tel: 436200 interno 2074)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Danzas clásicas",
+    "institucion": "CCM CGT",
+    "rubro": "Cultura y Arte",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar (Tel: 436200 interno 2074)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Mecánica de moto",
+    "institucion": "CCM CGT",
+    "rubro": "Oficios",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar (Tel: 436200 interno 2074)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Guitarra",
+    "institucion": "CCM CGT",
+    "rubro": "Cultura y Arte",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar (Tel: 436200 interno 2074)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Danzas árabes",
+    "institucion": "CCM CGT",
+    "rubro": "Cultura y Arte",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar (Tel: 436200 interno 2074)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Folklore",
+    "institucion": "CCM CGT",
+    "rubro": "Cultura y Arte",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar (Tel: 436200 interno 2074)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Bachata femenina",
+    "institucion": "CCM CGT",
+    "rubro": "Bienestar",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar (Tel: 436200 interno 2074)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Manicura",
+    "institucion": "CCM CGT",
+    "rubro": "Estética",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar (Tel: 436200 interno 2074)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Violín",
+    "institucion": "CCM CGT",
+    "rubro": "Cultura y Arte",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar (Tel: 436200 interno 2074)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Dibujo",
+    "institucion": "CCM CGT",
+    "rubro": "Cultura y Arte",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar (Tel: 436200 interno 2074)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "Cotillón",
+    "institucion": "CCM CGT",
+    "rubro": "Cultura y Arte",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar (Tel: 436200 interno 2074)",
+    "modalidad": "Presencial"
+  },
+  {
+    "nombre": "K-Pop",
+    "institucion": "CCM CGT",
+    "rubro": "Cultura y Arte",
+    "url_fuente": "https://www.riogrande.gob.ar/talleres/",
+    "tipo": "taller",
+    "horario": "Ciclo 2026 — consultar (Tel: 436200 interno 2074)",
+    "modalidad": "Presencial"
+  }
+]

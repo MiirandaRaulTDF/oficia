@@ -1,0 +1,39 @@
+plugins {
+    id 'java'
+    id 'org.springframework.boot' version '2.7.18'
+    id 'io.spring.dependency-management' version '1.1.4'
+}
+
+group = 'ar.edu.cent35'
+version = '1.0.0'
+java { sourceCompatibility = JavaVersion.VERSION_11; targetCompatibility = JavaVersion.VERSION_11 }
+
+repositories { mavenCentral() }
+
+dependencies {
+    implementation 'org.springframework.boot:spring-boot-starter-web'
+    implementation 'org.springframework.boot:spring-boot-starter-data-jpa'
+    implementation 'org.springframework.boot:spring-boot-starter-security'
+    implementation 'org.springframework.boot:spring-boot-starter-mail'
+    implementation 'org.springframework.boot:spring-boot-starter-validation'
+    implementation 'org.springframework.boot:spring-boot-starter-oauth2-client'
+    runtimeOnly 'com.mysql:mysql-connector-j'
+    // Railway/Neon usan PostgreSQL. La versión explícita evita el driver viejo
+    // 42.3.8 que falló durante la negociación SCRAM del despliegue anterior.
+    runtimeOnly 'org.postgresql:postgresql:42.7.14'
+
+    testImplementation 'org.springframework.boot:spring-boot-starter-test'
+    testImplementation 'org.springframework.security:spring-security-test'
+    testRuntimeOnly 'com.h2database:h2'
+}
+
+// Empaqueta ../frontend dentro del JAR (como static/): Spring lo sirve desde classpath:/static, mismo origen que la API.
+// server.js es sólo el servidor de desarrollo opcional y no viaja en el JAR.
+tasks.named('processResources') {
+    from('../frontend') {
+        exclude 'server.js'
+        into 'static'
+    }
+}
+
+tasks.named('test') { useJUnitPlatform() }

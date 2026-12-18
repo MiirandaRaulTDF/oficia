@@ -1,0 +1,131 @@
+/* ===== Pantalla de acceso: tarjeta dividida (formularios + imagen) que se desliza entre ingresar y registrarse =====
+   Para cambiar las imágenes, editá las dos líneas de abajo (JPG, WEBP, PNG o SVG).
+   Tamaño recomendado: 1040 x 1400 px (vertical), menos de 300 KB. */
+:root {
+  --acceso-img-ingreso: url("imagenes/acceso-ingreso.jpg");
+  --acceso-img-registro: url("imagenes/acceso-registro.jpg");
+  --acceso-vel: .85s;
+  --acceso-curva: cubic-bezier(.65, 0, .2, 1);
+}
+
+.ac-auth.ac-auth--split { max-width: 1060px; }
+.ac-shell {
+  position: relative; display: grid; grid-template-columns: 1fr 1fr; overflow: hidden;
+  border-radius: 28px; background: var(--v-panel); border: 1px solid var(--v-line); box-shadow: var(--v-shadow);
+}
+
+/* ---------- Mitad de formularios ---------- */
+.ac-pane--forms {
+  grid-column: 1; grid-row: 1; position: relative; z-index: 2; display: flex; flex-direction: column;
+  padding: 34px clamp(22px, 4vw, 52px) 22px; background: var(--v-panel);
+  transition: transform var(--acceso-vel) var(--acceso-curva); will-change: transform;
+}
+.ac-pane__brand { display: inline-flex; align-items: center; gap: 10px; align-self: flex-start; text-decoration: none; color: var(--v-fg) !important; font-weight: 800; font-size: 1.25rem; font-family: var(--v-head); }
+.ac-pane__brand span span { color: var(--v-acc); }
+.ac-pane__head { text-align: center; margin: 0 0 18px; }
+.ac-pane__head h1 { margin: 0; font-family: var(--v-head); font-size: clamp(1.7rem, 3vw, 2.2rem); letter-spacing: -.02em; color: var(--v-fg); }
+.ac-pane__head p { margin: 8px 0 0; color: var(--oh-text-soft); }
+
+/* Vistas apiladas: cada una aparece con un fundido y la altura se ajusta suavemente */
+.ac-views { position: relative; transition: height .55s var(--acceso-curva); }
+.ac-views.is-animando { overflow: hidden; }
+.ac-view {
+  position: absolute; top: 0; left: 0; width: 100%; opacity: 0; visibility: hidden; transform: translateY(10px);
+  transition: opacity .35s ease, transform .35s ease, visibility 0s .35s;
+}
+.ac-view.is-active {
+  position: relative; opacity: 1; visibility: visible; transform: none;
+  transition: opacity .5s ease .3s, transform .5s ease .3s, visibility 0s;
+}
+.ac-view .account-form:not(.is-hidden) { animation: none; }
+
+/* Campos y botones con bordes bien redondeados */
+.ac-pane .account-form { gap: 12px; }
+.ac-pane .ac-input { border-radius: 16px; background: var(--v-panel2); border-color: var(--v-line2); }
+/* Foco de teclado visible: el borde propio de la tarjeta anulaba el cambio de color del campo. */
+.ac-pane .ac-input:focus-within { border-color: var(--v-acc); box-shadow: 0 0 0 3px color-mix(in srgb, var(--v-acc) 55%, transparent); }
+.ac-pane .ac-field__label { font-size: .92rem; }
+.ac-pane .ac-submit { min-height: 54px; border-radius: 16px; font-size: 1.02rem; font-weight: 800; letter-spacing: .01em; gap: 12px; margin-top: 6px; }
+.ac-pane .ac-submit span { transition: transform .25s ease; }
+.ac-pane .ac-submit:hover span { transform: translateX(4px); }
+.ac-row { display: flex; justify-content: flex-end; margin-top: -4px; }
+.ac-field.is-valid:not(.is-invalid) .ac-input { border-color: color-mix(in srgb, var(--v-ok) 70%, var(--v-line2)); }
+.ac-field__error { display: flex; gap: 6px; align-items: flex-start; margin: 0; color: var(--v-bad); font-size: .83rem; font-weight: 600; line-height: 1.35; }
+.ac-field__error:empty { display: none; }
+.ac-field__error::before { content: "!"; flex: none; display: grid; place-items: center; width: 16px; height: 16px; margin-top: 1px; border-radius: 50%; background: var(--v-bad); color: #fff; font-size: .68rem; font-weight: 900; }
+.ac-field__error:empty::before { content: none; }
+.ac-field.is-invalid .ac-input { border-color: var(--v-bad); box-shadow: 0 0 0 4px color-mix(in srgb, var(--v-bad) 18%, transparent); }
+
+/* Google y enlace para cambiar de pestaña */
+.ac-social { display: flex; flex-direction: column; margin-top: 4px; }
+.ac-social .auth-divider { margin: 14px 0 16px; }
+.ac-pane .ac-google { border-radius: 16px; min-height: 52px; }
+.ac-switchline { margin: 16px 0 0; text-align: center; color: var(--oh-text-soft); font-size: .95rem; }
+.ac-switchline .ac-link { font-weight: 800; }
+.ac-shell[data-modo="login"] .ac-switchline[data-para="register"],
+.ac-shell[data-modo="register"] .ac-switchline[data-para="login"] { display: none; }
+.ac-shell[data-vista="recovery"] .ac-social,
+.ac-shell[data-vista="verify"] .ac-social { display: none; }
+.ac-pane .account-privacy { margin-top: auto; padding-top: 20px; }
+.ac-pane .recovery-panel > p { margin: 0 0 16px; text-align: center; }
+.ac-pane .recovery-panel .ac-back { display: block; margin: 16px auto 0; }
+
+/* ---------- Mitad de la imagen ---------- */
+.ac-hero {
+  grid-column: 2; grid-row: 1; position: relative; min-height: 600px; overflow: hidden; color: #fff;
+  transition: transform var(--acceso-vel) var(--acceso-curva); will-change: transform;
+}
+.ac-hero__slide {
+  position: absolute; inset: 0; display: grid; place-items: center; padding: 36px; padding-top: 34%; text-align: center;
+  background-size: cover; background-position: center; opacity: 0; pointer-events: none; transition: opacity .7s ease;
+}
+.ac-hero__slide--login { background-image: var(--acceso-img-ingreso); }
+.ac-hero__slide--register { background-image: var(--acceso-img-registro); }
+.ac-hero__slide::before { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(10,21,33,0) 0%, rgba(10,21,33,.34) 42%, rgba(10,21,33,.62) 100%); }
+.ac-hero__text { position: relative; max-width: 380px; transform: translateY(14px); transition: transform .8s ease; padding: 16px 20px; border-radius: 20px; background: rgba(8, 18, 30, .64); -webkit-backdrop-filter: blur(3px); backdrop-filter: blur(3px); }
+.ac-hero__text h2 { margin: 0 0 12px; font-family: var(--v-head); font-size: clamp(1.9rem, 3.2vw, 2.6rem); line-height: 1.1; letter-spacing: -.02em; color: #fff; text-shadow: 0 2px 18px rgba(0,0,0,.45); }
+.ac-hero__text p { margin: 0 0 24px; font-size: 1.05rem; line-height: 1.55; color: rgba(255,255,255,.94); text-shadow: 0 1px 12px rgba(0,0,0,.5); }
+.ac-hero__btn {
+  min-height: 52px; padding: 0 34px; border-radius: 999px; cursor: pointer; font: inherit; font-weight: 800; font-size: 1.02rem; color: #fff;
+  background: rgba(255,255,255,.16); border: 2px solid rgba(255,255,255,.9); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px);
+  transition: background .25s, color .25s, transform .25s;
+}
+.ac-hero__btn:hover { background: #fff; color: #13222d; transform: translateY(-2px); }
+.ac-hero__btn:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+.ac-shell[data-modo="login"] .ac-hero__slide--login,
+.ac-shell[data-modo="register"] .ac-hero__slide--register { opacity: 1; pointer-events: auto; }
+.ac-shell[data-modo="login"] .ac-hero__slide--login .ac-hero__text,
+.ac-shell[data-modo="register"] .ac-hero__slide--register .ac-hero__text { transform: none; transition-delay: .3s; }
+
+/* El modo registro intercambia los lados: formularios a la derecha, imagen a la izquierda */
+.ac-shell[data-modo="register"] .ac-pane--forms { transform: translateX(100%); }
+.ac-shell[data-modo="register"] .ac-hero { transform: translateX(-100%); }
+
+/* Salida suave al iniciar sesión o crear la cuenta */
+.ac-auth { transition: opacity .4s ease, transform .4s ease; }
+.ac-auth.is-saliendo { opacity: 0; transform: translateY(-8px) scale(.985); pointer-events: none; }
+.ac-profile.is-entrando { animation: ac-aparecer .55s ease both; }
+@keyframes ac-aparecer { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+
+/* ---------- Celular y pantallas angostas: una sola columna, sin imagen ---------- */
+@media (max-width: 860px) {
+  .ac-auth.ac-auth--split { max-width: 520px; }
+  .ac-shell { grid-template-columns: 1fr; }
+  .ac-hero { display: none; }
+  .ac-pane--forms, .ac-shell[data-modo="register"] .ac-pane--forms { transform: none; transition: none; }
+}
+
+/* Estado inicial sin animación (p. ej. al entrar con #registro) */
+.ac-shell.ac-instantaneo, .ac-shell.ac-instantaneo * { transition: none !important; animation: none !important; }
+.ac-google__status:empty { display: none; }
+.ac-pane .account-privacy { padding-top: 14px; }
+@media (min-width: 861px) and (max-height: 900px) { .ac-pane .ac-input { min-height: 48px; } .ac-pane .ac-submit { min-height: 50px; } .ac-pane .account-form { gap: 9px; } .ac-pane__head p { margin-top: 4px; } }
+.ac-consent{margin:0;color:var(--oh-muted);font-size:.84rem;line-height:1.5;text-align:center}
+.ac-consent a{color:var(--oh-text);text-decoration:underline;text-underline-offset:3px}
+.ac-consent--google{margin-top:10px}
+.ac-shell[data-modo="login"] .ac-consent--google,.ac-shell[data-modo="recovery"] .ac-consent--google{display:none}
+
+/* Las dos pestañas (ingresar y registrarse) miden lo mismo: el formulario más corto queda centrado en la tarjeta. */
+@media (min-width: 861px) { .ac-pane--forms { justify-content: center; } }
+.ac-pass-hint { margin: -4px 0 0; color: var(--oh-text-soft); font-size: .82rem; line-height: 1.4; }
+.ac-pass-cols { align-items: start; }
